@@ -1,51 +1,51 @@
-Tue Nov 24 15:36:55 MST 2026
+Wed Nov 25 09:35:27 MST 2026
 
 COMMAND: cat /proc/meminfo
 DESCRIPTION: Detailed memory statistics
 
-MemTotal:       10183304 kB
-MemFree:         8086844 kB
-MemAvailable:    8940240 kB
-Buffers:            7608 kB
-Cached:           377572 kB
+MemTotal:       10183308 kB
+MemFree:         8071200 kB
+MemAvailable:    9318576 kB
+Buffers:           79660 kB
+Cached:          1304440 kB
 SwapCached:            0 kB
-Active:           100928 kB
-Inactive:         850148 kB
-Active(anon):       2804 kB
-Inactive(anon):   597408 kB
-Active(file):      98124 kB
-Inactive(file):   252740 kB
+Active:           292192 kB
+Inactive:        1308112 kB
+Active(anon):       3208 kB
+Inactive(anon):   219384 kB
+Active(file):     288984 kB
+Inactive(file):  1088728 kB
 Unevictable:           0 kB
 Mlocked:               0 kB
 SwapTotal:       3145728 kB
 SwapFree:        3145728 kB
-Dirty:                 0 kB
+Dirty:             12940 kB
 Writeback:             0 kB
-AnonPages:        565328 kB
-Mapped:           352512 kB
-Shmem:             34348 kB
-KReclaimable:     707320 kB
-Slab:             831828 kB
-SReclaimable:     707320 kB
-SUnreclaim:       124508 kB
-KernelStack:        7528 kB
-PageTables:        18132 kB
+AnonPages:        215560 kB
+Mapped:           268104 kB
+Shmem:              6516 kB
+KReclaimable:      36024 kB
+Slab:             105444 kB
+SReclaimable:      36024 kB
+SUnreclaim:        69420 kB
+KernelStack:        6340 kB
+PageTables:        16004 kB
 SecPageTables:         0 kB
 NFS_Unstable:          0 kB
 Bounce:                0 kB
 WritebackTmp:          0 kB
 CommitLimit:     8237380 kB
-Committed_AS:    2251804 kB
+Committed_AS:    1312096 kB
 VmallocTotal:   34359738367 kB
-VmallocUsed:       36144 kB
+VmallocUsed:       35832 kB
 VmallocChunk:          0 kB
-Percpu:             7744 kB
+Percpu:             7552 kB
 HardwareCorrupted:     0 kB
 AnonHugePages:         0 kB
 ShmemHugePages:        0 kB
 ShmemPmdMapped:        0 kB
-FileHugePages:      2048 kB
-FilePmdMapped:     16384 kB
+FileHugePages:     12288 kB
+FilePmdMapped:         0 kB
 Unaccepted:            0 kB
 Balloon:               0 kB
 HugePages_Total:       0
@@ -55,5 +55,5 @@ HugePages_Surp:        0
 Hugepagesize:       2048 kB
 Hugetlb:               0 kB
 DirectMap4k:       62464 kB
-DirectMap2M:     6227968 kB
-DirectMap1G:    13631488 kB
+DirectMap2M:     5179392 kB
+DirectMap1G:    14680064 kB
