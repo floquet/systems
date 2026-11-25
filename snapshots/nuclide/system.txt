@@ -1,4 +1,4 @@
-Wed Nov 25 09:35:27 MST 2026
+Wed Nov 25 09:35:29 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: nuclide
@@ -68,7 +68,7 @@ Vulnerability Vmscape:                   Not affected
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:           9.7Gi       838Mi       7.7Gi       6.4Mi       1.4Gi       8.9Gi
+Mem:           9.7Gi       987Mi       6.9Gi       6.4Mi       2.1Gi       8.7Gi
 Swap:          3.0Gi          0B       3.0Gi
 
 COMMAND: lsblk
@@ -96,7 +96,7 @@ none           overlay  4.9G  2.6M  4.9G   1% /mnt/wslg/versions.txt
 none           overlay  4.9G  2.6M  4.9G   1% /mnt/wslg/doc
 C:\            9p       236G  230G  5.8G  98% /mnt/c
 none           tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-tmpfs          tmpfs    4.9G   32K  4.9G   1% /tmp
+tmpfs          tmpfs    4.9G     0  4.9G   0% /tmp
 none           tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 tmpfs          tmpfs    995M     0  995M   0% /run/user/65534
 none           tmpfs    1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
