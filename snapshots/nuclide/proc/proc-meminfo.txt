@@ -1,51 +1,51 @@
-Wed Nov 25 09:54:00 MST 2026
+Wed Nov 25 10:29:31 MST 2026
 
 COMMAND: cat /proc/meminfo
 DESCRIPTION: Detailed memory statistics
 
 MemTotal:       10183304 kB
-MemFree:         6949460 kB
-MemAvailable:    9203100 kB
-Buffers:          255544 kB
-Cached:          2050972 kB
+MemFree:         8711216 kB
+MemAvailable:    9234176 kB
+Buffers:           23396 kB
+Cached:           564988 kB
 SwapCached:            0 kB
-Active:           574276 kB
-Inactive:        1943924 kB
-Active(anon):       3040 kB
-Inactive(anon):   215052 kB
-Active(file):     571236 kB
-Inactive(file):  1728872 kB
+Active:           184668 kB
+Inactive:         723708 kB
+Active(anon):       2792 kB
+Inactive(anon):   334824 kB
+Active(file):     181876 kB
+Inactive(file):   388884 kB
 Unevictable:           0 kB
 Mlocked:               0 kB
 SwapTotal:       3145728 kB
 SwapFree:        3145728 kB
-Dirty:            118780 kB
+Dirty:               168 kB
 Writeback:             0 kB
-AnonPages:        211476 kB
-Mapped:           269644 kB
-Shmem:              6504 kB
-KReclaimable:     158320 kB
-Slab:             235668 kB
-SReclaimable:     158320 kB
-SUnreclaim:        77348 kB
-KernelStack:        6032 kB
-PageTables:        13272 kB
+AnonPages:        320164 kB
+Mapped:           320992 kB
+Shmem:             18424 kB
+KReclaimable:     156988 kB
+Slab:             238736 kB
+SReclaimable:     156988 kB
+SUnreclaim:        81748 kB
+KernelStack:        6948 kB
+PageTables:        16180 kB
 SecPageTables:         0 kB
 NFS_Unstable:          0 kB
 Bounce:                0 kB
 WritebackTmp:          0 kB
 CommitLimit:     8237380 kB
-Committed_AS:    1322116 kB
+Committed_AS:    1885184 kB
 VmallocTotal:   34359738367 kB
-VmallocUsed:       34924 kB
+VmallocUsed:       35804 kB
 VmallocChunk:          0 kB
-Percpu:             7360 kB
+Percpu:             7744 kB
 HardwareCorrupted:     0 kB
 AnonHugePages:         0 kB
 ShmemHugePages:        0 kB
 ShmemPmdMapped:        0 kB
-FileHugePages:    126976 kB
-FilePmdMapped:         0 kB
+FileHugePages:     12288 kB
+FilePmdMapped:      8192 kB
 Unaccepted:            0 kB
 Balloon:               0 kB
 HugePages_Total:       0

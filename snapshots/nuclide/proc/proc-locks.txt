@@ -1,4 +1,4 @@
-Wed Nov 25 09:54:00 MST 2026
+Wed Nov 25 10:29:31 MST 2026
 
 COMMAND: cat /proc/locks
 DESCRIPTION: File locks currently managed by the kernel
@@ -13,3 +13,4 @@ DESCRIPTION: File locks currently managed by the kernel
 8: FLOCK  ADVISORY  WRITE 336 08:30:23587 0 EOF
 9: FLOCK  ADVISORY  WRITE 336 00:3f:934 0 EOF
 10: FLOCK  ADVISORY  WRITE 336 08:30:620014 0 EOF
+11: POSIX  ADVISORY  WRITE 4191 08:30:616241 0 EOF

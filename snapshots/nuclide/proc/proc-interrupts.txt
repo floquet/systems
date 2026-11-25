@@ -1,4 +1,4 @@
-Wed Nov 25 09:54:00 MST 2026
+Wed Nov 25 10:29:31 MST 2026
 
 COMMAND: cat /proc/interrupts
 DESCRIPTION: Interrupt counts and IRQ information
@@ -7,27 +7,27 @@ DESCRIPTION: Interrupt counts and IRQ information
   8:          0          0          0          0          0          0          0          0          0          0          0          0  IO-APIC   8-edge      rtc0
   9:          0          0          0          0          0          0          0          0          0          0          0          0  IO-APIC   9-fasteoi   acpi
  24:          0          1          0          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   0-edge      virtio0-config
- 25:          0          0       1622          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   1-edge      virtio0-virtqueues
+ 25:          0          0       2003          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   1-edge      virtio0-virtqueues
  26:          0          0          0          0          1          0          0          0          0          0          0          0 HV-PCI-MSIX-2462:00:00.0   0-edge      virtio1-config
  27:          0          0          0          0          0          1          0          0          0          0          0          0 HV-PCI-MSIX-2462:00:00.0   1-edge      virtio1-hiprio
- 28:          0          0          0          0          0          0          0          0          0          0          0         10 HV-PCI-MSIX-2462:00:00.0   2-edge      virtio1-requests.0
+ 28:          0          0          0          0          0          0          0          0          0          0          0         19 HV-PCI-MSIX-2462:00:00.0   2-edge      virtio1-requests.0
 NMI:          0          0          0          0          0          0          0          0          0          0          0          0   Non-maskable interrupts
 LOC:          0          0          0          0          0          0          0          0          0          0          0          0   Local timer interrupts
 SPU:          0          0          0          0          0          0          0          0          0          0          0          0   Spurious interrupts
 PMI:          0          0          0          0          0          0          0          0          0          0          0          0   Performance monitoring interrupts
 IWI:          1          0          0          0          0          0          0          0          0          0          0          0   IRQ work interrupts
 RTR:          0          0          0          0          0          0          0          0          0          0          0          0   APIC ICR read retries
-RES:        646        412        514        460        440        493        611        491        679        444        637        565   Rescheduling interrupts
-CAL:      10033       9243       9852      14312       9224      14988      12421      11401      13654       8180      13953       9858   Function call interrupts
+RES:       1236        502       1219        687        715        602        948        704        947        588        940        768   Rescheduling interrupts
+CAL:      29259      24989      73964      29188      65064      39967      51084      23000      39313      34976      45126      20098   Function call interrupts
 TLB:          0          0          0          0          0          0          0          0          0          0          0          0   TLB shootdowns
 TRM:          0          0          0          0          0          0          0          0          0          0          0          0   Thermal event interrupts
 THR:          0          0          0          0          0          0          0          0          0          0          0          0   Threshold APIC interrupts
 DFR:          0          0          0          0          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
 MCE:          0          0          0          0          0          0          0          0          0          0          0          0   Machine check exceptions
-MCP:          1          1          1          1          1          1          1          1          1          1          1          1   Machine check polls
-HYP:      17751      11873      15020         38        429         30         26         94         40        489         58         22   Hypervisor callback interrupts
+MCP:          8          8          8          8          8          8          8          8          8          8          8          8   Machine check polls
+HYP:      90259      15397      17095         65        446         49         48        189        111        528         90         58   Hypervisor callback interrupts
 HRE:          0          0          0          0          0          0          0          0          0          0          0          0   Hyper-V reenlightenment interrupts
-HVS:       2705       3170       3147       1912       2697       2866       2902       2644       4251       2163       3430       2026   Hyper-V stimer0 interrupts
+HVS:      47241      20118      38422      28430      33311      17248      41121      25737      43525      14627      42829      20625   Hyper-V stimer0 interrupts
 ERR:          0
 MIS:          0
 PIN:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt notification event
