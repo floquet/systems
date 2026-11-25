@@ -1,43 +1,43 @@
-Wed Nov 25 09:53:11 MST 2026
+Wed Nov 25 09:53:17 MST 2026
 
 COMMAND: cat /proc/meminfo
 DESCRIPTION: Detailed memory statistics
 
 MemTotal:       10183304 kB
-MemFree:         7320184 kB
-MemAvailable:    9217480 kB
-Buffers:          238404 kB
-Cached:          1724552 kB
+MemFree:         7331840 kB
+MemAvailable:    9229564 kB
+Buffers:          238536 kB
+Cached:          1724792 kB
 SwapCached:            0 kB
-Active:           458864 kB
-Inactive:        1730500 kB
-Active(anon):       3020 kB
-Inactive(anon):   229688 kB
-Active(file):     455844 kB
-Inactive(file):  1500812 kB
+Active:           482620 kB
+Inactive:        1691476 kB
+Active(anon):       3044 kB
+Inactive(anon):   214100 kB
+Active(file):     479576 kB
+Inactive(file):  1477376 kB
 Unevictable:           0 kB
 Mlocked:               0 kB
 SwapTotal:       3145728 kB
 SwapFree:        3145728 kB
-Dirty:              8584 kB
+Dirty:              9004 kB
 Writeback:             0 kB
-AnonPages:        225256 kB
-Mapped:           295184 kB
-Shmem:              6492 kB
-KReclaimable:     145428 kB
-Slab:             221148 kB
-SReclaimable:     145428 kB
-SUnreclaim:        75720 kB
-KernelStack:        6252 kB
-PageTables:        14048 kB
+AnonPages:        211276 kB
+Mapped:           266572 kB
+Shmem:              6496 kB
+KReclaimable:     145560 kB
+Slab:             220924 kB
+SReclaimable:     145560 kB
+SUnreclaim:        75364 kB
+KernelStack:        5896 kB
+PageTables:        12884 kB
 SecPageTables:         0 kB
 NFS_Unstable:          0 kB
 Bounce:                0 kB
 WritebackTmp:          0 kB
 CommitLimit:     8237380 kB
-Committed_AS:    1519660 kB
+Committed_AS:    1292588 kB
 VmallocTotal:   34359738367 kB
-VmallocUsed:       35376 kB
+VmallocUsed:       34936 kB
 VmallocChunk:          0 kB
 Percpu:             7360 kB
 HardwareCorrupted:     0 kB
