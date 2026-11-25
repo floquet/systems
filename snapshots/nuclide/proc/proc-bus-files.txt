@@ -1,4 +1,4 @@
-Wed Nov 25 09:35:32 MST 2026
+Wed Nov 25 09:53:08 MST 2026
 
 COMMAND: find /proc/bus -maxdepth 2 -print
 
@@ -7,7 +7,7 @@ COMMAND: find /proc/bus -maxdepth 2 -print
 /proc/bus/input/devices
 /proc/bus/input/handlers
 /proc/bus/pci
+/proc/bus/pci/2462:00
 /proc/bus/pci/5582:00
-/proc/bus/pci/bf54:00
 /proc/bus/pci/devices
-/proc/bus/pci/f006:00
+/proc/bus/pci/fed5:00
