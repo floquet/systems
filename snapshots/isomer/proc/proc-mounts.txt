@@ -1,4 +1,4 @@
-Sat Nov 21 09:54:05 MST 2026
+Thu Nov 26 11:28:14 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -68,7 +68,6 @@ nsfs /run/snapd/ns/gedit.mnt nsfs rw 0 0
 /dev/loop29 /snap/core18/3267 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop20 /snap/proton-mail/43 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/proton-mail.mnt nsfs rw 0 0
-/dev/loop57 /snap/brave/709 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop62 /snap/cmake/1585 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop3 /snap/sublime-text/270 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop71 /snap/bitwarden/179 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -77,19 +76,14 @@ portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,grou
 nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
 gvfsd-fuse /run/user/1000/gvfs fuse.gvfsd-fuse rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 nsfs /run/snapd/ns/bitwarden.mnt nsfs rw 0 0
-/dev/loop1 /snap/glab/7255 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop31 /snap/snap-store/1489 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/snap-store.mnt nsfs rw 0 0
 /dev/loop61 /snap/opera/521 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
 /dev/loop72 /snap/gitkraken/333 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/sdc1 /mnt/mirovia ext4 rw,relatime 0 0
 /dev/loop2 /snap/vivaldi/528 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop4 /snap/brave/711 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop5 /snap/thunderbird/1333 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
-nsfs /run/snapd/ns/glab.mnt nsfs rw 0 0
 /dev/loop8 /snap/cmake/1587 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 sunrpc /run/rpc_pipefs rpc_pipefs rw,relatime 0 0
 /dev/loop9 /snap/vivaldi/531 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -98,3 +92,12 @@ systemd-1 /mnt/anode autofs rw,relatime,fd=107,pgrp=1,timeout=600,minproto=5,max
 systemd-1 /mnt/cathode autofs rw,relatime,fd=108,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=15995020 0 0
 none /run/credentials/systemd-journald.service tmpfs ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap 0 0
 none /run/credentials/systemd-resolved.service tmpfs ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap 0 0
+/dev/loop7 /snap/snap-store/1509 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/snap-store.mnt nsfs rw 0 0
+/dev/loop10 /snap/core20/3015 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop11 /snap/glab/7322 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop13 /snap/brave/713 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
+/dev/loop15 /snap/glab/7338 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop1 /snap/opera/522 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
