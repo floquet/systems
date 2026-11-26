@@ -1,4 +1,4 @@
-Thu Nov 26 11:28:14 MST 2026
+Thu Nov 26 11:28:36 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -60,7 +60,7 @@ udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0
 udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0:*                                                
 udp   UNCONN 0      0                             10.11.26.57:49505      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=30))
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                                
-udp   UNCONN 960    0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1907583,fd=77))       
+udp   UNCONN 1920   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1907583,fd=77))       
 udp   UNCONN 0      0                              10.10.10.4:34588      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=26))
 udp   UNCONN 0      0                             10.11.26.57:52641      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=28))
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=1910210,fd=13))       
