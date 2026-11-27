@@ -1,4 +1,4 @@
-Thu Nov 26 11:28:36 MST 2026
+Thu Nov 26 21:08:31 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -51,7 +51,6 @@ hugetlbfs /dev/hugepages hugetlbfs rw,nosuid,nodev,relatime,pagesize=2M 0 0
 /dev/loop56 /snap/prompting-client/228 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop59 /snap/quadrapassel/492 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop64 /snap/snapd-desktop-integration/391 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop67 /snap/thunderbird/1312 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 tmpfs /tmp tmpfs rw,nosuid,nodev,size=15813284k,nr_inodes=1048576,inode64,usrquota 0 0
 /dev/loop70 /snap/webfortran/8 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/sda1 /mnt/T7-Shield ext4 rw,relatime,stripe=8191 0 0
@@ -83,7 +82,6 @@ nsfs /run/snapd/ns/bitwarden.mnt nsfs rw 0 0
 /dev/loop2 /snap/vivaldi/528 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop4 /snap/brave/711 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop5 /snap/thunderbird/1333 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
 /dev/loop8 /snap/cmake/1587 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 sunrpc /run/rpc_pipefs rpc_pipefs rw,relatime 0 0
 /dev/loop9 /snap/vivaldi/531 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -101,3 +99,5 @@ nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop15 /snap/glab/7338 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop1 /snap/opera/522 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
+/dev/loop18 /snap/thunderbird/1346 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
