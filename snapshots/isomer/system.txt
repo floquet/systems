@@ -1,4 +1,4 @@
-Thu Nov 26 21:08:31 MST 2026
+Fri Nov 27 22:58:59 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
     Hardware SKU: meer10
 Firmware Version: CRARL579.0027.2025.0918.1706
    Firmware Date: Thu 2025-09-18
-    Firmware Age: 1y 2month 1w 2d
+    Firmware Age: 1y 2month 1w 3d
 
 COMMAND: uname -a
 Linux isomer 7.0.11-76070011-generic #202606011647~1784215337~26.04~57a4cdd~dev SMP PREEMPT_DYNAMIC T x86_64 GNU/Linux
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      71%
+CPU(s) scaling MHz:                      72%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,8 +74,8 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        15Gi       3.3Gi       6.4Gi        14Gi        14Gi
-Swap:           15Gi       4.0Gi        11Gi
+Mem:            30Gi        19Gi       4.5Gi       7.7Gi        12Gi        10Gi
+Swap:           15Gi       8.2Gi       7.8Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -100,13 +100,18 @@ loop17        7:17   0  60.6M  1 loop
 loop18        7:18   0 228.9M  1 loop /snap/thunderbird/1346
 loop19        7:19   0  50.7M  1 loop /snap/cups/1277
 loop20        7:20   0 133.9M  1 loop /snap/proton-mail/43
+loop21        7:21   0 200.1M  1 loop /snap/opera/523
 loop22        7:22   0  14.2M  1 loop /snap/desktop-security-center/206
+loop23        7:23   0  66.8M  1 loop /snap/core24/2307
 loop24        7:24   0 283.4M  1 loop /snap/firefox/9137
+loop25        7:25   0    74M  1 loop /snap/core22/3129
 loop26        7:26   0  12.7M  1 loop /snap/firmware-updater/262
 loop27        7:27   0     6M  1 loop /snap/gedit/697
 loop28        7:28   0  62.2M  1 loop /snap/github-gui/2
 loop29        7:29   0  55.5M  1 loop /snap/core18/3267
+loop30        7:30   0  12.7M  1 loop /snap/firmware-updater/289
 loop31        7:31   0  11.7M  1 loop /snap/snap-store/1489
+loop32        7:32   0   4.2M  1 loop /snap/lxqt-support-core24/21
 loop33        7:33   0 164.8M  1 loop /snap/gnome-3-28-1804/198
 loop34        7:34   0 531.5M  1 loop /snap/gnome-42-2204/263
 loop36        7:36   0  91.7M  1 loop /snap/gtk-common-themes/1535
@@ -124,7 +129,6 @@ loop51        7:51   0   402M  1 loop /snap/mesa-2404/1839
 loop53        7:53   0  32.5M  1 loop /snap/snapd/28332
 loop56        7:56   0  18.4M  1 loop /snap/prompting-client/228
 loop59        7:59   0   556K  1 loop /snap/quadrapassel/492
-loop61        7:61   0 193.8M  1 loop /snap/opera/521
 loop62        7:62   0  61.6M  1 loop /snap/cmake/1585
 loop64        7:64   0   828K  1 loop /snap/snapd-desktop-integration/391
 loop66        7:66   0  60.7M  1 loop /snap/core26/750
@@ -141,14 +145,14 @@ nvme0n1     259:0    0 953.9G  0 disk
 
 COMMAND: df -hT
 Filesystem     Type      Size  Used Avail Use% Mounted on
-tmpfs          tmpfs     6.1G  4.9M  6.1G   1% /run
-/dev/nvme0n1p2 ext4      937G  296G  594G  34% /
-tmpfs          tmpfs      16G   14M   16G   1% /dev/shm
+tmpfs          tmpfs     6.1G  4.6M  6.1G   1% /run
+/dev/nvme0n1p2 ext4      937G  297G  593G  34% /
+tmpfs          tmpfs      16G   17M   16G   1% /dev/shm
 efivarfs       efivarfs  192K  135K   53K  72% /sys/firmware/efi/efivars
 /dev/nvme0n1p1 vfat      975M   92M  883M  10% /boot/efi
-tmpfs          tmpfs      16G   16M   16G   1% /tmp
+tmpfs          tmpfs      16G   20M   16G   1% /tmp
 /dev/sda1      ext4      1.8T  219G  1.5T  13% /mnt/T7-Shield
-tmpfs          tmpfs     3.1G  5.5M  3.1G   1% /run/user/1000
+tmpfs          tmpfs     3.1G  6.9M  3.1G   1% /run/user/1000
 /dev/sdc1      ext4      916G  408G  462G  47% /mnt/mirovia
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
@@ -172,7 +176,7 @@ TARGET                                            SOURCE                 FSTYPE 
 │   ├─/run/snapd/ns/firefox.mnt                   nsfs[mnt:[4026532752]] nsfs            rw
 │   ├─/run/snapd/ns/jabref.mnt                    nsfs[mnt:[4026533717]] nsfs            rw
 │   ├─/run/snapd/ns/gedit.mnt                     nsfs[mnt:[4026533497]] nsfs            rw
-│   ├─/run/snapd/ns/opera.mnt                     nsfs[mnt:[4026533476]] nsfs            rw
+│   ├─/run/snapd/ns/opera.mnt                     nsfs[mnt:[4026532909]] nsfs            rw
 │   ├─/run/snapd/ns/thunderbird.mnt               nsfs[mnt:[4026533333]] nsfs            rw
 │   ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533144]] nsfs            rw
 │   ├─/run/snapd/ns/proton-mail.mnt               nsfs[mnt:[4026533713]] nsfs            rw
@@ -204,6 +208,7 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/vivaldi/528                               /dev/loop2             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/boot/efi                                       /dev/nvme0n1p1         vfat            rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
 ├─/snap/chromium-ffmpeg/124                       /dev/loop6             squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core24/2307                               /dev/loop23            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/mnt/mirovia                                    /dev/sdc1              ext4            rw,relatime
 ├─/snap/core20/2922                               /dev/loop12            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core22/2987                               /dev/loop14            squashfs        ro,nodev,relatime,errors=continue,threads=single
@@ -237,6 +242,7 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/cmake/1585                                /dev/loop62            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/webfortran/8                              /dev/loop70            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/mnt/T7-Shield                                  /dev/sda1              ext4            rw,relatime,stripe=8191
+├─/snap/opera/523                                 /dev/loop21            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core20/3015                               /dev/loop10            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/thunderbird/1346                          /dev/loop18            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/vivaldi/531                               /dev/loop9             squashfs        ro,nodev,relatime,errors=continue,threads=single
@@ -249,7 +255,9 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/proton-mail/43                            /dev/loop20            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/snapd/28332                               /dev/loop53            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/brave/713                                 /dev/loop13            squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core22/3129                               /dev/loop25            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/mnt/cathode                                    systemd-1              autofs          rw,relatime,fd=108,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=15995020
 ├─/snap/snap-store/1509                           /dev/loop7             squashfs        ro,nodev,relatime,errors=continue,threads=single
-├─/snap/glab/7322                                 /dev/loop11            squashfs        ro,nodev,relatime,errors=continue,threads=single
-└─/snap/opera/521                                 /dev/loop61            squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/firmware-updater/289                      /dev/loop30            squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/lxqt-support-core24/21                    /dev/loop32            squashfs        ro,nodev,relatime,errors=continue,threads=single
+└─/snap/glab/7322                                 /dev/loop11            squashfs        ro,nodev,relatime,errors=continue,threads=single
