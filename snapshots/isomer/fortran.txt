@@ -1,0 +1,283 @@
+Sun Nov 29 16:22:11 MST 2026
+isomer
+dantopa
+
+============================================================
+ FORTRAN / CAF / MPI STACK
+============================================================
+
+=== COMPILER ===
+FC=caf
+
+type -a gfortran
+gfortran is aliased to `gfortran-16'
+gfortran is /usr/bin/gfortran
+gfortran is /bin/gfortran
+Default compiler executable (ignoring alias):
+/usr/bin/x86_64-linux-gnu-gfortran-15
+
+gfortran --version
+GNU Fortran (Ubuntu 16-20260322-1ubuntu1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+command -v caf
+/usr/bin/caf
+
+caf --version
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.9.2)
+
+=== CAF / OPENCOARRAYS ===
+caf:
+caf is /usr/bin/caf
+caf is /bin/caf
+
+cafrun:
+cafrun is /usr/bin/cafrun
+cafrun is /bin/cafrun
+
+caf wrapper:
+/usr/bin/caf
+
+cafrun wrapper:
+/usr/bin/cafrun
+
+OpenCoarrays libraries:
+	libcaf_openmpi.so.3 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_openmpi.so.3
+	libcaf_openmpi.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_openmpi.so
+	libcaf_mpich.so.3 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so.3
+	libcaf_mpich.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so
+
+=== MPI ===
+mpicc:
+mpicc is /usr/bin/mpicc
+mpicc is /bin/mpicc
+
+mpifort:
+mpifort is /usr/bin/mpifort
+mpifort is /bin/mpifort
+
+mpif90:
+mpif90 is /usr/bin/mpif90
+mpif90 is /bin/mpif90
+
+mpirun:
+mpirun is /usr/bin/mpirun
+mpirun is /bin/mpirun
+
+mpiexec:
+mpiexec is /usr/bin/mpiexec
+mpiexec is /bin/mpiexec
+
+MPI implementation:
+--------------------------------------------------------------------------
+Sorry!  You were supposed to get help about:
+    version
+But I couldn't open the help file:
+    /usr/lib/x86_64-linux-gnu/pmix2/share/pmix/help-schizo-ompi.txt: No such file or directory
+
+=== WRAPPERS ===
+mpifort --showme
+gfortran-15 -I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+
+mpifort --showme:command
+gfortran-15
+
+mpifort --showme:compile
+-I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include
+
+mpifort --showme:link
+-I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+
+
+$ caf --show
+/usr/bin/mpif90.openmpi -I/usr/lib/x86_64-linux-gnu/fortran/ -fcoarray=lib ${@} /usr/lib/x86_64-linux-gnu/open-coarrays/openmpi/lib/libcaf_openmpi.a
+
+caf wrapper implementation:
+/usr/bin/caf
+/usr/lib/x86_64-linux-gnu/open-coarrays/openmpi/bin/caf
+set -o errexit
+set -o errtrace
+set -o nounset
+set -o pipefail
+caf_version='2.9.2' # fetched from `git describe` and/or
+oca_compiler="true" # True for GFortran > 5.0.0
+cafc="/usr/bin/mpif90.openmpi"
+if [[ "${cafc}" == @*@ ]]; then
+  cafc=gfortran
+fi
+caf_mod_dir="XXX"    # location of extensions module, needed for non-OCA compilers
+mod_dir_flag="-I"
+mpi_link_flags=() # e.g. `pkg-config
+mpi_compile_flags=()
+caf_libs=(lib/libcaf_openmpi.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+mpi_libs=() # e.g. `pkg-config --libs-only-l` or full paths
+if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
+  __i_am_main_script="0" # false
+  if [[ "${__usage+x}" ]]; then
+    if [[ "${BASH_SOURCE[1]}" == "${0}" ]]; then
+      __i_am_main_script="1" # true
+    fi
+    __caf_tmp_source_idx=1
+  fi
+else
+  __i_am_main_script="1" # true
+fi
+__dir="$(cd "$(dirname "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")" && pwd)"
+__file="${__dir}/$(basename "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")"
+__base="$(basename "${__file}")"
+cmd="${__base}"
+current_dir="${PWD}"
+cd "${__dir}" || exit 5
+  target_file="${__file}"
+  max_iter=1000
+  iter=0
+  while [[ -L "${target_file}" ]]; do
+    target_file="$(readlink "${target_file}")"
+    cd "$(dirname "${target_file}")" || exit 5
+    target_file="$(basename "${target_file}")"
+
+=== SYSTEM SELECTION ===
+update-alternatives: MPI
+mpi - auto mode
+  link best version is /usr/bin/mpicc.openmpi
+  link currently points to /usr/bin/mpicc.openmpi
+  link mpi is /usr/bin/mpicc
+  slave mpiCC is /usr/bin/mpiCC
+  slave mpiCC.1.gz is /usr/share/man/man1/mpiCC.1.gz
+  slave mpic++ is /usr/bin/mpic++
+  slave mpic++.1.gz is /usr/share/man/man1/mpic++.1.gz
+  slave mpicc.1.gz is /usr/share/man/man1/mpicc.1.gz
+  slave mpicxx is /usr/bin/mpicxx
+  slave mpicxx.1.gz is /usr/share/man/man1/mpicxx.1.gz
+  slave mpif77 is /usr/bin/mpif77
+  slave mpif77.1.gz is /usr/share/man/man1/mpif77.1.gz
+  slave mpif90 is /usr/bin/mpif90
+  slave mpif90.1.gz is /usr/share/man/man1/mpif90.1.gz
+  slave mpifort is /usr/bin/mpifort
+  slave mpifort.1.gz is /usr/share/man/man1/mpifort.1.gz
+/usr/bin/mpicc.mpich - priority 40
+  slave mpiCC: /usr/bin/mpicxx.mpich
+  slave mpic++: /usr/bin/mpicxx.mpich
+  slave mpicxx: /usr/bin/mpicxx.mpich
+  slave mpif77: /usr/bin/mpifort.mpich
+  slave mpif90: /usr/bin/mpifort.mpich
+  slave mpifort: /usr/bin/mpifort.mpich
+/usr/bin/mpicc.openmpi - priority 50
+  slave mpiCC: /usr/bin/mpic++.openmpi
+  slave mpiCC.1.gz: /usr/share/man/man1/mpiCC.openmpi.1.gz
+  slave mpic++: /usr/bin/mpic++.openmpi
+  slave mpic++.1.gz: /usr/share/man/man1/mpic++.openmpi.1.gz
+  slave mpicc.1.gz: /usr/share/man/man1/mpicc.openmpi.1.gz
+  slave mpicxx: /usr/bin/mpic++.openmpi
+  slave mpicxx.1.gz: /usr/share/man/man1/mpicxx.openmpi.1.gz
+  slave mpif77: /usr/bin/mpif77.openmpi
+  slave mpif77.1.gz: /usr/share/man/man1/mpif77.openmpi.1.gz
+  slave mpif90: /usr/bin/mpif90.openmpi
+  slave mpif90.1.gz: /usr/share/man/man1/mpif90.openmpi.1.gz
+  slave mpifort: /usr/bin/mpifort.openmpi
+  slave mpifort.1.gz: /usr/share/man/man1/mpifort.openmpi.1.gz
+
+update-alternatives: mpirun
+mpirun - auto mode
+  link best version is /usr/bin/mpirun.openmpi
+  link currently points to /usr/bin/mpirun.openmpi
+  link mpirun is /usr/bin/mpirun
+  slave mpiexec is /usr/bin/mpiexec
+  slave mpiexec.1.gz is /usr/share/man/man1/mpiexec.1.gz
+  slave mpirun.1.gz is /usr/share/man/man1/mpirun.1.gz
+/usr/bin/mpirun.mpich - priority 40
+  slave mpiexec: /usr/bin/mpiexec.mpich
+/usr/bin/mpirun.openmpi - priority 50
+  slave mpiexec: /usr/bin/mpiexec.openmpi
+  slave mpiexec.1.gz: /usr/share/man/man1/mpiexec.openmpi.1.gz
+  slave mpirun.1.gz: /usr/share/man/man1/mpirun.openmpi.1.gz
+
+Package ownership: caf
+
+Installed MPI / OpenCoarrays packages:
+ii  libcaf-mpich-3t64:amd64                          2.10.3-4                                                        amd64        Co-Array Fortran libraries  (MPICH)
+ii  libcaf-openmpi-3t64:amd64                        2.10.3-4                                                        amd64        Co-Array Fortran libraries  (OpenMPI)
+ii  libcoarrays-dev:amd64                            2.10.3-4                                                        amd64        Co-Array Fortran libraries
+ii  libcoarrays-mpich-dev:amd64                      2.10.3-4                                                        amd64        Co-Array Fortran libraries for - development files (MPICH)
+ii  libcoarrays-openmpi-dev:amd64                    2.10.3-4                                                        amd64        Co-Array Fortran libraries  - development files (OpenMPI)
+ii  libmpich-dev:amd64                               4.3.2-2                                                         amd64        Development files for MPICH
+ii  libmpich12:amd64                                 4.3.2-2                                                         amd64        Shared libraries for MPICH
+ii  libopenmpi-dev                                   5.0.10-1                                                        amd64        high performance message passing library -- header files
+ii  libopenmpi40:amd64                               5.0.10-1                                                        amd64        high performance message passing library -- shared library
+ii  mpich                                            4.3.2-2                                                         amd64        Implementation of the MPI Message Passing Interface standard
+ii  openmpi-bin                                      5.0.10-1                                                        amd64        high performance message passing library -- binaries
+ii  openmpi-common                                   5.0.10-1                                                        all          high performance message passing library -- common files
+
+=== ENVIRONMENT ===
+FC=caf
+CC=<unset>
+CXX=<unset>
+F77=<unset>
+F90=<unset>
+OMPI_FC=<unset>
+OMPI_CC=<unset>
+I_MPI_F90=<unset>
+PATH=/home/dantopa/repos-isomer/github/systems/bin:/home/dantopa/.cargo/bin:/home/dantopa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
+LD_LIBRARY_PATH=<unset>
+
+=== WARNING FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+
+=== DIAGNOSTIC FLAGS ===
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+
+=== OPTIMIZATION FLAGS ===
+-g
+-Og
+-pedantic
+
+=== CANONICAL FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+-g
+-Og
+-pedantic
+
+============================================================
