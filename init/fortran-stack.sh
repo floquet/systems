@@ -14,8 +14,10 @@ q-compiler() {
     echo "FC=${FC:-<unset>}"
 
     echo
-    echo "command -v gfortran"
-    command -v gfortran || true
+    echo "type -a gfortran"
+    type -a gfortran || true
+    echo "Default compiler executable (ignoring alias):"
+    readlink -f "$(type -P gfortran)"
 
     echo
     echo "gfortran --version"
@@ -27,7 +29,7 @@ q-compiler() {
 
     echo
     echo "caf --version"
-    caf --version 2>&1 | grep -i "version"
+    caf --version 2>&1 | grep -i version
 }
 
 # ----------------------------------------------------------------------
@@ -87,7 +89,7 @@ q-mpi() {
 
     echo
     echo "MPI implementation:"
-    mpirun --version 2>&1 | head -n 5 || true
+    mpirun --version 2>&1 | head -n 5
 }
 
 # ----------------------------------------------------------------------
@@ -116,12 +118,16 @@ q-wrappers() {
     fi
 
     echo
-    echo "caf wrapper contents:"
+    printf "\n$ caf --show\n"
+    caf --show
+    echo
+    echo "caf wrapper implementation:"
     local caf_path
     caf_path="$(command -v caf 2>/dev/null)"
 
     if [[ -n "$caf_path" ]]; then
         echo "$caf_path"
+        readlink -f "$caf_path"
         grep -vE "^[[:space:]]*(#|$)" "$caf_path" | head -n 40 2>/dev/null || true
     fi
 }
@@ -189,6 +195,7 @@ q-fortran-stack() {
     q-wrappers
     q-selection
     q-fortran-env
+    q-fortran-flags
 
     echo
     echo "============================================================"
@@ -204,7 +211,23 @@ q-functions() {
     printf "%-20s %s\n" "q-wrappers"      "MPI and CAF wrapper internals"
     printf "%-20s %s\n" "q-selection"     "Alternatives and package selection"
     printf "%-20s %s\n" "q-fortran-env"   "Compiler/MPI environment variables"
+    printf "%-20s %s\n" "q-fortran-flags" "Compiler flag collections"
     printf "%-20s %s\n" "q-fortran-stack" "Run all stack queries"
     printf "%-20s %s\n" "q-functions"     "Show this function catalog"
 }
 
+
+# ----------------------------------------------------------------------
+# Compiler flags
+# ----------------------------------------------------------------------
+
+q-fortran-flags() {
+    printf '\n=== WARNING FLAGS ===\n'
+    printf '%s\n' ${Wflags:-}
+    printf '\n=== DIAGNOSTIC FLAGS ===\n'
+    printf '%s\n' ${fflags:-}
+    printf '\n=== OPTIMIZATION FLAGS ===\n'
+    printf '%s\n' ${oflags:-}
+    printf '\n=== CANONICAL FLAGS ===\n'
+    printf '%s\n' ${allflags:-}
+}

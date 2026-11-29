@@ -1,4 +1,4 @@
-Sat Nov 28 21:05:15 MST 2026
+Sun Nov 29 15:58:43 MST 2026
 
 COMMAND: cat /proc/partitions
 DESCRIPTION: Known block-device partitions
@@ -66,5 +66,5 @@ major minor  #blocks  name
    7       71     232568 loop71
    7       70       4088 loop70
    7       72     241532 loop72
-   8       32  976762584 sdc
-   8       33  976760832 sdc1
+   8       16  976762584 sdb
+   8       17  976760832 sdb1

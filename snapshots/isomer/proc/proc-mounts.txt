@@ -1,4 +1,4 @@
-Sat Nov 28 21:05:15 MST 2026
+Sun Nov 29 15:58:43 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -76,7 +76,6 @@ gvfsd-fuse /run/user/1000/gvfs fuse.gvfsd-fuse rw,nosuid,nodev,relatime,user_id=
 nsfs /run/snapd/ns/bitwarden.mnt nsfs rw 0 0
 /dev/loop31 /snap/snap-store/1489 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop72 /snap/gitkraken/333 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/sdc1 /mnt/mirovia ext4 rw,relatime 0 0
 /dev/loop2 /snap/vivaldi/528 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop4 /snap/brave/711 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop5 /snap/thunderbird/1333 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0

@@ -1,4 +1,4 @@
-Sat Nov 28 21:05:15 MST 2026
+Sun Nov 29 15:58:43 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -32,6 +32,7 @@ declare -f _comp__split_longopt
 declare -f _comp_abspath
 declare -f _comp_as_root
 declare -f _comp_awk
+declare -f _comp_cmd_cd
 declare -f _comp_command
 declare -f _comp_command_offset
 declare -f _comp_compgen
@@ -194,6 +195,7 @@ declare -f pt
 declare -f q-caf
 declare -f q-compiler
 declare -f q-fortran-env
+declare -f q-fortran-flags
 declare -f q-fortran-stack
 declare -f q-functions
 declare -f q-mpi
@@ -879,6 +881,46 @@ _comp_as_root ()
 _comp_awk () 
 { 
     command awk "$@"
+}
+_comp_cmd_cd () 
+{ 
+    local cur prev words cword comp_args;
+    _comp_initialize -- "$@" || return;
+    if [[ $cur == -* ]]; then
+        _comp_compgen_help -c help "$1";
+        compopt +o nospace;
+        return;
+    fi;
+    local i j k;
+    compopt -o filenames;
+    if [[ ! -n ${CDPATH-} || $cur == ?(.)?(.)/* ]]; then
+        _comp_compgen_filedir -d;
+        return;
+    fi;
+    local mark_dirs="" mark_symdirs="";
+    _comp_readline_variable_on mark-directories && mark_dirs=set;
+    _comp_readline_variable_on mark-symlinked-directories && mark_symdirs=set;
+    local paths dirs;
+    _comp_split -F : paths "$CDPATH";
+    for i in "${paths[@]}";
+    do
+        k=${#COMPREPLY[@]};
+        _comp_compgen -v dirs -c "$i/$cur" -- -d;
+        for j in "${dirs[@]}";
+        do
+            if [[ ( -n $mark_symdirs && -L $j || -n $mark_dirs && ! -L $j ) && ! -d ${j#"$i/"} ]]; then
+                j+="/";
+            fi;
+            COMPREPLY[k++]=${j#"$i/"};
+        done;
+    done;
+    _comp_compgen -a filedir -d;
+    if ((${#COMPREPLY[@]} == 1)); then
+        i=${COMPREPLY[0]};
+        if [[ $i == "$cur" && $i != "*/" ]]; then
+            COMPREPLY[0]="${i}/";
+        fi;
+    fi
 }
 _comp_command () 
 { 
@@ -3346,8 +3388,10 @@ q-compiler ()
     echo "=== COMPILER ===";
     echo "FC=${FC:-<unset>}";
     echo;
-    echo "command -v gfortran";
-    command -v gfortran || true;
+    echo "type -a gfortran";
+    type -a gfortran || true;
+    echo "Default compiler executable (ignoring alias):";
+    readlink -f "$(type -P gfortran)";
     echo;
     echo "gfortran --version";
     gfortran-16 --version 2> /dev/null | head -n 2;
@@ -3356,7 +3400,7 @@ q-compiler ()
     command -v caf || true;
     echo;
     echo "caf --version";
-    caf --version 2> /dev/null || true
+    caf --version 2>&1 | grep --color=auto -i version
 }
 q-fortran-env () 
 { 
@@ -3373,6 +3417,17 @@ q-fortran-env ()
     printf 'PATH=%s\n' "$PATH";
     printf 'LD_LIBRARY_PATH=%s\n' "${LD_LIBRARY_PATH:-<unset>}"
 }
+q-fortran-flags () 
+{ 
+    printf '\n=== WARNING FLAGS ===\n';
+    printf '%s\n' ${Wflags:-};
+    printf '\n=== DIAGNOSTIC FLAGS ===\n';
+    printf '%s\n' ${fflags:-};
+    printf '\n=== OPTIMIZATION FLAGS ===\n';
+    printf '%s\n' ${oflags:-};
+    printf '\n=== CANONICAL FLAGS ===\n';
+    printf '%s\n' ${allflags:-}
+}
 q-fortran-stack () 
 { 
     echo;
@@ -3385,6 +3440,7 @@ q-fortran-stack ()
     q-wrappers;
     q-selection;
     q-fortran-env;
+    q-fortran-flags;
     echo;
     echo "============================================================"
 }
@@ -3399,6 +3455,7 @@ q-functions ()
     printf "%-20s %s\n" "q-wrappers" "MPI and CAF wrapper internals";
     printf "%-20s %s\n" "q-selection" "Alternatives and package selection";
     printf "%-20s %s\n" "q-fortran-env" "Compiler/MPI environment variables";
+    printf "%-20s %s\n" "q-fortran-flags" "Compiler flag collections";
     printf "%-20s %s\n" "q-fortran-stack" "Run all stack queries";
     printf "%-20s %s\n" "q-functions" "Show this function catalog"
 }
@@ -3422,7 +3479,7 @@ q-mpi ()
     type -a mpiexec 2> /dev/null || true;
     echo;
     echo "MPI implementation:";
-    mpirun --version 2> /dev/null | head -n 5 || true
+    mpirun --version 2>&1 | head -n 5
 }
 q-selection () 
 { 
@@ -3460,12 +3517,16 @@ q-wrappers ()
         mpifort --showme:link 2> /dev/null || true;
     fi;
     echo;
-    echo "caf wrapper contents:";
+    printf "\n$ caf --show\n";
+    caf --show;
+    echo;
+    echo "caf wrapper implementation:";
     local caf_path;
     caf_path="$(command -v caf 2> /dev/null)";
     if [[ -n "$caf_path" ]]; then
         echo "$caf_path";
-        head -n 40 "$caf_path" 2> /dev/null || true;
+        readlink -f "$caf_path";
+        grep --color=auto -vE "^[[:space:]]*(#|$)" "$caf_path" | head -n 40 2> /dev/null || true;
     fi
 }
 quote () 
