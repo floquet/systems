@@ -1,6 +1,8 @@
 #!/usr/bin/env bash
 printf "%s\n" "$(date), $(tput bold)${BASH_SOURCE[0]}$(tput sgr0)"
 
+# invocation: source fortran-stack.sh
+
 # ----------------------------------------------------------------------
 # Compiler
 # ----------------------------------------------------------------------
@@ -25,7 +27,7 @@ q-compiler() {
 
     echo
     echo "caf --version"
-    caf --version 2>/dev/null || true
+    caf --version 2>&1 | grep -i "version"
 }
 
 # ----------------------------------------------------------------------
@@ -85,7 +87,7 @@ q-mpi() {
 
     echo
     echo "MPI implementation:"
-    mpirun --version 2>/dev/null | head -n 5 || true
+    mpirun --version 2>&1 | head -n 5 || true
 }
 
 # ----------------------------------------------------------------------
@@ -120,7 +122,7 @@ q-wrappers() {
 
     if [[ -n "$caf_path" ]]; then
         echo "$caf_path"
-        head -n 40 "$caf_path" 2>/dev/null || true
+        grep -vE "^[[:space:]]*(#|$)" "$caf_path" | head -n 40 2>/dev/null || true
     fi
 }
 

@@ -7,6 +7,7 @@ printf "%s\n" "$(date), $(tput bold)${BASH_SOURCE[0]}$(tput sgr0)"
 
 alias gcc=gcc-16
 alias gfortran=gfortran-16
+export GFORTRAN=gfortran-16
 
 export FC=caf
 
@@ -75,10 +76,10 @@ export allflags="${Wflags} ${fflags} ${oflags}"
 # Inspection
 # ----------------------------------------------------------------------
 
-alias echogf='echo "$allflags"'
-alias echowf='echo "$Wflags"'
-alias echoff='echo "$fflags"'
-alias echoof='echo "$oflags"'
+alias echogf='printf "%s\n" "$allflags"'
+alias echowf='printf "%s\n" "$Wflags"'
+alias echoff='printf "%s\n" "$fflags"'
+alias echoof='printf "%s\n" "$oflags"'
 
 # ----------------------------------------------------------------------
 # Compile a single .f08 source
