@@ -17,6 +17,7 @@ pRecorder="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 # aliases, functions, shell variables, and shell options.
 source "${pRecorder}/record-alias.sh"
 source "${pRecorder}/record-env.sh"
+source "${pRecorder}/record-fortran.sh"
 source "${pRecorder}/record-functions.sh"
 source "${pRecorder}/record-shell-options.sh"
 
