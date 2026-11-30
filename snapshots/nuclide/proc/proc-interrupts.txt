@@ -1,4 +1,4 @@
-Wed Nov 25 14:59:54 MST 2026
+Mon Nov 30 11:17:45 MST 2026
 
 COMMAND: cat /proc/interrupts
 DESCRIPTION: Interrupt counts and IRQ information
@@ -7,27 +7,27 @@ DESCRIPTION: Interrupt counts and IRQ information
   8:          0          0          0          0          0          0          0          0          0          0          0          0  IO-APIC   8-edge      rtc0
   9:          0          0          0          0          0          0          0          0          0          0          0          0  IO-APIC   9-fasteoi   acpi
  24:          0          1          0          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   0-edge      virtio0-config
- 25:          0          0       2998          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   1-edge      virtio0-virtqueues
- 26:          0          0          0          0          1          0          0          0          0          0          0          0 HV-PCI-MSIX-2462:00:00.0   0-edge      virtio1-config
- 27:          0          0          0          0          0         25          0          0          0          0          0          0 HV-PCI-MSIX-2462:00:00.0   1-edge      virtio1-hiprio
- 28:          0          0          0          0          0          0          0          0          0          0          0        205 HV-PCI-MSIX-2462:00:00.0   2-edge      virtio1-requests.0
+ 25:          0          0       1221          0          0          0          0          0          0          0          0          0 HV-PCI-MSIX-5582:00:00.0   1-edge      virtio0-virtqueues
+ 26:          0          0          0          0          1          0          0          0          0          0          0          0 HV-PCI-MSIX-60ef:00:00.0   0-edge      virtio1-config
+ 27:          0          0          0          0          0          1          0          0          0          0          0          0 HV-PCI-MSIX-60ef:00:00.0   1-edge      virtio1-hiprio
+ 28:          0          0          0          0          0          0          0          0          0          0          0         10 HV-PCI-MSIX-60ef:00:00.0   2-edge      virtio1-requests.0
 NMI:          0          0          0          0          0          0          0          0          0          0          0          0   Non-maskable interrupts
 LOC:          0          0          0          0          0          0          0          0          0          0          0          0   Local timer interrupts
 SPU:          0          0          0          0          0          0          0          0          0          0          0          0   Spurious interrupts
 PMI:          0          0          0          0          0          0          0          0          0          0          0          0   Performance monitoring interrupts
-IWI:          1          0          0          0          0          0          0          0          0          0          0          0   IRQ work interrupts
+IWI:          0          0          0          0          0          0          0          0          0          0          0          0   IRQ work interrupts
 RTR:          0          0          0          0          0          0          0          0          0          0          0          0   APIC ICR read retries
-RES:       3524       1364       4354       2180       2882       1594       2680       1649       2966       1533       3046       1647   Rescheduling interrupts
-CAL:     129930      67691     152400      73934     149368      83644     126503      57655     103750      53783     136556      60308   Function call interrupts
+RES:        364        269        296        246        433        415        375        488        433        230        392        363   Rescheduling interrupts
+CAL:       7964       9123       6422      11556      10708      12742      12477       9552       9998       7920       9667      15516   Function call interrupts
 TLB:          0          0          0          0          0          0          0          0          0          0          0          0   TLB shootdowns
 TRM:          0          0          0          0          0          0          0          0          0          0          0          0   Thermal event interrupts
 THR:          0          0          0          0          0          0          0          0          0          0          0          0   Threshold APIC interrupts
 DFR:          0          0          0          0          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
 MCE:          0          0          0          0          0          0          0          0          0          0          0          0   Machine check exceptions
-MCP:         60         60         60         60         60         60         60         60         60         60         60         60   Machine check polls
-HYP:     193627      62801      66105        139        471         55         57        810       2670       1060        551       3323   Hypervisor callback interrupts
+MCP:          1          1          1          1          1          1          1          1          1          1          1          1   Machine check polls
+HYP:      31796       1967       5147         32          3          2         11          2          6         20          3         14   Hypervisor callback interrupts
 HRE:          0          0          0          0          0          0          0          0          0          0          0          0   Hyper-V reenlightenment interrupts
-HVS:     315910     226117     395745     181294     304220     112576     386130     227846     254018      67347     321654     143553   Hyper-V stimer0 interrupts
+HVS:       3868       1704       2133       1668       2147       1600       2138       2431       2880       1078       1602       1719   Hyper-V stimer0 interrupts
 ERR:          0
 MIS:          0
 PIN:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt notification event
