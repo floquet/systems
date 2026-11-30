@@ -1,43 +1,43 @@
-Mon Nov 30 14:11:16 MST 2026
+Mon Nov 30 14:37:42 MST 2026
 
 COMMAND: cat /proc/meminfo
 DESCRIPTION: Detailed memory statistics
 
 MemTotal:       10183308 kB
-MemFree:         7977076 kB
-MemAvailable:    9248596 kB
-Buffers:          154956 kB
-Cached:           569552 kB
+MemFree:         7435796 kB
+MemAvailable:    9085048 kB
+Buffers:          194448 kB
+Cached:           906816 kB
 SwapCached:            0 kB
-Active:           320956 kB
-Inactive:         618748 kB
-Active(anon):       6184 kB
-Inactive(anon):   230984 kB
-Active(file):     314772 kB
-Inactive(file):   387764 kB
+Active:           468632 kB
+Inactive:         980072 kB
+Active(anon):       6476 kB
+Inactive(anon):   374848 kB
+Active(file):     462156 kB
+Inactive(file):   605224 kB
 Unevictable:           0 kB
 Mlocked:               0 kB
 SwapTotal:       3145728 kB
 SwapFree:        3145728 kB
 Dirty:                20 kB
 Writeback:             0 kB
-AnonPages:        215064 kB
-Mapped:           266328 kB
-Shmem:             22064 kB
-KReclaimable:     773772 kB
-Slab:             898356 kB
-SReclaimable:     773772 kB
-SUnreclaim:       124584 kB
-KernelStack:        5808 kB
-PageTables:        16856 kB
+AnonPages:        347936 kB
+Mapped:           343488 kB
+Shmem:             34000 kB
+KReclaimable:     786660 kB
+Slab:             915112 kB
+SReclaimable:     786660 kB
+SUnreclaim:       128452 kB
+KernelStack:        6776 kB
+PageTables:        18804 kB
 SecPageTables:         0 kB
 NFS_Unstable:          0 kB
 Bounce:                0 kB
 WritebackTmp:          0 kB
 CommitLimit:     8237380 kB
-Committed_AS:    1382652 kB
+Committed_AS:    2056684 kB
 VmallocTotal:   34359738367 kB
-VmallocUsed:       34688 kB
+VmallocUsed:       35816 kB
 VmallocChunk:          0 kB
 Percpu:             7936 kB
 HardwareCorrupted:     0 kB
@@ -45,7 +45,7 @@ AnonHugePages:         0 kB
 ShmemHugePages:        0 kB
 ShmemPmdMapped:        0 kB
 FileHugePages:         0 kB
-FilePmdMapped:         0 kB
+FilePmdMapped:      8192 kB
 Unaccepted:            0 kB
 Balloon:               0 kB
 HugePages_Total:       0
