@@ -1,4 +1,4 @@
-Mon Nov 30 11:27:30 MST 2026
+Mon Nov 30 13:51:56 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 10.255.255.254/32 ::1/128 
@@ -62,4 +62,4 @@ tcp   LISTEN 0      4096            [::1]:631          [::]:*
 tcp   LISTEN 0      4096             [::]:22           [::]:*          
 
 COMMAND: ip neigh
-172.21.96.1 dev eth0 lladdr 00:15:5d:27:5e:65 REACHABLE 
+172.21.96.1 dev eth0 lladdr 00:15:5d:27:5e:65 STALE 

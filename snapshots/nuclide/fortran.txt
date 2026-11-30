@@ -1,0 +1,245 @@
+Mon Nov 30 13:51:55 MST 2026
+nuclide
+dantopa
+
+============================================================
+ FORTRAN / CAF / MPI STACK
+============================================================
+
+=== COMPILER ===
+FC=caf
+
+type -a gfortran
+gfortran is aliased to `gfortran-16'
+gfortran is /usr/bin/gfortran
+gfortran is /bin/gfortran
+Default compiler executable (ignoring alias):
+/usr/bin/x86_64-linux-gnu-gfortran-15
+
+gfortran --version
+GNU Fortran (Ubuntu 16-20260322-1ubuntu1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+command -v caf
+/usr/bin/caf
+
+caf --version
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.9.2)
+
+=== CAF / OPENCOARRAYS ===
+caf:
+caf is /usr/bin/caf
+caf is /bin/caf
+
+cafrun:
+cafrun is /usr/bin/cafrun
+cafrun is /bin/cafrun
+
+caf wrapper:
+/usr/bin/caf
+
+cafrun wrapper:
+/usr/bin/cafrun
+
+OpenCoarrays libraries:
+	libcaf_mpich.so.3 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so.3
+	libcaf_mpich.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so
+
+=== MPI ===
+mpicc:
+mpicc is /usr/bin/mpicc
+mpicc is /bin/mpicc
+
+mpifort:
+mpifort is /usr/bin/mpifort
+mpifort is /bin/mpifort
+
+mpif90:
+mpif90 is /usr/bin/mpif90
+mpif90 is /bin/mpif90
+
+mpirun:
+mpirun is /usr/bin/mpirun
+mpirun is /bin/mpirun
+
+mpiexec:
+mpiexec is /usr/bin/mpiexec
+mpiexec is /bin/mpiexec
+
+MPI implementation:
+HYDRA build details:
+    Version:                                 4.3.2
+    Release Date:                            Mon Oct  6 11:14:20 AM CDT 2025
+    CC:                              gcc -Wdate-time -D_FORTIFY_SOURCE=3 -g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fdebug-prefix-map=/build/mpich-f8z5Zh/mpich-4.3.2=/usr/src/mpich-4.3.2-2 -Wl,-Bsymbolic-functions -flto=auto -ffat-lto-objects -Wl,-z,relro -Wl,-z,now 
+    Configure options:                       '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--with-hwloc-prefix=/usr' '--with-device=ch4:ucx' 'FFLAGS=-O2 -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -fcf-protection -fdebug-prefix-map=/build/mpich-f8z5Zh/mpich-4.3.2=/usr/src/mpich-4.3.2-2 -fallow-invalid-boz -fallow-argument-mismatch' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -Werror=implicit-function-declaration -fno-omit-frame-pointer -mno-omit-leaf-frame-pointer -flto=auto -ffat-lto-objects -fstack-protector-strong -fstack-clash-protection -Wformat -Werror=format-security -fcf-protection -fdebug-prefix-map=/build/mpich-f8z5Zh/mpich-4.3.2=/usr/src/mpich-4.3.2-2' 'LDFLAGS=-Wl,-Bsymbolic-functions -flto=auto -ffat-lto-objects -Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=3'
+
+=== WRAPPERS ===
+mpifort --showme
+
+mpifort --showme:command
+
+mpifort --showme:compile
+
+mpifort --showme:link
+
+
+$ caf --show
+/usr/bin/mpif90.mpich -I/usr/lib/x86_64-linux-gnu/fortran/ -fcoarray=lib ${@} /usr/lib/x86_64-linux-gnu/open-coarrays/mpich/lib/libcaf_mpich.a
+
+caf wrapper implementation:
+/usr/bin/caf
+/usr/lib/x86_64-linux-gnu/open-coarrays/mpich/bin/caf
+set -o errexit
+set -o errtrace
+set -o nounset
+set -o pipefail
+caf_version='2.9.2' # fetched from `git describe` and/or
+oca_compiler="true" # True for GFortran > 5.0.0
+cafc="/usr/bin/mpif90.mpich"
+if [[ "${cafc}" == @*@ ]]; then
+  cafc=gfortran
+fi
+caf_mod_dir=""    # location of extensions module, needed for non-OCA compilers
+mod_dir_flag="-I"
+mpi_link_flags=() # e.g. `pkg-config
+mpi_compile_flags=()
+caf_libs=(lib/libcaf_mpich.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+mpi_libs=() # e.g. `pkg-config --libs-only-l` or full paths
+if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
+  __i_am_main_script="0" # false
+  if [[ "${__usage+x}" ]]; then
+    if [[ "${BASH_SOURCE[1]}" == "${0}" ]]; then
+      __i_am_main_script="1" # true
+    fi
+    __caf_tmp_source_idx=1
+  fi
+else
+  __i_am_main_script="1" # true
+fi
+__dir="$(cd "$(dirname "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")" && pwd)"
+__file="${__dir}/$(basename "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")"
+__base="$(basename "${__file}")"
+cmd="${__base}"
+current_dir="${PWD}"
+cd "${__dir}" || exit 5
+  target_file="${__file}"
+  max_iter=1000
+  iter=0
+  while [[ -L "${target_file}" ]]; do
+    target_file="$(readlink "${target_file}")"
+    cd "$(dirname "${target_file}")" || exit 5
+    target_file="$(basename "${target_file}")"
+
+=== SYSTEM SELECTION ===
+update-alternatives: MPI
+mpi - auto mode
+  link best version is /usr/bin/mpicc.mpich
+  link currently points to /usr/bin/mpicc.mpich
+  link mpi is /usr/bin/mpicc
+  slave mpiCC is /usr/bin/mpiCC
+  slave mpic++ is /usr/bin/mpic++
+  slave mpicxx is /usr/bin/mpicxx
+  slave mpif77 is /usr/bin/mpif77
+  slave mpif90 is /usr/bin/mpif90
+  slave mpifort is /usr/bin/mpifort
+/usr/bin/mpicc.mpich - priority 40
+  slave mpiCC: /usr/bin/mpicxx.mpich
+  slave mpic++: /usr/bin/mpicxx.mpich
+  slave mpicxx: /usr/bin/mpicxx.mpich
+  slave mpif77: /usr/bin/mpifort.mpich
+  slave mpif90: /usr/bin/mpifort.mpich
+  slave mpifort: /usr/bin/mpifort.mpich
+
+update-alternatives: mpirun
+mpirun - auto mode
+  link best version is /usr/bin/mpirun.mpich
+  link currently points to /usr/bin/mpirun.mpich
+  link mpirun is /usr/bin/mpirun
+  slave mpiexec is /usr/bin/mpiexec
+/usr/bin/mpirun.mpich - priority 40
+  slave mpiexec: /usr/bin/mpiexec.mpich
+
+Package ownership: caf
+
+Installed MPI / OpenCoarrays packages:
+ii  libcaf-mpich-3t64:amd64                         2.10.3-4                                   amd64        Co-Array Fortran libraries  (MPICH)
+ii  libcoarrays-dev:amd64                           2.10.3-4                                   amd64        Co-Array Fortran libraries
+ii  libcoarrays-mpich-dev:amd64                     2.10.3-4                                   amd64        Co-Array Fortran libraries for - development files (MPICH)
+ii  libmpich-dev:amd64                              4.3.2-2                                    amd64        Development files for MPICH
+ii  libmpich12:amd64                                4.3.2-2                                    amd64        Shared libraries for MPICH
+ii  libopenmpi40:amd64                              5.0.10-1                                   amd64        high performance message passing library -- shared library
+ii  mpich                                           4.3.2-2                                    amd64        Implementation of the MPI Message Passing Interface standard
+
+=== ENVIRONMENT ===
+FC=caf
+CC=<unset>
+CXX=<unset>
+F77=<unset>
+F90=<unset>
+OMPI_FC=<unset>
+OMPI_CC=<unset>
+I_MPI_F90=<unset>
+PATH=/home/dantopa/repos-nuclide/github/systems/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/WINDOWS/system32:/mnt/c/WINDOWS:/mnt/c/WINDOWS/System32/Wbem:/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/:/mnt/c/WINDOWS/System32/OpenSSH/:/mnt/c/Program Files/dotnet/:/mnt/c/Program Files/Microsoft VS Code/bin:/mnt/c/EngTools/Git/cmd:/mnt/c/Program Files/PowerShell/7/:/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/:/mnt/c/Users/daniel.topa/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/daniel.topa/AppData/Local/Programs/MiKTeX/miktex/bin/x64/:/mnt/c/Users/daniel.topa/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/daniel.topa/AppData/Local/Programs/VSCodium/bin
+LD_LIBRARY_PATH=<unset>
+
+=== WARNING FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+
+=== DIAGNOSTIC FLAGS ===
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+
+=== OPTIMIZATION FLAGS ===
+-g
+-Og
+-pedantic
+
+=== CANONICAL FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+-g
+-Og
+-pedantic
+
+============================================================
