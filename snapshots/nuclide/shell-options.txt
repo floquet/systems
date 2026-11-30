@@ -1,4 +1,4 @@
-Mon Nov 30 11:17:45 MST 2026
+Mon Nov 30 11:27:16 MST 2026
 
 COMMAND: set -o
 allexport      	off
@@ -73,7 +73,7 @@ shopt -u lastpipe
 shopt -u lithist
 shopt -u localvar_inherit
 shopt -u localvar_unset
-shopt -s login_shell
+shopt -u login_shell
 shopt -u mailwarn
 shopt -u no_empty_cmd_completion
 shopt -u nocaseglob
@@ -91,7 +91,7 @@ shopt -u varredir_close
 shopt -u xpg_echo
 
 COMMAND: umask -p
-umask 0002
+umask 0022
 
 COMMAND: ulimit -a
 real-time non-blocking time  (microseconds, -R) unlimited
