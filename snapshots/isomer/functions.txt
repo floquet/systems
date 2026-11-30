@@ -1,4 +1,4 @@
-Sun Nov 29 15:58:43 MST 2026
+Sun Nov 29 21:36:23 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -32,7 +32,6 @@ declare -f _comp__split_longopt
 declare -f _comp_abspath
 declare -f _comp_as_root
 declare -f _comp_awk
-declare -f _comp_cmd_cd
 declare -f _comp_command
 declare -f _comp_command_offset
 declare -f _comp_compgen
@@ -200,6 +199,10 @@ declare -f q-fortran-stack
 declare -f q-functions
 declare -f q-mpi
 declare -f q-selection
+declare -f q-symlinks
+declare -f q-symlinks-broken
+declare -f q-symlinks-functions
+declare -f q-symlinks-summary
 declare -f q-wrappers
 declare -f quote
 declare -f quote_readline
@@ -881,46 +884,6 @@ _comp_as_root ()
 _comp_awk () 
 { 
     command awk "$@"
-}
-_comp_cmd_cd () 
-{ 
-    local cur prev words cword comp_args;
-    _comp_initialize -- "$@" || return;
-    if [[ $cur == -* ]]; then
-        _comp_compgen_help -c help "$1";
-        compopt +o nospace;
-        return;
-    fi;
-    local i j k;
-    compopt -o filenames;
-    if [[ ! -n ${CDPATH-} || $cur == ?(.)?(.)/* ]]; then
-        _comp_compgen_filedir -d;
-        return;
-    fi;
-    local mark_dirs="" mark_symdirs="";
-    _comp_readline_variable_on mark-directories && mark_dirs=set;
-    _comp_readline_variable_on mark-symlinked-directories && mark_symdirs=set;
-    local paths dirs;
-    _comp_split -F : paths "$CDPATH";
-    for i in "${paths[@]}";
-    do
-        k=${#COMPREPLY[@]};
-        _comp_compgen -v dirs -c "$i/$cur" -- -d;
-        for j in "${dirs[@]}";
-        do
-            if [[ ( -n $mark_symdirs && -L $j || -n $mark_dirs && ! -L $j ) && ! -d ${j#"$i/"} ]]; then
-                j+="/";
-            fi;
-            COMPREPLY[k++]=${j#"$i/"};
-        done;
-    done;
-    _comp_compgen -a filedir -d;
-    if ((${#COMPREPLY[@]} == 1)); then
-        i=${COMPREPLY[0]};
-        if [[ $i == "$cur" && $i != "*/" ]]; then
-            COMPREPLY[0]="${i}/";
-        fi;
-    fi
 }
 _comp_command () 
 { 
@@ -3498,6 +3461,41 @@ q-selection ()
     echo;
     echo "Installed MPI / OpenCoarrays packages:";
     dpkg -l 2> /dev/null | grep --color=auto -Ei 'openmpi|mpich|coarray|caf|open-coarrays' || true
+}
+q-symlinks () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "All symbolic links:";
+    find "${directory}" -type l -printf '%p -> %l\n'
+}
+q-symlinks-broken () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "Broken symbolic links:";
+    find "${directory}" -xtype l -printf '%p -> %l\n'
+}
+q-symlinks-functions () 
+{ 
+    printf "\n%s\n\n" "Symbolic link interrogation functions:";
+    printf "  %-24s %s\n" "q-symlinks" "Inventory all symbolic links" "q-symlinks-broken" "Identify broken symbolic links" "q-symlinks-summary" "Summarize symbolic link integrity" "q-symlinks-functions" "Display this function catalogue";
+    printf "\n%s\n" "Usage: q-symlinks[-broken|-summary] [directory]";
+    printf "%s\n" "Default directory: current working directory";
+    printf "%s\n" "Searches are recursive and read-only."
+}
+q-symlinks-summary () 
+{ 
+    local directory total broken;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    total="$(find "${directory}" -type l -printf '.' | wc -c)";
+    broken="$(find "${directory}" -xtype l -printf '.' | wc -c)";
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "Total symbolic links:  %8d\n" "${total}";
+    printf "Valid symbolic links:  %8d\n" "$((total - broken))";
+    printf "Broken symbolic links: %8d\n" "${broken}"
 }
 q-wrappers () 
 { 
