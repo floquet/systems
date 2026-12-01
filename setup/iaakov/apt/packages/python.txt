@@ -50,6 +50,7 @@ python3-pytest
 python3-openpyxl
 python3-xlrd
 python3-xlsxwriter
+python3-openpyxl
 
 # Interactive Python
 ipython3
@@ -73,6 +74,9 @@ python3-jsonschema
 
 # Documentation
 python3-sphinx
+
+# previous milleniumm computing
+python3-openpyxl
 
 # Code quality and coverage
 pylint
