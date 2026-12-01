@@ -1,4 +1,4 @@
-Mon Nov 30 20:11:55 MST 2026
+Mon Nov 30 21:10:46 MST 2026
 isomer
 dantopa
 
@@ -49,48 +49,44 @@ OpenCoarrays libraries:
 
 === MPI ===
 mpicc:
-mpicc is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin/mpicc
 mpicc is /usr/bin/mpicc
 mpicc is /bin/mpicc
 
 mpifort:
-mpifort is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin/mpifort
 mpifort is /usr/bin/mpifort
 mpifort is /bin/mpifort
 
 mpif90:
-mpif90 is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin/mpif90
 mpif90 is /usr/bin/mpif90
 mpif90 is /bin/mpif90
 
 mpirun:
-mpirun is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin/mpirun
 mpirun is /usr/bin/mpirun
 mpirun is /bin/mpirun
 
 mpiexec:
-mpiexec is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin/mpiexec
 mpiexec is /usr/bin/mpiexec
 mpiexec is /bin/mpiexec
 
 MPI implementation:
-mpirun (Open MPI) 5.0.10
-
-Report bugs to https://www.open-mpi.org/community/help/
-
+--------------------------------------------------------------------------
+Sorry!  You were supposed to get help about:
+    version
+But I couldn't open the help file:
+    /usr/lib/x86_64-linux-gnu/pmix2/share/pmix/help-schizo-ompi.txt: No such file or directory
 
 === WRAPPERS ===
 mpifort --showme
-/usr/bin/gfortran -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/include -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -L/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -Wl,-rpath -Wl,/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+gfortran-15 -I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 
 mpifort --showme:command
-/usr/bin/gfortran
+gfortran-15
 
 mpifort --showme:compile
--I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/include -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib
+-I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include
 
 mpifort --showme:link
--I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/include -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -L/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -Wl,-rpath -Wl,/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+-I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 
 
 $ caf --show
@@ -221,7 +217,7 @@ F90=<unset>
 OMPI_FC=<unset>
 OMPI_CC=<unset>
 I_MPI_F90=<unset>
-PATH=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openssh-10.3p1-zcbs7fo443ef5zb7o5mcalzaz532lrts/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/tar-1.35-ycreyzakazupyl4nwkcg5idlx6sjn7me/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/bzip2-1.0.8-zobujap4l7hy7lhm6s3v4io6edf6nswi/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/pigz-2.8-irsgneeml7i45zidjklvudlvpwkab5zm/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/zstd-1.5.7-mcgr6rarwa5o5v5uvqnmnkmkxpluzqq6/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/xz-5.8.3-55huk62q62d65enuhdqbmidrzt4hoont/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openmpi-5.0.10-uon3igak3eu3um6b56w7ancefezlidw2/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/icu4c-74.2-fc5gbuqtd7fz7fwv5h3gcuztca32fzw2/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/python-3.14.5-tgia2bzue2ve74lahsjkajeltqwvqjdw/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/numactl-2.0.19-2d3dc6fc7jvxc2cbd4ltdk5idznghrsk/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openssh-10.3p1-zcbs7fo443ef5zb7o5mcalzaz532lrts/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/prrte-4.1.0-56a6oe7av4qjedqdidqsdyurkcneeuhb/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/expat-2.8.5-hbvm6ex4devpeymqnlgx5kw7ewqhbzjb/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/gdbm-1.26-omwqp3wh4bjnl4i6qyudukiogt7f34zc/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/sqlite-3.53.1-zqyjmeq6kvmmojioz3wlozcxnx4ims42/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/util-linux-uuid-2.41-6myrerb5hud3h7lgst5r3hozmk3fn3ze/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/krb5-1.22.2-acgkc6mohwjmqiqk5qzltllrkeolil64/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/pmix-6.1.0-pv5crf3xew3frz4flo5fi4ae2gcnai6i/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/readline-8.3-ijlhw46cudqbcqfmlvycqc3bo74olafm/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/gettext-1.0-gqifhkie2ymphtjetqxh5dwuusnpnjlh/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/hwloc-2.13.0-vxdcibmzoiyuwo4zox34qj2s52gyyixj/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libevent-2.1.12-ikbpzd33k36bjoxdldgndjhxljjufiih/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/tar-1.35-ycreyzakazupyl4nwkcg5idlx6sjn7me/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libxml2-2.15.3-ldwalog4eh2yxq76htprpix3i7sqdovg/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ncurses-6.6-ysmg62sukc42xs4ctbxxjx6zjkxqcoef/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/openssl-3.5.5-j2hpdlfuzxckv3dc3g3kx7yi33bffnjl/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/bzip2-1.0.8-zobujap4l7hy7lhm6s3v4io6edf6nswi/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/pigz-2.8-irsgneeml7i45zidjklvudlvpwkab5zm/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/zstd-1.5.7-mcgr6rarwa5o5v5uvqnmnkmkxpluzqq6/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libiconv-1.18-q5femyauve76qswbyavanv77dsvu5wod/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/xz-5.8.3-55huk62q62d65enuhdqbmidrzt4hoont/bin:/home/dantopa/spacktivity/genesis/bin:/home/dantopa/repos-isomer/github/systems/bin:/home/dantopa/.cargo/bin:/home/dantopa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
+PATH=/home/dantopa/repos-isomer/github/systems/bin:/home/dantopa/.cargo/bin:/home/dantopa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
 LD_LIBRARY_PATH=<unset>
 
 === WARNING FLAGS ===
