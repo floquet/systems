@@ -26,6 +26,7 @@ source "${pInit}/ptyxis.sh"
 source "${pInit}/spack-bootstrap.sh"
 source "${pInit}/screenshot.sh"
 source "${pInit}/ssh.sh"
+source "${pInit}/symlinks.sh"
 source "${pInit}/vim.sh"
 source "${pInit}/recorder.sh"
 

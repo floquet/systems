@@ -20,7 +20,7 @@ new_step "Secure Permissions"
 new_step "Start ssh agent"
     eval "$(ssh-agent -s)"
 
-new_step "Sdd ssh key"
+new_step "Add ssh key"
     ssh-add ~/.ssh/${key_name}
 
 new_step "Output Public Key to use with Github (https://gitlab.com/-/user_settings/ssh_keys)"

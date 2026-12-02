@@ -2,7 +2,7 @@
 #
 # Git and repository rescue tools
 
-git
+git-all
 git-lfs
 openssh-client
 
