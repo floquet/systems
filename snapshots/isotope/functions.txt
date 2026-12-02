@@ -1,4 +1,4 @@
-Tue Dec 01 18:41:06 MST 2026
+Tue Dec 01 18:41:40 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -462,10 +462,15 @@ declare -f pt
 declare -f q-caf
 declare -f q-compiler
 declare -f q-fortran-env
+declare -f q-fortran-flags
 declare -f q-fortran-stack
 declare -f q-functions
 declare -f q-mpi
 declare -f q-selection
+declare -f q-symlinks
+declare -f q-symlinks-broken
+declare -f q-symlinks-functions
+declare -f q-symlinks-summary
 declare -f q-wrappers
 declare -f quote
 declare -f quote_readline
@@ -5760,8 +5765,10 @@ q-compiler ()
     echo "=== COMPILER ===";
     echo "FC=${FC:-<unset>}";
     echo;
-    echo "command -v gfortran";
-    command -v gfortran || true;
+    echo "type -a gfortran";
+    type -a gfortran || true;
+    echo "Default compiler executable (ignoring alias):";
+    readlink -f "$(type -P gfortran)";
     echo;
     echo "gfortran --version";
     gfortran-16 --version 2> /dev/null | head -n 2;
@@ -5770,7 +5777,7 @@ q-compiler ()
     command -v caf || true;
     echo;
     echo "caf --version";
-    caf --version 2> /dev/null || true
+    caf --version 2>&1 | grep --color=auto -i version
 }
 q-fortran-env () 
 { 
@@ -5787,6 +5794,17 @@ q-fortran-env ()
     printf 'PATH=%s\n' "$PATH";
     printf 'LD_LIBRARY_PATH=%s\n' "${LD_LIBRARY_PATH:-<unset>}"
 }
+q-fortran-flags () 
+{ 
+    printf '\n=== WARNING FLAGS ===\n';
+    printf '%s\n' ${Wflags:-};
+    printf '\n=== DIAGNOSTIC FLAGS ===\n';
+    printf '%s\n' ${fflags:-};
+    printf '\n=== OPTIMIZATION FLAGS ===\n';
+    printf '%s\n' ${oflags:-};
+    printf '\n=== CANONICAL FLAGS ===\n';
+    printf '%s\n' ${allflags:-}
+}
 q-fortran-stack () 
 { 
     echo;
@@ -5799,6 +5817,7 @@ q-fortran-stack ()
     q-wrappers;
     q-selection;
     q-fortran-env;
+    q-fortran-flags;
     echo;
     echo "============================================================"
 }
@@ -5813,6 +5832,7 @@ q-functions ()
     printf "%-20s %s\n" "q-wrappers" "MPI and CAF wrapper internals";
     printf "%-20s %s\n" "q-selection" "Alternatives and package selection";
     printf "%-20s %s\n" "q-fortran-env" "Compiler/MPI environment variables";
+    printf "%-20s %s\n" "q-fortran-flags" "Compiler flag collections";
     printf "%-20s %s\n" "q-fortran-stack" "Run all stack queries";
     printf "%-20s %s\n" "q-functions" "Show this function catalog"
 }
@@ -5836,7 +5856,7 @@ q-mpi ()
     type -a mpiexec 2> /dev/null || true;
     echo;
     echo "MPI implementation:";
-    mpirun --version 2> /dev/null | head -n 5 || true
+    mpirun --version 2>&1 | head -n 5
 }
 q-selection () 
 { 
@@ -5856,6 +5876,41 @@ q-selection ()
     echo "Installed MPI / OpenCoarrays packages:";
     dpkg -l 2> /dev/null | grep --color=auto -Ei 'openmpi|mpich|coarray|caf|open-coarrays' || true
 }
+q-symlinks () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "All symbolic links:";
+    find "${directory}" -type l -printf '%p -> %l\n'
+}
+q-symlinks-broken () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "Broken symbolic links:";
+    find "${directory}" -xtype l -printf '%p -> %l\n'
+}
+q-symlinks-functions () 
+{ 
+    printf "\n%s\n\n" "Symbolic link interrogation functions:";
+    printf "  %-24s %s\n" "q-symlinks" "Inventory all symbolic links" "q-symlinks-broken" "Identify broken symbolic links" "q-symlinks-summary" "Summarize symbolic link integrity" "q-symlinks-functions" "Display this function catalogue";
+    printf "\n%s\n" "Usage: q-symlinks[-broken|-summary] [directory]";
+    printf "%s\n" "Default directory: current working directory";
+    printf "%s\n" "Searches are recursive and read-only."
+}
+q-symlinks-summary () 
+{ 
+    local directory total broken;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    total="$(find "${directory}" -type l -printf '.' | wc -c)";
+    broken="$(find "${directory}" -xtype l -printf '.' | wc -c)";
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "Total symbolic links:  %8d\n" "${total}";
+    printf "Valid symbolic links:  %8d\n" "$((total - broken))";
+    printf "Broken symbolic links: %8d\n" "${broken}"
+}
 q-wrappers () 
 { 
     echo;
@@ -5874,12 +5929,16 @@ q-wrappers ()
         mpifort --showme:link 2> /dev/null || true;
     fi;
     echo;
-    echo "caf wrapper contents:";
+    printf "\n$ caf --show\n";
+    caf --show;
+    echo;
+    echo "caf wrapper implementation:";
     local caf_path;
     caf_path="$(command -v caf 2> /dev/null)";
     if [[ -n "$caf_path" ]]; then
         echo "$caf_path";
-        head -n 40 "$caf_path" 2> /dev/null || true;
+        readlink -f "$caf_path";
+        grep --color=auto -vE "^[[:space:]]*(#|$)" "$caf_path" | head -n 40 2> /dev/null || true;
     fi
 }
 quote () 

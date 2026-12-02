@@ -1,4 +1,4 @@
-Tue Dec 01 18:41:06 MST 2026
+Tue Dec 01 18:41:40 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -87,7 +87,7 @@ COMMAND: ip neigh
 10.11.26.168 dev enp11s0 lladdr ea:06:46:9d:3e:a2 STALE 
 10.11.26.57 dev enp11s0 lladdr 88:ae:dd:76:cb:89 REACHABLE 
 10.11.26.37 dev enp12s0 lladdr e8:fc:af:e5:3b:d3 STALE 
-10.11.26.1 dev enp12s0 lladdr 4c:00:82:41:af:d9 STALE 
+10.11.26.1 dev enp12s0 lladdr 4c:00:82:41:af:d9 REACHABLE 
 10.11.26.223 dev enp12s0 lladdr d8:be:65:4a:f0:70 STALE 
 10.11.26.5 dev enp12s0 lladdr 78:8c:77:79:9d:da STALE 
 10.11.26.87 dev enp12s0 lladdr 74:da:78:27:5c:87 STALE 
