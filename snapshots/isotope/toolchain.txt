@@ -1,4 +1,4 @@
-Thu Nov 26 17:14:42 MST 2026
+Tue Dec 01 18:41:41 MST 2026
 
 COMMAND: bash --version
 GNU bash, version 5.3.9(1)-release (x86_64-pc-linux-gnu)
@@ -30,9 +30,9 @@ warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
 
 COMMAND: caf --version
 
-OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.9.2)
-Copyright (C) 2015-2020 Sourcery Institute
-Copyright (C) 2015-2020 Sourcery, Inc.
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.11.0)
+Copyright (C) 2015-2026 Sourcery Institute
+Copyright (C) 2015-2026 Archaeologic Inc.
 
 
 COMMAND: python3 --version

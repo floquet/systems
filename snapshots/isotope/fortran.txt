@@ -1,0 +1,252 @@
+Tue Dec 01 18:41:39 MST 2026
+isotope
+dantopa
+
+============================================================
+ FORTRAN / CAF / MPI STACK
+============================================================
+
+=== COMPILER ===
+FC=caf
+
+type -a gfortran
+gfortran is aliased to `gfortran-16'
+gfortran is /usr/bin/gfortran
+gfortran is /bin/gfortran
+Default compiler executable (ignoring alias):
+/usr/bin/x86_64-linux-gnu-gfortran-15
+
+gfortran --version
+GNU Fortran (Ubuntu 16-20260322-1ubuntu1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
+Copyright (C) 2026 Free Software Foundation, Inc.
+
+command -v caf
+/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/caf
+
+caf --version
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.11.0)
+
+=== CAF / OPENCOARRAYS ===
+caf:
+caf is /home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/caf
+caf is /usr/bin/caf
+caf is /bin/caf
+
+cafrun:
+cafrun is /home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/cafrun
+cafrun is /usr/bin/cafrun
+cafrun is /bin/cafrun
+
+caf wrapper:
+/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/caf
+
+cafrun wrapper:
+/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/cafrun
+
+OpenCoarrays libraries:
+	libcaf_mpich.so.3 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so.3
+	libcaf_mpich.so (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_mpich.so
+
+=== MPI ===
+mpicc:
+mpicc is /home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpicc
+mpicc is /usr/bin/mpicc
+mpicc is /bin/mpicc
+
+mpifort:
+mpifort is /home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpifort
+mpifort is /usr/bin/mpifort
+mpifort is /bin/mpifort
+
+mpif90:
+mpif90 is /home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpif90
+mpif90 is /usr/bin/mpif90
+mpif90 is /bin/mpif90
+
+mpirun:
+mpirun is /home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpirun
+mpirun is /usr/bin/mpirun
+mpirun is /bin/mpirun
+
+mpiexec:
+mpiexec is /home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpiexec
+mpiexec is /usr/bin/mpiexec
+mpiexec is /bin/mpiexec
+
+MPI implementation:
+HYDRA build details:
+    Version:                                 5.0.2
+    Release Date:                            Fri Sep 25 20:45:26 UTC 2026
+    CC:                              /home/dantopa/spack/opt/spack/linux-ivybridge/compiler-wrapper-1.1.0-aw5z5sphythxn4iic6fwxfeshrs7zemt/libexec/spack/gcc/gcc        
+    Configure options:                       '--disable-option-checking' '--prefix=/home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5' '--disable-maintainer-mode' '--disable-silent-rules' '--enable-shared' '--with-pm=hydra' '--enable-romio' '--without-ibverbs' '--enable-wrapper-rpath=yes' '--with-yaksa=embedded' '--without-ze' '--with-hwloc=/home/dantopa/spack/opt/spack/linux-ivybridge/hwloc-2.13.0-3stw6s4emieyppdzyu77k6ocd4sueft2' '--enable-fortran' '--disable-mpi-abi' '--with-slurm=no' '--without-cuda' '--without-hip' '--with-device=ch4:ofi' '--with-libfabric=/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw' '--enable-libxml2' '--with-datatype-engine=auto' 'CC=/home/dantopa/spack/opt/spack/linux-ivybridge/compiler-wrapper-1.1.0-aw5z5sphythxn4iic6fwxfeshrs7zemt/libexec/spack/gcc/gcc' 'CXX=/home/dantopa/spack/opt/spack/linux-ivybridge/compiler-wrapper-1.1.0-aw5z5sphythxn4iic6fwxfeshrs7zemt/libexec/spack/gcc/g++' 'FC=/home/dantopa/spack/opt/spack/linux-ivybridge/compiler-wrapper-1.1.0-aw5z5sphythxn4iic6fwxfeshrs7zemt/libexec/spack/gcc/gfortran' 'F77=/home/dantopa/spack/opt/spack/linux-ivybridge/compiler-wrapper-1.1.0-aw5z5sphythxn4iic6fwxfeshrs7zemt/libexec/spack/gcc/gfortran' '--cache-file=/dev/null' '--srcdir=.' 'CFLAGS= -O2' 'LDFLAGS= -L/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/lib -L/home/dantopa/spack/opt/spack/linux-ivybridge/hwloc-2.13.0-3stw6s4emieyppdzyu77k6ocd4sueft2/lib' 'LIBS= ' 'CPPFLAGS= -I/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/include -DNETMOD_INLINE=__netmod_inline_ofi__ -DPOSIX_EAGER_INLINE=__posix_eager_inline_iqueue__ -I/tmp/dantopa/spack-stage/spack-stage-mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/spack-src/src/mpl/include -I/tmp/dantopa/spack-stage/spack-stage-mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/spack-src/modules/json-c -I/home/dantopa/spack/opt/spack/linux-ivybridge/hwloc-2.13.0-3stw6s4emieyppdzyu77k6ocd4sueft2/include -D_REENTRANT -I/tmp/dantopa/spack-stage/spack-stage-mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/spack-src/src/pmi/include -I/tmp/dantopa/spack-stage/spack-stage-mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/spack-src/src/mpi/romio/include -I/tmp/dantopa/spack-stage/spack-stage-mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/spack-src/src/mpi/datatype/typerep/yaksa/src/frontend/include'
+
+=== WRAPPERS ===
+mpifort --showme
+
+mpifort --showme:command
+
+mpifort --showme:compile
+
+mpifort --showme:link
+
+
+$ caf --show
+/home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpif90 -I/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/include/OpenCoarrays-2.11.0_GNU-15.2.0 -fcoarray=lib ${@} /home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/lib/libcaf_mpi.a
+
+caf wrapper implementation:
+/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/caf
+/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin/caf
+set -o errexit
+set -o errtrace
+set -o nounset
+set -o pipefail
+caf_version='2.11.0' # fetched from `git describe` and/or
+oca_compiler="true" # True for GFortran > 5.0.0
+cafc="/home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin/mpif90"
+if [[ "${cafc}" == @*@ || -z "${cafc}" ]]; then
+  cafc=gfortran
+fi
+caf_mod_dir="include/OpenCoarrays-2.11.0_GNU-15.2.0"    # location of extensions module, needed for non-OCA compilers
+mod_dir_flag="-I"
+mpi_link_flags=() # e.g. `pkg-config
+mpi_compile_flags=()
+caf_libs=(lib/libcaf_mpi.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+threads_lib= # pthreads or compatible, needed for windows
+mpi_libs=() # e.g. `pkg-config --libs-only-l` or full paths
+IFS= read -r configured_identity <<'CAF_CONFIGURED'
+CAF_CONFIGURED
+IFS= read -r configured_identifier <<'CAF_CONFIGURED'
+CAF_CONFIGURED
+codesign_identity="${CAF_CODESIGN_IDENTITY-${configured_identity}}"
+if [[ "${codesign_identity}" == @*@ ]]; then
+  codesign_identity=""
+fi
+codesign_identifier="${CAF_CODESIGN_IDENTIFIER:-${configured_identifier}}"
+if [[ "${codesign_identifier}" == @*@ || -z "${codesign_identifier}" ]]; then
+  codesign_identifier="org.opencoarrays.caf"
+fi
+if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
+  __i_am_main_script="0" # false
+  if [[ "${__usage+x}" ]]; then
+    if [[ "${BASH_SOURCE[1]}" == "${0}" ]]; then
+      __i_am_main_script="1" # true
+    fi
+    __caf_tmp_source_idx=1
+  fi
+else
+  __i_am_main_script="1" # true
+fi
+
+=== SYSTEM SELECTION ===
+update-alternatives: MPI
+mpi - auto mode
+  link best version is /usr/bin/mpicc.mpich
+  link currently points to /usr/bin/mpicc.mpich
+  link mpi is /usr/bin/mpicc
+  slave mpiCC is /usr/bin/mpiCC
+  slave mpic++ is /usr/bin/mpic++
+  slave mpicxx is /usr/bin/mpicxx
+  slave mpif77 is /usr/bin/mpif77
+  slave mpif90 is /usr/bin/mpif90
+  slave mpifort is /usr/bin/mpifort
+/usr/bin/mpicc.mpich - priority 40
+  slave mpiCC: /usr/bin/mpicxx.mpich
+  slave mpic++: /usr/bin/mpicxx.mpich
+  slave mpicxx: /usr/bin/mpicxx.mpich
+  slave mpif77: /usr/bin/mpifort.mpich
+  slave mpif90: /usr/bin/mpifort.mpich
+  slave mpifort: /usr/bin/mpifort.mpich
+
+update-alternatives: mpirun
+mpirun - auto mode
+  link best version is /usr/bin/mpirun.mpich
+  link currently points to /usr/bin/mpirun.mpich
+  link mpirun is /usr/bin/mpirun
+  slave mpiexec is /usr/bin/mpiexec
+/usr/bin/mpirun.mpich - priority 40
+  slave mpiexec: /usr/bin/mpiexec.mpich
+
+Package ownership: caf
+
+Installed MPI / OpenCoarrays packages:
+ii  libcaf-mpich-3t64:amd64                          2.10.3-4                                   amd64        Co-Array Fortran libraries  (MPICH)
+ii  libcoarrays-dev:amd64                            2.10.3-4                                   amd64        Co-Array Fortran libraries
+ii  libcoarrays-mpich-dev:amd64                      2.10.3-4                                   amd64        Co-Array Fortran libraries for - development files (MPICH)
+ii  libmpich-dev:amd64                               4.3.2-2                                    amd64        Development files for MPICH
+ii  libmpich12:amd64                                 4.3.2-2                                    amd64        Shared libraries for MPICH
+ii  libopenmpi40:amd64                               5.0.10-1                                   amd64        high performance message passing library -- shared library
+ii  mpich                                            4.3.2-2                                    amd64        Implementation of the MPI Message Passing Interface standard
+
+=== ENVIRONMENT ===
+FC=caf
+CC=<unset>
+CXX=<unset>
+F77=<unset>
+F90=<unset>
+OMPI_FC=<unset>
+OMPI_CC=<unset>
+I_MPI_F90=<unset>
+PATH=/home/dantopa/spack/opt/spack/linux-ivybridge/opencoarrays-2.11.0-qinejko56376mje2pu6znimji64pc3km/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/mpich-5.0.2-y3bagbfjawbc4aac6xc3psa7v767p7f5/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/hwloc-2.13.0-3stw6s4emieyppdzyu77k6ocd4sueft2/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/libxml2-2.15.4-26jainuftjbji4oanml6xqcjrnh3otmj/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/ncurses-6.6-4epf57ygjarekaeevcpzkp3beg6moybe/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/libiconv-1.19-rkufzenbzdakyfybbki4lxtalodezkhb/bin:/home/dantopa/spack/opt/spack/linux-ivybridge/xz-5.8.4-pm675nyjovrzd7flx4iqxyqias3udm24/bin:/home/dantopa/spack/bin:/home/dantopa/repos-isotope/github/systems/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+LD_LIBRARY_PATH=/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/lib64:/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/lib:/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/lib64:/home/dantopa/spack/opt/spack/linux-ivybridge/libfabric-2.7.0-lsibwagtgihwtuxaaur6og2drky5xibw/lib
+
+=== WARNING FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+
+=== DIAGNOSTIC FLAGS ===
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+
+=== OPTIMIZATION FLAGS ===
+-g
+-Og
+-pedantic
+
+=== CANONICAL FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+-g
+-Og
+-pedantic
+
+============================================================
