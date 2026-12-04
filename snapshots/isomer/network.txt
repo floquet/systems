@@ -1,4 +1,4 @@
-Fri Dec 04 12:25:07 MST 2026
+Fri Dec 04 12:25:36 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -76,9 +76,9 @@ udp   UNCONN 0      0                                 0.0.0.0:40150      0.0.0.0
 udp   UNCONN 0      0                                 0.0.0.0:56601      0.0.0.0:*    users:(("firefox",pid=3333916,fd=559))                                                                                
 udp   UNCONN 0      0                              10.10.10.4:57972      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=29))                                                                          
 udp   UNCONN 0      0                              10.10.10.4:58590      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=26))                                                                          
+udp   UNCONN 0      0                                 0.0.0.0:58710      0.0.0.0:*    users:(("firefox",pid=3333916,fd=403))                                                                                
 udp   UNCONN 0      0                             10.11.26.57:58769      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=28))                                                                          
 udp   UNCONN 0      0                                 0.0.0.0:43319      0.0.0.0:*    users:(("firefox",pid=3333916,fd=795))                                                                                
-udp   UNCONN 0      0                                 0.0.0.0:45847      0.0.0.0:*    users:(("firefox",pid=3333916,fd=478))                                                                                
 udp   UNCONN 0      0                                 0.0.0.0:46093      0.0.0.0:*    users:(("python3",pid=1910210,fd=9))                                                                                  
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                                                                                                          
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                                                                                                          

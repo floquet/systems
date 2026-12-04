@@ -1,7 +1,7 @@
-Fri Dec 04 12:25:07 MST 2026
+Fri Dec 04 12:25:36 MST 2026
 
 COMMAND: cat /proc/swaps
 DESCRIPTION: Configured swap devices and utilization
 
 Filename				Type		Size		Used		Priority
-/swapfile                               file		16777212	15333024	-1
+/swapfile                               file		16777212	15332808	-1
