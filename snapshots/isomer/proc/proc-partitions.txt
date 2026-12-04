@@ -1,4 +1,4 @@
-Wed Dec 02 08:40:30 MST 2026
+Fri Dec 04 12:25:07 MST 2026
 
 COMMAND: cat /proc/partitions
 DESCRIPTION: Known block-device partitions
@@ -6,9 +6,10 @@ DESCRIPTION: Known block-device partitions
 major minor  #blocks  name
 
    7        0          4 loop0
-   7        1     204908 loop1
+   7        1      62152 loop1
+   7        2      14880 loop2
    7        3     131624 loop3
-   7        4     236472 loop4
+   7        4      35888 loop4
    7        5     228396 loop5
    7        6       6620 loop6
    7        7      12152 loop7
@@ -24,7 +25,7 @@ major minor  #blocks  name
    7       12      65316 loop12
    7       13     236484 loop13
    7       14      75800 loop14
-   7       15      35292 loop15
+   7       15      12164 loop15
    7       16      68392 loop16
    7       17      62076 loop17
    7       18     234432 loop18
@@ -35,12 +36,12 @@ major minor  #blocks  name
    7       23      68444 loop23
    7       24     290228 loop24
    7       25      75816 loop25
-   7       26      13008 loop26
+   7       26     236176 loop26
    7       27       6112 loop27
    7       28      63672 loop28
    7       29      56848 loop29
    7       30      13044 loop30
-   7       31      11996 loop31
+   7       31     204956 loop31
    7       32       4304 loop32
    7       33     168780 loop33
    7       34     544248 loop34
@@ -53,8 +54,11 @@ major minor  #blocks  name
    7       41     221788 loop41
    7       42     424456 loop42
    7       43    2115856 loop43
+   7       44      14768 loop44
+   7       45      13076 loop45
    7       46    1703304 loop46
    7       47       4376 loop47
+   7       48     177148 loop48
    7       49       4428 loop49
    7       50     105664 loop50
    7       51     411628 loop51
