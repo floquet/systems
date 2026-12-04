@@ -1,4 +1,4 @@
-Fri Dec 04 12:25:36 MST 2026
+Fri Dec 04 12:53:20 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      71%
+CPU(s) scaling MHz:                      69%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,8 +74,8 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        20Gi       3.9Gi       6.3Gi        10Gi       9.5Gi
-Swap:           15Gi        14Gi       1.4Gi
+Mem:            30Gi        20Gi       5.0Gi       5.6Gi       9.4Gi         9Gi
+Swap:           15Gi        15Gi       463Mi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -152,10 +152,10 @@ COMMAND: df -hT
 Filesystem     Type      Size  Used Avail Use% Mounted on
 tmpfs          tmpfs     6.1G  4.5M  6.1G   1% /run
 /dev/nvme0n1p2 ext4      937G  300G  591G  34% /
-tmpfs          tmpfs      16G   17M   16G   1% /dev/shm
+tmpfs          tmpfs      16G   18M   16G   1% /dev/shm
 efivarfs       efivarfs  192K  135K   53K  72% /sys/firmware/efi/efivars
 /dev/nvme0n1p1 vfat      975M   92M  883M  10% /boot/efi
-tmpfs          tmpfs      16G  240M   15G   2% /tmp
+tmpfs          tmpfs      16G  226M   15G   2% /tmp
 /dev/sda1      ext4      1.8T  219G  1.5T  13% /mnt/T7-Shield
 tmpfs          tmpfs     3.1G  6.9M  3.1G   1% /run/user/1000
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service

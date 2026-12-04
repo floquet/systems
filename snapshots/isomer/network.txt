@@ -1,4 +1,4 @@
-Fri Dec 04 12:25:36 MST 2026
+Fri Dec 04 12:53:20 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -53,14 +53,15 @@ Link 4 (wlo1)
 
 COMMAND: ss -tulpn
 Netid State  Recv-Q Send-Q                      Local Address:Port  Peer Address:PortProcess                                                                                                                
+udp   UNCONN 0      0                             10.11.26.57:47909      0.0.0.0:*    users:(("chrome",pid=3952623,fd=315))                                                                                 
 udp   UNCONN 0      0                                 0.0.0.0:48305      0.0.0.0:*                                                                                                                          
 udp   UNCONN 0      0                              127.0.0.54:53         0.0.0.0:*                                                                                                                          
 udp   UNCONN 0      0                           127.0.0.53%lo:53         0.0.0.0:*                                                                                                                          
 udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0:*                                                                                                                          
 udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0:*                                                                                                                          
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                                                                                                          
-udp   UNCONN 6720   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=19110,fd=76))                                                                                   
-udp   UNCONN 0      0                                 0.0.0.0:34528      0.0.0.0:*    users:(("firefox",pid=3333916,fd=1059))                                                                               
+udp   UNCONN 2880   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=19110,fd=76))                                                                                   
+udp   UNCONN 0      0                                 0.0.0.0:34424      0.0.0.0:*    users:(("firefox",pid=3333916,fd=510))                                                                                
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=1910210,fd=13))                                                                                 
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1910210,fd=11))                                                                                 
 udp   UNCONN 0      0                              10.10.10.4:3702       0.0.0.0:*    users:(("python3",pid=1910210,fd=10))                                                                                 
@@ -72,13 +73,13 @@ udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=3952682,fd=121))                                                                                 
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=3952682,fd=115))                                                                                 
 udp   UNCONN 0      0                                 0.0.0.0:5353       0.0.0.0:*                                                                                                                          
+udp   UNCONN 0      0                              10.10.10.4:54781      0.0.0.0:*    users:(("chrome",pid=3952623,fd=307))                                                                                 
 udp   UNCONN 0      0                                 0.0.0.0:40150      0.0.0.0:*    users:(("firefox",pid=3333916,fd=1015))                                                                               
-udp   UNCONN 0      0                                 0.0.0.0:56601      0.0.0.0:*    users:(("firefox",pid=3333916,fd=559))                                                                                
 udp   UNCONN 0      0                              10.10.10.4:57972      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=29))                                                                          
 udp   UNCONN 0      0                              10.10.10.4:58590      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=26))                                                                          
-udp   UNCONN 0      0                                 0.0.0.0:58710      0.0.0.0:*    users:(("firefox",pid=3333916,fd=403))                                                                                
+udp   UNCONN 0      0                                 0.0.0.0:42353      0.0.0.0:*    users:(("firefox",pid=3333916,fd=1091))                                                                               
 udp   UNCONN 0      0                             10.11.26.57:58769      0.0.0.0:*    users:(("Socket Process",pid=3334144,fd=28))                                                                          
-udp   UNCONN 0      0                                 0.0.0.0:43319      0.0.0.0:*    users:(("firefox",pid=3333916,fd=795))                                                                                
+udp   UNCONN 0      0                                 0.0.0.0:44084      0.0.0.0:*    users:(("firefox",pid=3333916,fd=1033))                                                                               
 udp   UNCONN 0      0                                 0.0.0.0:46093      0.0.0.0:*    users:(("python3",pid=1910210,fd=9))                                                                                  
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                                                                                                          
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                                                                                                          
