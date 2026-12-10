@@ -1,6 +1,6 @@
-Sun Sep 20 05:16:15 PM MDT 2026
+Wed Dec 09 19:57:36 MST 2026
 
 COMMAND: cat /proc/cmdline
 DESCRIPTION: Kernel command line used at boot
 
-BOOT_IMAGE=/boot/vmlinuz-7.0.0-31-generic root=UUID=0fb35542-fd37-4bba-add2-12d54fc23c8b ro quiet splash crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
+BOOT_IMAGE=/boot/vmlinuz-7.0.0-38-generic root=UUID=0fb35542-fd37-4bba-add2-12d54fc23c8b ro quiet splash crashkernel=2G-4G:320M,4G-32G:512M,32G-64G:1024M,64G-128G:2048M,128G-:4096M
