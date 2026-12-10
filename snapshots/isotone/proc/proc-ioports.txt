@@ -1,4 +1,4 @@
-Wed Dec 09 22:44:37 MST 2026
+Wed Dec 09 22:44:49 MST 2026
 
 COMMAND: cat /proc/ioports
 DESCRIPTION: Registered I/O port regions
