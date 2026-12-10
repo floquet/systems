@@ -1,8 +1,9 @@
-Wed Dec 09 19:57:53 MST 2026
+Wed Dec 09 22:44:37 MST 2026
 
 COMMAND: cat /proc/modules
 DESCRIPTION: Currently loaded kernel modules
 
+nfnetlink 20480 0 - Live 0x0000000000000000
 tcp_diag 20480 0 - Live 0x0000000000000000
 udp_diag 12288 0 - Live 0x0000000000000000
 inet_diag 24576 2 tcp_diag,udp_diag, Live 0x0000000000000000
