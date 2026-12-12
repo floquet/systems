@@ -1,4 +1,4 @@
-Fri Dec 11 09:19:47 MST 2026
+Sat Dec 12 13:25:26 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -108,7 +108,6 @@ nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
 /dev/loop9 /snap/brave/717 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop13 /snap/glab/7483 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/sdc1 /run/media/dantopa/128E-A448 vfat rw,nosuid,nodev,relatime,uid=1000,gid=1000,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,showexec,utf8,flush,errors=remount-ro 0 0
 /dev/loop57 /snap/vivaldi/539 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/vivaldi.mnt nsfs rw 0 0
 /dev/loop41 /snap/opera/527 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
