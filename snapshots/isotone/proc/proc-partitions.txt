@@ -1,4 +1,4 @@
-Wed Dec 09 22:44:49 MST 2026
+Sat Dec 12 13:24:45 MST 2026
 
 COMMAND: cat /proc/partitions
 DESCRIPTION: Known block-device partitions
@@ -8,6 +8,7 @@ major minor  #blocks  name
    7        0      68408 loop0
    7        1          4 loop1
    7        2      68392 loop2
+   7        3      33292 loop3
    7        4      14580 loop4
    7        5     630028 loop5
    7        6      12244 loop6
@@ -17,12 +18,12 @@ major minor  #blocks  name
  259        2 1953106944 nvme0n1p2
    8        0 3907018583 sda
    8        1 3907016704 sda1
-   7        8      51476 loop8
+   7        8     235504 loop8
    7       14     268580 loop14
    7       20     620624 loop20
    7       19      13004 loop19
    7       12      16896 loop12
-   7       15     227592 loop15
+   7       15      12164 loop15
    7        9     411628 loop9
    7       17     267656 loop17
    7       10        828 loop10
@@ -30,7 +31,6 @@ major minor  #blocks  name
    7       16     404460 loop16
    7       11     227592 loop11
    7       23      93888 loop23
-   7       22      12116 loop22
    7       13      45784 loop13
    7       24      14768 loop24
    7       25      14880 loop25

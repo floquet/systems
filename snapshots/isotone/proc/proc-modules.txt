@@ -1,4 +1,4 @@
-Wed Dec 09 22:44:49 MST 2026
+Sat Dec 12 13:24:45 MST 2026
 
 COMMAND: cat /proc/modules
 DESCRIPTION: Currently loaded kernel modules
@@ -124,7 +124,7 @@ sch_fq_codel 28672 9 - Live 0x0000000000000000
 efi_pstore 12288 0 - Live 0x0000000000000000
 8250_dw 20480 0 - Live 0x0000000000000000
 nvme 69632 2 - Live 0x0000000000000000
-uas 32768 0 - Live 0x0000000000000000
+uas 32768 1 - Live 0x0000000000000000
 usb_storage 86016 1 uas, Live 0x0000000000000000
 ghash_clmulni_intel 12288 0 - Live 0x0000000000000000
 nvme_core 241664 3 nvme, Live 0x0000000000000000

@@ -1,4 +1,4 @@
-Wed Dec 09 22:44:49 MST 2026
+Sat Dec 12 13:24:45 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -30,8 +30,6 @@ tmpfs /tmp tmpfs rw,nosuid,nodev,size=16089064k,nr_inodes=1048576,inode64,usrquo
 /dev/loop6 /snap/snap-store/1447 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop5 /snap/gnome-46-2404/168 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop7 /snap/snapd-desktop-integration/361 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop8 /snap/snapd/27738 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop15 /snap/thunderbird/1279 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop9 /snap/mesa-2404/1839 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop14 /snap/firefox/9036 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop20 /snap/gnome-46-2404/153 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -40,7 +38,6 @@ tmpfs /tmp tmpfs rw,nosuid,nodev,size=16089064k,nr_inodes=1048576,inode64,usrquo
 /dev/loop17 /snap/firefox/8969 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop10 /snap/snapd-desktop-integration/391 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop11 /snap/thunderbird/1282 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop22 /snap/snap-store/1427 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop19 /snap/firmware-updater/258 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop12 /snap/firmware-updater/226 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop13 /snap/snapd/28254 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -55,8 +52,12 @@ tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3217812k,nr_inodes=8044
 portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 /dev/loop24 /snap/desktop-security-center/252 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop25 /snap/prompting-client/286 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/desktop-security-center.mnt nsfs rw 0 0
-nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
 none /run/credentials/systemd-journald.service tmpfs ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap 0 0
 none /run/credentials/systemd-resolved.service tmpfs ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap 0 0
+/dev/loop3 /snap/snapd/28332 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
+/dev/loop8 /snap/thunderbird/1359 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
+/dev/sda1 /mnt/tethys ext4 rw,relatime 0 0
+/dev/loop15 /snap/snap-store/1522 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/snap-store.mnt nsfs rw 0 0

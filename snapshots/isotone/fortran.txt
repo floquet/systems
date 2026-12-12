@@ -1,4 +1,4 @@
-Wed Dec 09 22:44:49 MST 2026
+Sat Dec 12 13:24:45 MST 2026
 isotone
 dantopa
 
@@ -161,13 +161,13 @@ mpirun - auto mode
 Package ownership: caf
 
 Installed MPI / OpenCoarrays packages:
-ii  libcaf-mpich-3t64:amd64                    2.10.3-4                                   amd64        Co-Array Fortran libraries  (MPICH)
-ii  libcoarrays-dev:amd64                      2.10.3-4                                   amd64        Co-Array Fortran libraries
-ii  libcoarrays-mpich-dev:amd64                2.10.3-4                                   amd64        Co-Array Fortran libraries for - development files (MPICH)
-ii  libmpich-dev:amd64                         4.3.2-2                                    amd64        Development files for MPICH
-ii  libmpich12:amd64                           4.3.2-2                                    amd64        Shared libraries for MPICH
-ii  libopenmpi40:amd64                         5.0.10-1                                   amd64        high performance message passing library -- shared library
-ii  mpich                                      4.3.2-2                                    amd64        Implementation of the MPI Message Passing Interface standard
+ii  libcaf-mpich-3t64:amd64                          2.10.3-4                                   amd64        Co-Array Fortran libraries  (MPICH)
+ii  libcoarrays-dev:amd64                            2.10.3-4                                   amd64        Co-Array Fortran libraries
+ii  libcoarrays-mpich-dev:amd64                      2.10.3-4                                   amd64        Co-Array Fortran libraries for - development files (MPICH)
+ii  libmpich-dev:amd64                               4.3.2-2                                    amd64        Development files for MPICH
+ii  libmpich12:amd64                                 4.3.2-2                                    amd64        Shared libraries for MPICH
+ii  libopenmpi40:amd64                               5.0.10-1                                   amd64        high performance message passing library -- shared library
+ii  mpich                                            4.3.2-2                                    amd64        Implementation of the MPI Message Passing Interface standard
 
 === ENVIRONMENT ===
 FC=caf
