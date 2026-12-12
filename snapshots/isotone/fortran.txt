@@ -1,4 +1,4 @@
-Sat Dec 12 13:46:56 MST 2026
+Sat Dec 12 13:48:40 MST 2026
 isotone
 dantopa
 
@@ -10,15 +10,14 @@ dantopa
 FC=caf
 
 type -a gfortran
-gfortran is aliased to `gfortran-16'
 gfortran is /usr/bin/gfortran
 gfortran is /bin/gfortran
 Default compiler executable (ignoring alias):
 /usr/bin/x86_64-linux-gnu-gfortran-15
 
 gfortran --version
-GNU Fortran (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
-Copyright (C) 2026 Free Software Foundation, Inc.
+GNU Fortran (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Copyright (C) 2025 Free Software Foundation, Inc.
 
 command -v caf
 /usr/bin/caf

@@ -71,6 +71,7 @@ initspack() {
 # ----------------------------------------------------------------------
 
 harmonize-spack() (
+    initspack || return 1
     printf '%s\n' "$(date), $(hostname), ${FUNCNAME[0]}"
 
     if [[ -z "${SPACK_ROOT:-}" ]]; then
