@@ -1,4 +1,4 @@
-Sat Dec 12 13:49:22 MST 2026
+Sat Dec 12 13:50:17 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotone
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      6
 Socket(s):                               1
 Stepping:                                10
-CPU(s) scaling MHz:                      67%
+CPU(s) scaling MHz:                      17%
 CPU max MHz:                             4600.0000
 CPU min MHz:                             800.0000
 BogoMIPS:                                6399.96
@@ -74,7 +74,7 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi       4.3Gi        19Gi        15Mi       7.3Gi        26Gi
+Mem:            30Gi       4.4Gi        19Gi        25Mi       7.4Gi        26Gi
 Swap:          8.0Gi          0B       8.0Gi
 
 COMMAND: lsblk
@@ -116,7 +116,7 @@ tmpfs          tmpfs  6.2G  5.2M  6.2G   1% /run
 tmpfs          tmpfs   16G   12K   16G   1% /dev/shm
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-tmpfs          tmpfs   16G  3.3M   16G   1% /tmp
+tmpfs          tmpfs   16G   15M   16G   1% /tmp
 /dev/nvme0n1p1 vfat   1.1G  6.4M  1.1G   1% /boot/efi
 /dev/sda1      ext4   3.6T  5.1G  3.4T   1% /mnt/tethys
 tmpfs          tmpfs  3.1G   60K  3.1G   1% /run/user/60578
