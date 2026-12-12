@@ -1,13 +1,13 @@
-Sat Dec 12 13:24:45 MST 2026
+Sat Dec 12 13:31:11 MST 2026
 
 COMMAND: cat /proc/interrupts
 DESCRIPTION: Interrupt counts and IRQ information
 
            CPU0       CPU1       CPU2       CPU3       CPU4       CPU5       CPU6       CPU7       CPU8       CPU9       CPU10      CPU11      
   8:          0          0          0          0          0          0          0          0          0          0          0          0 IR-IO-APIC   8-edge      rtc0
-  9:     124196          0          0          0          0          0          0          0          0          0          0          0 IR-IO-APIC   9-fasteoi   acpi
+  9:         51          0          0          0          0          0          0          0          0          0          0          0 IR-IO-APIC   9-fasteoi   acpi
  16:          0          0          0          0          0          0          0          0          0          7          0          0 IR-IO-APIC  16-fasteoi   i801_smbus
- 20:          0        526          0          0          0          0          0          0          0          0          0          0 IR-IO-APIC  20-fasteoi   idma64.0, ttyS4
+ 20:          0        337          0          0          0          0          0          0          0          0          0          0 IR-IO-APIC  20-fasteoi   idma64.0, ttyS4
  24:          0          0          0          0          0          0          0          0          0          0          0          0 DMAR-MSI 1024-edge      dmar0-prq
  25:          0          0          0          0          0          0          0          0          0          0          0          0 DMAR-MSI   0-edge      dmar0
  26:          0          0          0          0          0          0          0          0          0          0          0          0 DMAR-MSI   1-edge      dmar1
@@ -19,40 +19,40 @@ DESCRIPTION: Interrupt counts and IRQ information
  32:          0          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:05:04.0   0-edge      pciehp
  33:          0          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:7b:01.0   0-edge      pciehp
  34:          0          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:7b:04.0   0-edge      pciehp
- 35:      21809          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:00:14.0   0-edge      xhci_hcd
+ 35:       5168          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:00:14.0   0-edge      xhci_hcd
  43:          0          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:07:00.0   0-edge      xhci_hcd
  51:          0          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSI-0000:7d:00.0   0-edge      xhci_hcd
  59:          0          0        196          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:06:00.0   0-edge      thunderbolt
- 60:          0          0          0        196          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:06:00.0   1-edge      thunderbolt
- 75:          0          0          0          0    2401694          0          0          0          0          0          0          0 IR-PCI-MSI-0000:02:00.0   0-edge      nvme0q0, nvme0q1
+ 60:          0          0          0        197          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:06:00.0   1-edge      thunderbolt
+ 75:          0          0          0          0      23904          0          0          0          0          0          0          0 IR-PCI-MSI-0000:02:00.0   0-edge      nvme0q0, nvme0q1
  76:          0          0          0          0          0        196          0          0          0          0          0          0 IR-PCI-MSIX-0000:7c:00.0   0-edge      thunderbolt
  77:          0          0          0          0          0          0        196          0          0          0          0          0 IR-PCI-MSIX-0000:7c:00.0   1-edge      thunderbolt
- 92:          0          0          0          0          0          0          0          0          0          0          0     173801 IR-PCI-MSIX-0000:01:00.0   0-edge      enp1s0
- 93:      37976          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   1-edge      enp1s0
- 94:          0      34608          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   2-edge      enp1s0
- 95:          0          0     136640          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   3-edge      enp1s0
- 96:          0          0          0     384154          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   4-edge      enp1s0
- 97:          0          0          0          0     153512          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   5-edge      enp1s0
- 98:          0          0          0          0          0     534604          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   6-edge      enp1s0
- 99:          0          0          0          0          0          0     471846          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   7-edge      enp1s0
-100:          0          0          0          0          0          0          0          2          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   8-edge      enp1s0
-102:          0          0          0          0          0          0          0         74          0          0          0          0 IR-PCI-MSI-0000:00:16.0   0-edge      mei_me
-103:          0          0          0          0          0          0          0          0     160073          0          0          0 IR-PCI-MSI-0000:00:02.0   0-edge      i915
-104:          0          0          0          0          0          0          0          0          0          0        177          0 IR-PCI-MSI-0000:00:1f.3   0-edge      snd_hda_intel:card0
-NMI:       2093       2154       2130       2103       2117       2123       2128       2119       2116       2116       2100       2123   Non-maskable interrupts
-LOC:   33823743   34318615   33640094   33555989   34415912   33983701   34875892   33974020   33718434   34279515   33968158   34455043   Local timer interrupts
+ 92:          0          0          0          0          0          0          0          0          0          0          0        294 IR-PCI-MSIX-0000:01:00.0   0-edge      enp1s0
+ 93:         43          0          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   1-edge      enp1s0
+ 94:          0         12          0          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   2-edge      enp1s0
+ 95:          0          0         95          0          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   3-edge      enp1s0
+ 96:          0          0          0         27          0          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   4-edge      enp1s0
+ 97:          0          0          0          0          0          0          0         45          0          0          0          0 IR-PCI-MSI-0000:00:16.0   0-edge      mei_me
+ 98:          0          0          0          0       2559          0          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   5-edge      enp1s0
+ 99:          0          0          0          0          0         24          0          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   6-edge      enp1s0
+100:          0          0          0          0          0          0         51          0          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   7-edge      enp1s0
+101:          0          0          0          0          0          0          0          2          0          0          0          0 IR-PCI-MSIX-0000:01:00.0   8-edge      enp1s0
+103:          0          0          0          0          0          0          0          0        482          0          0          0 IR-PCI-MSI-0000:00:02.0   0-edge      i915
+104:          0          0          0          0          0          0          0          0          0          0        178          0 IR-PCI-MSI-0000:00:1f.3   0-edge      snd_hda_intel:card0
+NMI:          0          0          0          0          0          0          0          0          0          0          0          0   Non-maskable interrupts
+LOC:      17822      14007      15203      16055      15338      10487       9249      11104      13567      15942      15248      14951   Local timer interrupts
 SPU:          0          0          0          0          0          0          0          0          0          0          0          0   Spurious interrupts
-PMI:       2093       2154       2130       2103       2117       2123       2128       2119       2116       2116       2100       2123   Performance monitoring interrupts
-IWI:        425        525        530        389        866        420        372        367        514        412        619        378   IRQ work interrupts
+PMI:          0          0          0          0          0          0          0          0          0          0          0          0   Performance monitoring interrupts
+IWI:         22         47         36         20         43         23         18          7         63         25         27         18   IRQ work interrupts
 RTR:          0          0          0          0          0          0          0          0          0          0          0          0   APIC ICR read retries
-RES:      13102      12902      12766      11995      11638      12595      12933      12278      14489      12459      12532      12331   Rescheduling interrupts
-CAL:     761386     598785     574353     546208     517154     533606     533450     517247     523368     505885     508069     540330   Function call interrupts
-TLB:     457222     447200     475771     467278     435162     461256     466853     450227     456499     433804     445551     462582   TLB shootdowns
-TRM:    3471788    3471788    3471788    3471788    3471788    3471788    3471788    3471788    3471788    3471788    3471788    3471788   Thermal event interrupts
+RES:         97         82         81         80         61         67         69         85         59         78         49        108   Rescheduling interrupts
+CAL:      19209      22278      22024      22659      22654      22464      15863      22172      19350      19829      22450      22152   Function call interrupts
+TLB:        620        614        535        603        650        591        555        679        584        662        561        660   TLB shootdowns
+TRM:        552        552        552        552        552        552        552        552        552        552        552        552   Thermal event interrupts
 THR:          0          0          0          0          0          0          0          0          0          0          0          0   Threshold APIC interrupts
 DFR:          0          0          0          0          0          0          0          0          0          0          0          0   Deferred Error APIC interrupts
 MCE:          0          0          0          0          0          0          0          0          0          0          0          0   Machine check exceptions
-MCP:        721        722        722        722        722        722        722        722        722        722        722        722   Machine check polls
+MCP:          1          2          2          2          2          2          2          2          2          2          2          2   Machine check polls
 ERR:          0
 MIS:          0
 PIN:          0          0          0          0          0          0          0          0          0          0          0          0   Posted-interrupt notification event
