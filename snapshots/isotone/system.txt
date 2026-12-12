@@ -1,4 +1,4 @@
-Sat Dec 12 13:36:09 MST 2026
+Sat Dec 12 13:36:39 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotone
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      6
 Socket(s):                               1
 Stepping:                                10
-CPU(s) scaling MHz:                      81%
+CPU(s) scaling MHz:                      87%
 CPU max MHz:                             4600.0000
 CPU min MHz:                             800.0000
 BogoMIPS:                                6399.96
