@@ -1,4 +1,4 @@
-Sat Dec 12 13:46:48 MST 2026
+Sat Dec 12 13:46:56 MST 2026
 isotone
 dantopa
 
@@ -179,7 +179,7 @@ F90=<unset>
 OMPI_FC=<unset>
 OMPI_CC=<unset>
 I_MPI_F90=<unset>
-PATH=/home/dantopa/spacktivity/spack-isotone/bin:/home/dantopa/repos-isotone/github/systems/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+PATH=/home/dantopa/repos-isotone/github/systems/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
 LD_LIBRARY_PATH=<unset>
 
 === WARNING FLAGS ===
