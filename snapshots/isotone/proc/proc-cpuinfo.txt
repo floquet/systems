@@ -1,4 +1,4 @@
-Sat Dec 12 13:31:11 MST 2026
+Sat Dec 12 13:36:09 MST 2026
 
 COMMAND: cat /proc/cpuinfo
 DESCRIPTION: Processor and logical CPU information
@@ -10,7 +10,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.008
+cpu MHz		: 4299.975
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -38,7 +38,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.013
+cpu MHz		: 4300.007
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -66,7 +66,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4299.977
+cpu MHz		: 4300.006
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -94,7 +94,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.019
+cpu MHz		: 4300.009
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -122,7 +122,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.009
+cpu MHz		: 4299.978
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -150,7 +150,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.011
+cpu MHz		: 4299.983
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -178,7 +178,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4299.986
+cpu MHz		: 4299.984
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -206,7 +206,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4299.994
+cpu MHz		: 4300.034
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -234,7 +234,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.016
+cpu MHz		: 4299.973
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -262,7 +262,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.031
+cpu MHz		: 4300.049
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -290,7 +290,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4300.031
+cpu MHz		: 4300.041
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12
@@ -318,7 +318,7 @@ model		: 158
 model name	: Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
 stepping	: 10
 microcode	: 0xfa
-cpu MHz		: 4299.951
+cpu MHz		: 4300.041
 cache size	: 12288 KB
 physical id	: 0
 siblings	: 12

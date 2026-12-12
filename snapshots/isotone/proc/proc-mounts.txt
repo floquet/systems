@@ -1,4 +1,4 @@
-Sat Dec 12 13:31:11 MST 2026
+Sat Dec 12 13:36:09 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -29,7 +29,6 @@ tmpfs /tmp tmpfs rw,nosuid,nodev,size=16089048k,nr_inodes=1048576,inode64,usrquo
 /dev/loop1 /snap/core24/1643 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop3 /snap/desktop-security-center/206 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop2 /snap/core24/2124 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop5 /snap/firefox/8969 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop4 /snap/mesa-2404/1839 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop6 /snap/gtk-common-themes/1535 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop7 /snap/thunderbird/1282 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -59,3 +58,5 @@ nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
 tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3217808k,nr_inodes=804452,mode=700,uid=1000,gid=1000,inode64 0 0
 portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
+/dev/loop24 /snap/firefox/9322 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0

@@ -1,4 +1,4 @@
-Sat Dec 12 13:31:11 MST 2026
+Sat Dec 12 13:36:09 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotone
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      6
 Socket(s):                               1
 Stepping:                                10
-CPU(s) scaling MHz:                      74%
+CPU(s) scaling MHz:                      81%
 CPU max MHz:                             4600.0000
 CPU min MHz:                             800.0000
 BogoMIPS:                                6399.96
@@ -74,7 +74,7 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi       1.2Gi        28Gi       9.3Mi       1.2Gi        29Gi
+Mem:            30Gi       1.3Gi        27Gi        12Mi       2.4Gi        29Gi
 Swap:          8.0Gi          0B       8.0Gi
 
 COMMAND: lsblk
@@ -84,7 +84,6 @@ loop1         7:1    0  66.8M  1 loop /snap/core24/1643
 loop2         7:2    0  66.8M  1 loop /snap/core24/2124
 loop3         7:3    0  14.2M  1 loop /snap/desktop-security-center/206
 loop4         7:4    0   402M  1 loop /snap/mesa-2404/1839
-loop5         7:5    0 261.4M  1 loop /snap/firefox/8969
 loop6         7:6    0  91.7M  1 loop /snap/gtk-common-themes/1535
 loop7         7:7    0 222.3M  1 loop /snap/thunderbird/1282
 loop8         7:8    0 262.3M  1 loop /snap/firefox/9036
@@ -103,6 +102,7 @@ loop20        7:20   0  11.9M  1 loop /snap/snap-store/1522
 loop21        7:21   0   828K  1 loop /snap/snapd-desktop-integration/391
 loop22        7:22   0   230M  1 loop /snap/thunderbird/1359
 loop23        7:23   0  14.5M  1 loop /snap/prompting-client/286
+loop24        7:24   0 287.3M  1 loop /snap/firefox/9322
 sda           8:0    0   3.6T  0 disk 
 └─sda1        8:1    0   3.6T  0 part /mnt/tethys
 nvme0n1     259:0    0   1.8T  0 disk 
@@ -111,7 +111,7 @@ nvme0n1     259:0    0   1.8T  0 disk
 
 COMMAND: df -hT
 Filesystem     Type   Size  Used Avail Use% Mounted on
-tmpfs          tmpfs  6.2G  5.1M  6.2G   1% /run
+tmpfs          tmpfs  6.2G  5.2M  6.2G   1% /run
 /dev/nvme0n1p2 ext4   1.8T  139G  1.6T   8% /
 tmpfs          tmpfs   16G   12K   16G   1% /dev/shm
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
@@ -134,7 +134,8 @@ TARGET                                            SOURCE                 FSTYPE 
 │ ├─/run/credentials/systemd-resolved.service     none                   tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
 │ └─/run/snapd/ns                                 tmpfs[/snapd/ns]       tmpfs       rw,nosuid,nodev,size=6435620k,nr_inodes=819200,mode=755,inode64
 │   ├─/run/snapd/ns/snapd-desktop-integration.mnt nsfs[mnt:[4026532778]] nsfs        rw
-│   └─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026532585]] nsfs        rw
+│   ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026532585]] nsfs        rw
+│   └─/run/snapd/ns/firefox.mnt                   nsfs[mnt:[4026532486]] nsfs        rw
 ├─/dev                                            devtmpfs               devtmpfs    rw,nosuid,size=4096k,nr_inodes=3996476,mode=755,inode64
 │ ├─/dev/mqueue                                   mqueue                 mqueue      rw,nosuid,nodev,noexec,relatime
 │ ├─/dev/hugepages                                hugetlbfs              hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
@@ -158,7 +159,6 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/core24/1643                               /dev/loop1             squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/desktop-security-center/206               /dev/loop3             squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core24/2124                               /dev/loop2             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/firefox/8969                              /dev/loop5             squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/mesa-2404/1839                            /dev/loop4             squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/gtk-common-themes/1535                    /dev/loop6             squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/thunderbird/1282                          /dev/loop7             squashfs    ro,nodev,relatime,errors=continue,threads=single
@@ -179,4 +179,5 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/prompting-client/228                      /dev/loop14            squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/snapd/28254                               /dev/loop19            squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/boot/efi                                       /dev/nvme0n1p1         vfat        rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
-└─/mnt/tethys                                     /dev/sda1              ext4        rw,relatime
+├─/mnt/tethys                                     /dev/sda1              ext4        rw,relatime
+└─/snap/firefox/9322                              /dev/loop24            squashfs    ro,nodev,relatime,errors=continue,threads=single
