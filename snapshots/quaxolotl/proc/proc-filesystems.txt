@@ -1,0 +1,6 @@
+Sun Dec 13 20:13:43 MST 2026
+
+COMMAND: cat /proc/filesystems
+DESCRIPTION: Filesystem types supported by the kernel
+
+NOT AVAILABLE: /proc/filesystems

@@ -1,0 +1,205 @@
+Sun Dec 13 20:13:40 MST 2026
+quaxolotl
+dantopa
+
+============================================================
+ FORTRAN / CAF / MPI STACK
+============================================================
+
+=== COMPILER ===
+FC=caf
+
+type -a gfortran
+gfortran is aliased to `gfortran-16'
+gfortran is /opt/local/bin/gfortran
+Default compiler executable (ignoring alias):
+/opt/local/bin/gfortran-mp-15
+
+gfortran --version
+
+command -v caf
+/opt/local/bin/caf
+
+caf --version
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.10.2)
+
+=== CAF / OPENCOARRAYS ===
+caf:
+caf is /opt/local/bin/caf
+
+cafrun:
+cafrun is /opt/local/bin/cafrun
+
+caf wrapper:
+/opt/local/bin/caf
+
+cafrun wrapper:
+/opt/local/bin/cafrun
+
+OpenCoarrays libraries:
+
+=== MPI ===
+mpicc:
+mpicc is /opt/local/bin/mpicc
+
+mpifort:
+mpifort is /opt/local/bin/mpifort
+
+mpif90:
+mpif90 is /opt/local/bin/mpif90
+
+mpirun:
+mpirun is /opt/local/bin/mpirun
+
+mpiexec:
+mpiexec is /opt/local/bin/mpiexec
+
+MPI implementation:
+mpirun (Open MPI) 5.0.11
+
+Report bugs to https://www.open-mpi.org/community/help/
+
+
+=== WRAPPERS ===
+mpifort --showme
+/opt/local/bin/gfortran-mp-15 -I/opt/local/include/openmpi-mp -Wl,-flat_namespace -I/opt/local/lib/openmpi-mp -L/opt/local/lib/openmpi-mp -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+
+mpifort --showme:command
+/opt/local/bin/gfortran-mp-15
+
+mpifort --showme:compile
+-I/opt/local/include/openmpi-mp -Wl,-flat_namespace -I/opt/local/lib/openmpi-mp
+
+mpifort --showme:link
+-I/opt/local/include/openmpi-mp -Wl,-flat_namespace -I/opt/local/lib/openmpi-mp -L/opt/local/lib/openmpi-mp -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
+
+
+$ caf --show
+/opt/local/bin/mpif90-mpich-gcc14 -I/opt/local/include/OpenCoarrays-2.10.2_GNU-14.3.0 -fcoarray=lib -lpthread ${@} /opt/local/lib/libcaf_mpi.a
+
+caf wrapper implementation:
+/opt/local/bin/caf
+/opt/local/bin/caf
+set -o errexit
+set -o errtrace
+set -o nounset
+set -o pipefail
+caf_version='2.10.2' # fetched from `git describe` and/or
+oca_compiler="true" # True for GFortran > 5.0.0
+cafc="/opt/local/bin/mpif90-mpich-gcc14"
+if [[ "${cafc}" == @*@ || -z "${cafc}" ]]; then
+  cafc=gfortran
+fi
+caf_mod_dir="include/OpenCoarrays-2.10.2_GNU-14.3.0"    # location of extensions module, needed for non-OCA compilers
+mod_dir_flag="-I"
+mpi_link_flags=() # e.g. `pkg-config
+mpi_compile_flags=(-lpthread)
+caf_libs=(lib/libcaf_mpi.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+threads_lib= # pthreads or compatible, needed for windows
+mpi_libs=() # e.g. `pkg-config --libs-only-l` or full paths
+if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
+  __i_am_main_script="0" # false
+  if [[ "${__usage+x}" ]]; then
+    if [[ "${BASH_SOURCE[1]}" == "${0}" ]]; then
+      __i_am_main_script="1" # true
+    fi
+    __caf_tmp_source_idx=1
+  fi
+else
+  __i_am_main_script="1" # true
+fi
+__dir="$(cd "$(dirname "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")" && pwd)"
+__file="${__dir}/$(basename "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")"
+__base="$(basename "${__file}")"
+cmd="${__base}"
+current_dir="${PWD}"
+cd "${__dir}" || exit 5
+  target_file="${__file}"
+  max_iter=1000
+  iter=0
+  while [[ -L "${target_file}" ]]; do
+    target_file="$(readlink "${target_file}")"
+    cd "$(dirname "${target_file}")" || exit 5
+
+=== SYSTEM SELECTION ===
+update-alternatives: MPI
+
+update-alternatives: mpirun
+
+Package ownership: caf
+
+Installed MPI / OpenCoarrays packages:
+
+=== ENVIRONMENT ===
+FC=caf
+CC=<unset>
+CXX=<unset>
+F77=<unset>
+F90=<unset>
+OMPI_FC=<unset>
+OMPI_CC=<unset>
+I_MPI_F90=<unset>
+PATH=/Users/dantopa/repos-quaxolotl/github/systems/bin:/opt/local/bin:/opt/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/opt/podman/bin:/Users/dantopa/.cabal/bin:/Users/dantopa/.ghcup/bin
+LD_LIBRARY_PATH=<unset>
+
+=== WARNING FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+
+=== DIAGNOSTIC FLAGS ===
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+
+=== OPTIMIZATION FLAGS ===
+-g
+-Og
+-pedantic
+
+=== CANONICAL FLAGS ===
+-Wall
+-Wextra
+-Waliasing
+-Wsurprising
+-Wimplicit-procedure
+-Wintrinsics-std
+-Wfunction-elimination
+-Wc-binding-type
+-Wrealloc-lhs-all
+-Wuse-without-only
+-Wconversion-extra
+-ffpe-trap=denormal,invalid,zero
+-fbacktrace
+-fmax-errors=5
+-fcheck=all
+-fcheck=do
+-fcheck=pointer
+-fno-protect-parens
+-faggressive-function-elimination
+-fdiagnostics-color=auto
+-finit-derived
+-fimplicit-none
+-fallow-argument-mismatch
+-g
+-Og
+-pedantic
+
+============================================================

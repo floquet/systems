@@ -1,0 +1,38 @@
+[user]
+	name = Daniel Topa
+	email = dantopa@gmail.com
+	signingkey = D84AA180468B6EF70438F4B1E5CBC334C8D11DD3
+[core]
+	excludesfile = /Users/dantopa/.gitignore_global
+	editor = smerge --wait
+	pager = less -FRX
+[difftool "sourcetree"]
+	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
+	path = 
+[mergetool "sourcetree"]
+	cmd = /Applications/Sourcetree.app/Contents/Resources/opendiff-w.sh \"$LOCAL\" \"$REMOTE\" -ancestor \"$BASE\" -merge \"$MERGED\"
+	trustExitCode = true
+[pull]
+	rebase = false
+[filter "lfs"]
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+[commit]
+	template = /Users/dantopa/.stCommitMsg
+	gpgSign = false
+[init]
+	defaultBranch = main
+[push]
+	default = simple
+[color]
+	ui = true
+[rerere]
+	enabled = true
+[merge]
+	tool = smerge
+[credential]
+	helper = osxkeychain
+[mergetool "smerge"]
+	cmd = smerge merge $BASE $LOCAL $REMOTE $MERGED
