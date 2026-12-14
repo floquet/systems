@@ -1,4 +1,4 @@
-Tue Dec 01 18:41:40 MST 2026
+Sun Dec 13 21:38:44 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -35,14 +35,14 @@ Global
 Link 2 (enp11s0)
     Current Scopes: DNS
          Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
-Current DNS Server: 8.8.8.8
+Current DNS Server: 1.1.1.1
        DNS Servers: 8.8.8.8 1.1.1.1
      Default Route: yes
 
 Link 3 (enp12s0)
     Current Scopes: DNS
          Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
-Current DNS Server: 8.8.8.8
+Current DNS Server: 1.1.1.1
        DNS Servers: 8.8.8.8 1.1.1.1
      Default Route: yes
 
@@ -84,6 +84,7 @@ COMMAND: ip neigh
 10.11.26.57 dev enp12s0 lladdr 88:ae:dd:76:cb:89 STALE 
 10.11.26.87 dev enp11s0 lladdr 74:da:78:27:5c:87 STALE 
 10.11.26.168 dev enp12s0 lladdr ea:06:46:9d:3e:a2 STALE 
+10.11.26.121 dev enp11s0 lladdr cc:2d:b7:04:84:d4 STALE 
 10.11.26.168 dev enp11s0 lladdr ea:06:46:9d:3e:a2 STALE 
 10.11.26.57 dev enp11s0 lladdr 88:ae:dd:76:cb:89 REACHABLE 
 10.11.26.37 dev enp12s0 lladdr e8:fc:af:e5:3b:d3 STALE 
