@@ -1,4 +1,4 @@
-Sun Dec 13 22:01:50 MST 2026
+Sun Dec 13 22:03:02 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      71%
+CPU(s) scaling MHz:                      69%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,7 +74,7 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi       7.7Gi        18Gi       2.7Gi       6.5Gi        22Gi
+Mem:            30Gi       7.6Gi        18Gi       2.6Gi       6.4Gi        22Gi
 Swap:           15Gi       174Mi        15Gi
 
 COMMAND: lsblk
@@ -163,7 +163,7 @@ tmpfs          tmpfs      16G   54M   16G   1% /tmp
 /dev/sda1      ext4      1.8T  221G  1.5T  13% /mnt/T7-Shield
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-tmpfs          tmpfs     3.1G  192K  3.1G   1% /run/user/1000
+tmpfs          tmpfs     3.1G  196K  3.1G   1% /run/user/1000
 
 COMMAND: findmnt
 TARGET                                            SOURCE                 FSTYPE          OPTIONS
