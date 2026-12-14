@@ -1,4 +1,4 @@
-Sun Dec 13 21:52:05 MST 2026
+Sun Dec 13 21:52:11 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -59,7 +59,7 @@ udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*
 udp   UNCONN 0      0            0.0.0.0:111        0.0.0.0:*                                          
 udp   UNCONN 0      0          127.0.0.1:323        0.0.0.0:*                                          
 udp   UNCONN 0      0          127.0.0.1:697        0.0.0.0:*                                          
-udp   UNCONN 6720   0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
+udp   UNCONN 0      0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
 udp   UNCONN 0      0         10.10.10.4:34669      0.0.0.0:*    users:(("firefox",pid=1753148,fd=212))
 udp   UNCONN 0      0         10.10.10.4:51817      0.0.0.0:*    users:(("firefox",pid=1753148,fd=231))
 udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*                                          
