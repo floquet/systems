@@ -1,0 +1,6 @@
+Sun Dec 13 20:20:43 MST 2026
+
+COMMAND: cat /proc/dma
+DESCRIPTION: Registered DMA channels
+
+NOT AVAILABLE: /proc/dma

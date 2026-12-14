@@ -1,0 +1,20 @@
+Sun Dec 13 20:20:43 MST 2026
+
+COMMAND: ip -br addr
+
+COMMAND: ip route
+
+COMMAND: ip -6 route
+
+COMMAND: nmcli device status
+nmcli not available in WSL
+
+COMMAND: nmcli connection show
+nmcli not available in WSL
+
+COMMAND: resolvectl status
+resolvectl not available in WSL
+
+COMMAND: ss -tulpn
+
+COMMAND: ip neigh

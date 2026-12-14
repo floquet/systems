@@ -1,0 +1,6 @@
+Sun Dec 13 20:20:43 MST 2026
+
+COMMAND: cat /proc/mtrr
+DESCRIPTION: Memory Type Range Register information
+
+NOT AVAILABLE: /proc/mtrr

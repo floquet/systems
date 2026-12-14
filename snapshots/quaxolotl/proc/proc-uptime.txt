@@ -1,0 +1,6 @@
+Sun Dec 13 20:20:43 MST 2026
+
+COMMAND: cat /proc/uptime
+DESCRIPTION: System uptime and aggregate idle time
+
+NOT AVAILABLE: /proc/uptime
