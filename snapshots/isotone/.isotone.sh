@@ -12,6 +12,8 @@ export pInit="${pSystems}/init"
 # shared shell environment
 source "${pInit}/master.sh"
 
-# machine-specific configuration
-source "${pInit}/spack-tethys.sh"
+# experiment with Latex alignment
+export pTheoremsGlobal=${pFramework}/global/latex-structures/theorems
 
+# machine-specific configuration
+# source "${pInit}/spack-tethys.sh"

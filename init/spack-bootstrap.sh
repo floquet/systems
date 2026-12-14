@@ -67,6 +67,40 @@ initspack() {
 }
 
 # ----------------------------------------------------------------------
+# Harmonize Spack infrastructure and package repositories
+# ----------------------------------------------------------------------
+
+harmonize-spack() (
+    initspack || return 1
+    printf '%s\n' "$(date), $(hostname), ${FUNCNAME[0]}"
+
+    if [[ -z "${SPACK_ROOT:-}" ]]; then
+        echo "ERROR: initialize Spack first"
+        return 1
+    fi
+
+    local package_repo
+    package_repo="$(command spack location -p petsc)" || return 1
+    package_repo="$(git -C "${package_repo}" rev-parse --show-toplevel)" || return 1
+
+    local repo
+    for repo in "${SPACK_ROOT}" "${package_repo}"; do
+        printf '\nRepository: %s\n\n' "${repo}"
+        (
+            set -x
+            git -C "${repo}" remote -v &&
+            git -C "${repo}" branch -vv &&
+            git -C "${repo}" status --short &&
+            git -C "${repo}" rev-parse HEAD &&
+            git -C "${repo}" pull --ff-only &&
+            git -C "${repo}" rev-parse HEAD
+        ) || return 1
+    done
+
+    date
+)
+
+# ----------------------------------------------------------------------
 # Create fresh Spack checkout
 #
 # Default directory:

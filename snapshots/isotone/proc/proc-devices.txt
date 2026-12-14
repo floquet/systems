@@ -1,4 +1,4 @@
-Sun Sep 20 05:16:15 PM MDT 2026
+Sat Dec 12 14:05:37 MST 2026
 
 COMMAND: cat /proc/devices
 DESCRIPTION: Configured character and block device major numbers
@@ -34,8 +34,8 @@ Character devices:
 226 drm
 234 hidraw
 235 aux
-236 cec
-237 mei
+236 mei
+237 cec
 238 lirc
 239 nvme-generic
 240 nvme
