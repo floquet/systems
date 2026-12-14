@@ -8,3 +8,8 @@ export PATH="/opt/local/bin:/opt/local/sbin:$PATH"
 
 
 [ -f "/Users/dantopa/.ghcup/env" ] && . "/Users/dantopa/.ghcup/env" # ghcup-env
+# Shared systems environment
+source "${HOME}/.${HOSTNAME}.sh"
+
+# Shared systems environment
+source "${HOME}/.${HOSTNAME}.sh"
