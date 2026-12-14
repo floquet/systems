@@ -1,0 +1,6 @@
+Sun Dec 13 22:02:05 MST 2026
+
+COMMAND: cat /proc/misc
+DESCRIPTION: Miscellaneous character devices
+
+NOT AVAILABLE: /proc/misc
