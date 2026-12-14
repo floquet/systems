@@ -1,4 +1,4 @@
-Sun Dec 13 19:23:40 MST 2026
+Sun Dec 13 21:36:04 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
     Hardware SKU: meer10
 Firmware Version: CRARL579.0027.2025.0918.1706
    Firmware Date: Thu 2025-09-18
-    Firmware Age: 1y 2month 3w 4d
+    Firmware Age: 1y 2month 3w 5d
 
 COMMAND: uname -a
 Linux isomer 7.0.11-76070011-generic #202606011647~1784215337~26.04~57a4cdd~dev SMP PREEMPT_DYNAMIC T x86_64 GNU/Linux
@@ -74,8 +74,8 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        24Gi       3.0Gi       8.1Gi       9.8Gi       6.0Gi
-Swap:           15Gi        15Gi       4.0Ki
+Mem:            30Gi       4.2Gi        23Gi       1.1Gi       4.4Gi        25Gi
+Swap:           15Gi       157Mi        15Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -84,6 +84,7 @@ loop1         7:1    0  60.7M  1 loop /snap/core26/848
 loop2         7:2    0  14.5M  1 loop /snap/prompting-client/286
 loop3         7:3    0 128.5M  1 loop /snap/sublime-text/270
 loop4         7:4    0 216.5M  1 loop /snap/vivaldi/536
+loop5         7:5    0  35.9M  1 loop /snap/glab/7525
 loop6         7:6    0   6.5M  1 loop /snap/chromium-ffmpeg/124
 loop7         7:7    0  11.9M  1 loop /snap/snap-store/1509
 loop8         7:8    0  61.6M  1 loop /snap/cmake/1587
@@ -113,7 +114,7 @@ loop31        7:31   0    74M  1 loop /snap/core22/3177
 loop32        7:32   0   4.2M  1 loop /snap/lxqt-support-core24/21
 loop33        7:33   0 164.8M  1 loop /snap/gnome-3-28-1804/198
 loop34        7:34   0 531.5M  1 loop /snap/gnome-42-2204/263
-loop35        7:35   0  35.7M  1 loop /snap/glab/7478
+loop35        7:35   0 170.4M  1 loop /snap/bitwarden/183
 loop36        7:36   0  91.7M  1 loop /snap/gtk-common-themes/1535
 loop37        7:37   0   1.7M  1 loop /snap/gnome-system-monitor/193
 loop38        7:38   0   616M  1 loop /snap/gnome-46-2404/177
@@ -142,7 +143,6 @@ loop62        7:62   0  61.6M  1 loop /snap/cmake/1585
 loop64        7:64   0   828K  1 loop /snap/snapd-desktop-integration/391
 loop66        7:66   0  60.7M  1 loop /snap/core26/750
 loop70        7:70   0     4M  1 loop /snap/webfortran/8
-loop71        7:71   0 227.1M  1 loop /snap/bitwarden/179
 loop72        7:72   0 235.9M  1 loop /snap/gitkraken/333
 sda           8:0    0   1.8T  0 disk 
 └─sda1        8:1    0   1.8T  0 part /mnt/T7-Shield
@@ -155,15 +155,15 @@ nvme0n1     259:0    0 953.9G  0 disk
 COMMAND: df -hT
 Filesystem     Type      Size  Used Avail Use% Mounted on
 tmpfs          tmpfs     6.1G  4.4M  6.1G   1% /run
-/dev/nvme0n1p2 ext4      937G  302G  588G  34% /
-tmpfs          tmpfs      16G   11M   16G   1% /dev/shm
+/dev/nvme0n1p2 ext4      937G  301G  589G  34% /
+tmpfs          tmpfs      16G  616K   16G   1% /dev/shm
 efivarfs       efivarfs  192K  135K   53K  72% /sys/firmware/efi/efivars
 /dev/nvme0n1p1 vfat      975M   92M  883M  10% /boot/efi
-tmpfs          tmpfs      16G  145M   15G   1% /tmp
+tmpfs          tmpfs      16G   40M   16G   1% /tmp
 /dev/sda1      ext4      1.8T  221G  1.5T  13% /mnt/T7-Shield
-tmpfs          tmpfs     3.1G  8.2M  3.1G   1% /run/user/1000
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs          tmpfs     3.1G  140K  3.1G   1% /run/user/1000
 
 COMMAND: findmnt
 TARGET                                            SOURCE                 FSTYPE          OPTIONS
@@ -172,8 +172,8 @@ TARGET                                            SOURCE                 FSTYPE 
 │ ├─/run/credentials/systemd-journald.service     none                   tmpfs           ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
 │ ├─/run/credentials/systemd-resolved.service     none                   tmpfs           ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
 │ ├─/run/user/1000                                tmpfs                  tmpfs           rw,nosuid,nodev,relatime,size=3162656k,nr_inodes=790664,mode=700,uid=1000,gid=1000,inode64
-│ │ ├─/run/user/1000/doc                          portal                 fuse.portal     rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
-│ │ └─/run/user/1000/gvfs                         gvfsd-fuse             fuse.gvfsd-fuse rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
+│ │ ├─/run/user/1000/gvfs                         gvfsd-fuse             fuse.gvfsd-fuse rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
+│ │ └─/run/user/1000/doc                          portal                 fuse.portal     rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
 │ ├─/run/rpc_pipefs                               sunrpc                 rpc_pipefs      rw,relatime
 │ └─/run/snapd/ns                                 tmpfs[/snapd/ns]       tmpfs           rw,nosuid,nodev,size=6325316k,nr_inodes=819200,mode=755,inode64
 │   ├─/run/snapd/ns/cups.mnt                      nsfs[mnt:[4026533056]] nsfs            rw
@@ -265,15 +265,15 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/snap/brave/717                                 /dev/loop9             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/sublime-text/270                          /dev/loop3             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core18/3267                               /dev/loop29            squashfs        ro,nodev,relatime,errors=continue,threads=single
-├─/snap/bitwarden/179                             /dev/loop71            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/firmware-updater/293                      /dev/loop45            squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/glab/7525                                 /dev/loop5             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core26/848                                /dev/loop1             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/bitwarden/181                             /dev/loop48            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/proton-mail/43                            /dev/loop20            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/snapd/28332                               /dev/loop53            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core22/3129                               /dev/loop25            squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/snap/bitwarden/183                             /dev/loop35            squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/mnt/cathode                                    systemd-1              autofs          rw,relatime,fd=108,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=15995020
 ├─/snap/snap-store/1509                           /dev/loop7             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/firmware-updater/289                      /dev/loop30            squashfs        ro,nodev,relatime,errors=continue,threads=single
-├─/snap/glab/7478                                 /dev/loop35            squashfs        ro,nodev,relatime,errors=continue,threads=single
 └─/snap/lxqt-support-core24/21                    /dev/loop32            squashfs        ro,nodev,relatime,errors=continue,threads=single

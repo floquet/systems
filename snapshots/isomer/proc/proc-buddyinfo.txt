@@ -1,8 +1,8 @@
-Sun Dec 13 19:23:39 MST 2026
+Sun Dec 13 21:36:04 MST 2026
 
 COMMAND: cat /proc/buddyinfo
 DESCRIPTION: Memory fragmentation information
 
 Node 0, zone      DMA      0      0      0      0      0      0      0      0      1      1      2 
-Node 0, zone    DMA32    756    441    336    578    419    248    115     14     18      0      0 
-Node 0, zone   Normal  76605  73133  43551  20852   5620   1600    123     55      0      0      0 
+Node 0, zone    DMA32    444    388    372    556    384    250    148    100     15     13      4 
+Node 0, zone   Normal 130021 332442 292636 192606  84016  21903   5624   1262     22      0      0 
