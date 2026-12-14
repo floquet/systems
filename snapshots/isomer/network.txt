@@ -1,4 +1,4 @@
-Sun Dec 13 22:05:43 MST 2026
+Sun Dec 13 22:06:26 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -59,11 +59,12 @@ udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*
 udp   UNCONN 0      0            0.0.0.0:111        0.0.0.0:*                                          
 udp   UNCONN 0      0          127.0.0.1:323        0.0.0.0:*                                          
 udp   UNCONN 0      0          127.0.0.1:697        0.0.0.0:*                                          
-udp   UNCONN 0      0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
+udp   UNCONN 3840   0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
 udp   UNCONN 0      0         10.10.10.4:34669      0.0.0.0:*    users:(("firefox",pid=1753148,fd=212))
 udp   UNCONN 0      0         10.10.10.4:51817      0.0.0.0:*    users:(("firefox",pid=1753148,fd=231))
 udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*                                          
 udp   UNCONN 0      0        10.11.26.57:54768      0.0.0.0:*    users:(("firefox",pid=1753148,fd=218))
+udp   UNCONN 0      0            0.0.0.0:39353      0.0.0.0:*    users:(("firefox",pid=1753148,fd=91)) 
 udp   UNCONN 0      0        10.11.26.57:60197      0.0.0.0:*    users:(("firefox",pid=1753148,fd=233))
 udp   UNCONN 0      0               [::]:111           [::]:*                                          
 udp   UNCONN 0      0              [::1]:323           [::]:*                                          
@@ -135,7 +136,7 @@ COMMAND: ip neigh
 10.11.26.253 dev enp87s0 FAILED 
 10.11.26.120 dev enp87s0 FAILED 
 10.11.26.243 dev enp87s0 FAILED 
-10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 STALE 
+10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 REACHABLE 
 10.11.26.106 dev enp87s0 FAILED 
 10.11.26.235 dev enp87s0 lladdr 46:1a:a5:26:19:d0 STALE 
 10.11.26.229 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
