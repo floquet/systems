@@ -75,7 +75,7 @@ pt()
         isotone)
             title="🔵 ISOTONE"
             profile_label="isotone (Navy)"
-            command="ssh dantopa@isotone.local"
+            command="ssh dantopa@${key}.local"
             ;;
 
         host3)

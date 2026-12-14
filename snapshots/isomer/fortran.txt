@@ -1,4 +1,4 @@
-Sat Dec 12 13:29:41 MST 2026
+Sun Dec 13 19:23:39 MST 2026
 isomer
 dantopa
 
@@ -17,7 +17,7 @@ Default compiler executable (ignoring alias):
 /usr/bin/x86_64-linux-gnu-gfortran-15
 
 gfortran --version
-GNU Fortran (Ubuntu 16-20260322-1ubuntu1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
+GNU Fortran (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
 Copyright (C) 2026 Free Software Foundation, Inc.
 
 command -v caf

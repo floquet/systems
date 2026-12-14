@@ -1,4 +1,4 @@
-Sat Dec 12 13:29:41 MST 2026
+Sun Dec 13 19:23:39 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -3284,7 +3284,7 @@ pt ()
         isotone)
             title="🔵 ISOTONE";
             profile_label="isotone (Navy)";
-            command="ssh dantopa@isotone.local"
+            command="ssh dantopa@${key}.local"
         ;;
         host3)
             title="🟢 HOST3";
