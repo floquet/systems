@@ -5,4 +5,4 @@ DESCRIPTION: Memory fragmentation information
 
 Node 0, zone      DMA      0      0      0      0      0      0      0      0      1      1      2 
 Node 0, zone    DMA32    252    240    252    491    367    229    134     92     17     13      5 
-Node 0, zone   Normal  57132 305567 291046 192443  83975  21855   5627   1260     26      0      0 
+Node 0, zone   Normal  66493 306614 290769 192448  83972  21850   5628   1260     26      0      0 
