@@ -17,7 +17,7 @@
     <info name="DMIBIOSDate" value="09/18/2025"/>
     <info name="DMISysVendor" value="System76"/>
     <info name="Backend" value="Linux"/>
-    <info name="LinuxCgroup" value="/user.slice/user-1000.slice/user@1000.service/app.slice/ptyxis-spawn-27705d72-eac1-4f39-85e4-937dd3ad99fc.scope"/>
+    <info name="LinuxCgroup" value="/user.slice/user-1000.slice/user@1000.service/app.slice/ptyxis-spawn-b37ae10c-3336-4c8c-82b4-532aa2f747d3.scope"/>
     <info name="OSName" value="Linux"/>
     <info name="OSRelease" value="7.0.11-76070011-generic"/>
     <info name="OSVersion" value="#202606011647~1784215337~26.04~57a4cdd~dev SMP PREEMPT_DYNAMIC T"/>
