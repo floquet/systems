@@ -1,4 +1,4 @@
-Sat Dec 12 14:05:37 MST 2026
+Sun Dec 13 21:50:58 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -55,8 +55,9 @@ tmpfs /run/user/60578 tmpfs rw,nosuid,nodev,relatime,size=3217808k,nr_inodes=804
 portal /run/user/60578/doc fuse.portal rw,nosuid,nodev,relatime,user_id=60578,group_id=975 0 0
 tmpfs /run/snapd/ns tmpfs rw,nosuid,nodev,size=6435620k,nr_inodes=819200,mode=755,inode64 0 0
 nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
-tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3217808k,nr_inodes=804452,mode=700,uid=1000,gid=1000,inode64 0 0
-portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
 /dev/loop24 /snap/firefox/9322 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0
+nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
+tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3217808k,nr_inodes=804452,mode=700,uid=1000,gid=1000,inode64 0 0
+portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0

@@ -115,3 +115,9 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+
+# run user scripts
+source ${HOME}/.${HOSTNAME}.sh
+
+# run user scripts
+source ${HOME}/.${HOSTNAME}.sh
