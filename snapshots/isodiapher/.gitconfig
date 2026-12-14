@@ -4,7 +4,7 @@
 	signingkey = D84AA180468B6EF70438F4B1E5CBC334C8D11DD3
 [core]
 	excludesfile = /Users/dantopa/.gitignore_global
-	editor = smerge --wait
+	editor = vim
 	pager = less -FRX
 [difftool "sourcetree"]
 	cmd = opendiff \"$LOCAL\" \"$REMOTE\"
