@@ -1,45 +1,45 @@
-Sun Dec 13 21:39:05 MST 2026
+Sun Dec 13 21:39:19 MST 2026
 
 COMMAND: cat /proc/meminfo
 DESCRIPTION: Detailed memory statistics
 
 MemTotal:       127410748 kB
-MemFree:        38135800 kB
-MemAvailable:   83872388 kB
-Buffers:         9890248 kB
-Cached:         47805812 kB
+MemFree:        38153948 kB
+MemAvailable:   83890952 kB
+Buffers:         9890284 kB
+Cached:         47806072 kB
 SwapCached:       271884 kB
-Active:         13034436 kB
-Inactive:       46291488 kB
-Active(anon):   12392224 kB
+Active:         13038580 kB
+Inactive:       46291880 kB
+Active(anon):   12396364 kB
 Inactive(anon): 11251456 kB
-Active(file):     642212 kB
-Inactive(file): 35040032 kB
+Active(file):     642216 kB
+Inactive(file): 35040424 kB
 Unevictable:          16 kB
 Mlocked:              16 kB
 SwapTotal:       8388604 kB
 SwapFree:        7085164 kB
 Zswap:                 0 kB
 Zswapped:              0 kB
-Dirty:              5164 kB
-Writeback:           112 kB
-AnonPages:       1613128 kB
-Mapped:           387476 kB
-Shmem:          22013876 kB
-KReclaimable:   11294948 kB
-Slab:           28746400 kB
-SReclaimable:   11294948 kB
-SUnreclaim:     17451452 kB
-KernelStack:       22080 kB
-PageTables:        45252 kB
+Dirty:              4040 kB
+Writeback:             0 kB
+AnonPages:       1618824 kB
+Mapped:           387068 kB
+Shmem:          22013884 kB
+KReclaimable:   11294968 kB
+Slab:           28746460 kB
+SReclaimable:   11294968 kB
+SUnreclaim:     17451492 kB
+KernelStack:       22016 kB
+PageTables:        45932 kB
 SecPageTables:      7456 kB
 NFS_Unstable:          0 kB
 Bounce:                0 kB
 WritebackTmp:          0 kB
 CommitLimit:    72093976 kB
-Committed_AS:   32962984 kB
+Committed_AS:   32970516 kB
 VmallocTotal:   34359738367 kB
-VmallocUsed:      304112 kB
+VmallocUsed:      304232 kB
 VmallocChunk:          0 kB
 Percpu:            92928 kB
 HardwareCorrupted:     0 kB
@@ -49,7 +49,7 @@ ShmemPmdMapped:        0 kB
 FileHugePages:     75776 kB
 FilePmdMapped:         0 kB
 CmaTotal:              0 kB
-CmaFree:         1989008 kB
+CmaFree:         1990948 kB
 Unaccepted:            0 kB
 Balloon:               0 kB
 GPUActive:        307332 kB
