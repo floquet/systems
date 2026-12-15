@@ -1,0 +1,6 @@
+Sun Dec 13 22:05:13 MST 2026
+
+COMMAND: cat /proc/slabinfo
+DESCRIPTION: Kernel slab allocator statistics
+
+NOT AVAILABLE: /proc/slabinfo

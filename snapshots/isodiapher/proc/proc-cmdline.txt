@@ -1,0 +1,6 @@
+Sun Dec 13 22:05:13 MST 2026
+
+COMMAND: cat /proc/cmdline
+DESCRIPTION: Kernel command line used at boot
+
+NOT AVAILABLE: /proc/cmdline

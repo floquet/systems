@@ -1,0 +1,6 @@
+Sun Dec 13 22:05:13 MST 2026
+
+COMMAND: cat /proc/partitions
+DESCRIPTION: Known block-device partitions
+
+NOT AVAILABLE: /proc/partitions

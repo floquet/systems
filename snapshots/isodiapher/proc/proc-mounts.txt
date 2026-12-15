@@ -1,0 +1,6 @@
+Sun Dec 13 22:05:13 MST 2026
+
+COMMAND: cat /proc/mounts
+DESCRIPTION: Mounted filesystems
+
+NOT AVAILABLE: /proc/mounts
