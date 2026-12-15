@@ -1,4 +1,4 @@
-Mon Dec 14 22:00:20 MST 2026
+Mon Dec 14 22:09:22 MST 2026
 isodiapher
 dantopa
 
@@ -11,9 +11,10 @@ FC=caf
 
 type -a gfortran
 gfortran is aliased to `gfortran-16'
+gfortran is /Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin/gfortran
 gfortran is /opt/local/bin/gfortran
 Default compiler executable (ignoring alias):
-/opt/local/bin/gfortran-mp-15
+/Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin/gfortran
 
 gfortran --version
 
@@ -132,14 +133,14 @@ Installed MPI / OpenCoarrays packages:
 
 === ENVIRONMENT ===
 FC=caf
-CC=<unset>
-CXX=<unset>
-F77=<unset>
+CC=/Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin/gcc
+CXX=/Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin/g++
+F77=/Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin/gfortran
 F90=<unset>
 OMPI_FC=<unset>
 OMPI_CC=<unset>
 I_MPI_F90=<unset>
-PATH=/Users/dantopa/repos-isodiapher/github/systems/bin:/opt/local/bin:/opt/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/opt/podman/bin:/Users/dantopa/.cabal/bin:/Users/dantopa/.ghcup/bin
+PATH=/Users/dantopa/.local/share/spack/installs/darwin-skylake/gcc-16.2.0-qqzdhv3xhk6nec6x6lb7fmotwzaqvjsd/bin:/Users/dantopa/.local/share/spack/installs/darwin-skylake/libiconv-1.19.1-ydswmmfym32nidun6bwebpahol6tjdyu/bin:/Users/dantopa/.local/share/spack/installs/darwin-skylake/zstd-1.6.0-3afzfegt5u3uwar3w74fibbds27vidj7/bin:/Users/dantopa/spack/bin:/Users/dantopa/repos-isodiapher/github/systems/bin:/opt/local/bin:/opt/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/opt/podman/bin:/Users/dantopa/.cabal/bin:/Users/dantopa/.ghcup/bin
 LD_LIBRARY_PATH=<unset>
 
 === WARNING FLAGS ===

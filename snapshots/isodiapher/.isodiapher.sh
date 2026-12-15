@@ -11,3 +11,7 @@ export pInit="${pSystems}/init"
 
 # shared shell environment
 source "${pInit}/master.sh"
+
+# machine-specific shell environment
+unalias gcc gfortran 2>/dev/null
+export GFORTRAN=gfortran

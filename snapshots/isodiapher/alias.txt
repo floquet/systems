@@ -1,4 +1,4 @@
-Mon Dec 14 22:00:20 MST 2026
+Mon Dec 14 22:09:22 MST 2026
 alias
 alias code-hot='cd /Users/dantopa/repos-isodiapher/gitlab/pagmo; pwd'
 alias echoff='printf "%s\n" "$fflags"'
@@ -41,6 +41,7 @@ alias gps='echo '\''git pull && git status'\''; git pull && git status'
 alias lss='ls -alh'
 alias nb='/usr/local/Wolfram/Wolfram/15.0/Executables/WolframNB'
 alias pdft='pdflatex -synctex=1 -halt-on-error'
+alias spacktivate='spack env activate'
 alias sr='echo "source ${HOME}/.${HOSTNAME}.sh"; source "${HOME}/.${HOSTNAME}.sh"'
 alias tex-hot='cd /Users/dantopa/repos-isodiapher/github/framework/pres/pagmo/main; pwd'
 alias v='echo "vim $HOME/.${HOSTNAME}.sh"; vim "$HOME/.${HOSTNAME}.sh"'
