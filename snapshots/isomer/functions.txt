@@ -1,4 +1,4 @@
-Sun Dec 13 22:06:35 MST 2026
+Mon Dec 14 19:13:29 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -3318,7 +3318,7 @@ pt ()
             command="ssh dantopa@host4.local"
         ;;
         *)
-            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]";
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|isodiapher|host3|host4} [w]";
             return 1
         ;;
     esac;

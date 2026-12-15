@@ -91,7 +91,7 @@ pt()
             ;;
 
         *)
-            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]"
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|isodiapher|host3|host4} [w]"
             return 1
             ;;
 
