@@ -1,4 +1,4 @@
-Mon Dec 14 22:00:10 MST 2026
+Tue Dec 15 21:14:41 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -60,26 +60,26 @@ udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0
 udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0:*                                          
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                          
 udp   UNCONN 0      0                                 0.0.0.0:50052      0.0.0.0:*    users:(("python3",pid=1771432,fd=9))  
-udp   UNCONN 0      0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
-udp   UNCONN 0      0                              10.10.10.4:34669      0.0.0.0:*    users:(("firefox",pid=1753148,fd=212))
-udp   UNCONN 0      0                              10.10.10.4:51817      0.0.0.0:*    users:(("firefox",pid=1753148,fd=231))
+udp   UNCONN 0      0                             10.11.26.57:50088      0.0.0.0:*    users:(("firefox",pid=1753148,fd=221))
+udp   UNCONN 7680   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=1747798,fd=78)) 
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=13)) 
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=11)) 
 udp   UNCONN 0      0                              10.10.10.4:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=10)) 
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=8))  
 udp   UNCONN 0      0                                 0.0.0.0:53771      0.0.0.0:*    users:(("python3",pid=1771432,fd=12)) 
+udp   UNCONN 0      0                             10.11.26.57:53813      0.0.0.0:*    users:(("firefox",pid=1753148,fd=213))
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755577,fd=496)) 
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755577,fd=485)) 
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755640,fd=55))  
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755640,fd=54))  
 udp   UNCONN 0      0                                 0.0.0.0:5353       0.0.0.0:*                                          
-udp   UNCONN 0      0                             10.11.26.57:54768      0.0.0.0:*    users:(("firefox",pid=1753148,fd=218))
-udp   UNCONN 0      0                                 0.0.0.0:54833      0.0.0.0:*    users:(("firefox",pid=1753148,fd=148))
-udp   UNCONN 0      0                                 0.0.0.0:55486      0.0.0.0:*    users:(("firefox",pid=1753148,fd=397))
-udp   UNCONN 0      0                                 0.0.0.0:39106      0.0.0.0:*    users:(("firefox",pid=1753148,fd=524))
-udp   UNCONN 0      0                                 0.0.0.0:39259      0.0.0.0:*    users:(("firefox",pid=1753148,fd=161))
-udp   UNCONN 0      0                                 0.0.0.0:39628      0.0.0.0:*    users:(("firefox",pid=1753148,fd=54)) 
-udp   UNCONN 0      0                             10.11.26.57:60197      0.0.0.0:*    users:(("firefox",pid=1753148,fd=233))
+udp   UNCONN 0      0                              10.10.10.4:38956      0.0.0.0:*    users:(("firefox",pid=1753148,fd=190))
+udp   UNCONN 0      0                                 0.0.0.0:39781      0.0.0.0:*    users:(("firefox",pid=1753148,fd=272))
+udp   UNCONN 0      0                                 0.0.0.0:57829      0.0.0.0:*    users:(("firefox",pid=1753148,fd=88)) 
+udp   UNCONN 0      0                                 0.0.0.0:43046      0.0.0.0:*    users:(("firefox",pid=1753148,fd=121))
+udp   UNCONN 0      0                                 0.0.0.0:45109      0.0.0.0:*    users:(("firefox",pid=1753148,fd=199))
+udp   UNCONN 0      0                              10.10.10.4:45750      0.0.0.0:*    users:(("firefox",pid=1753148,fd=215))
+udp   UNCONN 0      0                                 0.0.0.0:46961      0.0.0.0:*    users:(("firefox",pid=1753148,fd=144))
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                          
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                          
 udp   UNCONN 0      0                                    [::]:36163         [::]:*                                          
@@ -107,8 +107,8 @@ COMMAND: ip neigh
 10.11.26.192 dev enp87s0 FAILED 
 10.11.26.252 dev enp87s0 FAILED 
 10.11.26.127 dev enp87s0 FAILED 
-10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 STALE 
-10.11.26.250 dev enp87s0 FAILED 
+10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 REACHABLE 
+10.11.26.250 dev enp87s0 lladdr a8:1d:16:2e:b5:43 STALE 
 10.11.26.169 dev enp86s0 lladdr b2:3d:ba:be:79:cb STALE 
 10.11.26.242 dev enp87s0 lladdr 68:6c:e6:05:85:84 STALE 
 10.11.26.236 dev enp87s0 FAILED 
@@ -121,7 +121,7 @@ COMMAND: ip neigh
 10.11.26.99 dev enp87s0 FAILED 
 10.10.10.1 dev enp87s0 lladdr ec:1a:c3:11:76:b0 STALE 
 10.11.26.25 dev enp87s0 FAILED 
-10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 STALE 
+10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 REACHABLE 
 10.11.26.142 dev enp87s0 lladdr b2:68:a1:24:e0:92 STALE 
 10.11.26.132 dev enp87s0 FAILED 
 10.11.26.121 dev enp86s0 lladdr cc:2d:b7:04:84:d4 STALE 
@@ -156,8 +156,9 @@ COMMAND: ip neigh
 10.11.26.64 dev enp87s0 FAILED 
 10.11.26.253 dev enp87s0 FAILED 
 10.11.26.120 dev enp87s0 FAILED 
+10.11.26.247 dev enp87s0 FAILED 
 10.11.26.243 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
-10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 REACHABLE 
+10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 STALE 
 10.11.26.106 dev enp87s0 FAILED 
 10.11.26.235 dev enp87s0 lladdr 46:1a:a5:26:19:d0 STALE 
 10.11.26.229 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
@@ -174,6 +175,7 @@ COMMAND: ip neigh
 10.11.26.129 dev enp87s0 FAILED 
 10.11.26.189 dev enp87s0 FAILED 
 10.11.26.191 dev enp87s0 FAILED 
+10.11.26.247 dev enp86s0 lladdr 68:6c:e6:05:85:84 STALE 
 10.11.26.169 dev enp87s0 lladdr b2:3d:ba:be:79:cb STALE 
 10.11.26.231 dev enp86s0 lladdr 68:6c:e6:05:85:84 STALE 
 10.11.26.38 dev enp87s0 FAILED 
