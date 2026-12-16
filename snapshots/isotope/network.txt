@@ -1,4 +1,4 @@
-Tue Dec 15 21:26:43 MST 2026
+Tue Dec 15 21:31:17 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -25,7 +25,7 @@ COMMAND: nmcli connection show
 NAME                UUID                                  TYPE      DEVICE  
 netplan-enp11s0     f6b3e1c9-8004-3a8a-8e6d-c79a7e6a7204  ethernet  enp11s0 
 Wired connection 1  576b1624-a5d2-38bf-aa71-9007a51d4edd  ethernet  enp12s0 
-lo                  972a2f7b-aaeb-4a50-b980-fc2ab2bf1db6  loopback  lo      
+lo                  f31d6e8e-1c99-4181-9e50-bc0c13f100ef  loopback  lo      
 
 COMMAND: resolvectl status
 Global
@@ -42,59 +42,32 @@ Current DNS Server: 8.8.8.8
 Link 3 (enp12s0)
     Current Scopes: DNS
          Protocols: +DefaultRoute -LLMNR -mDNS -DNSOverTLS DNSSEC=no/unsupported
-Current DNS Server: 1.1.1.1
+Current DNS Server: 8.8.8.8
        DNS Servers: 8.8.8.8 1.1.1.1
      Default Route: yes
 
 COMMAND: ss -tulpn
-Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                
-udp   UNCONN 1920   0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=76))                                                                                                                                                                                 
-udp   UNCONN 0      0            0.0.0.0:51311      0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0         127.0.0.54:53         0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0            0.0.0.0:111        0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0          127.0.0.1:323        0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0          127.0.0.1:990        0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0            0.0.0.0:5353       0.0.0.0:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0               [::]:49848         [::]:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0               [::]:111           [::]:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0              [::1]:323           [::]:*                                                                                                                                                                                                                          
-udp   UNCONN 0      0               [::]:5353          [::]:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096         0.0.0.0:41065      0.0.0.0:*    users:(("pagmo-rosenbroc",pid=617750,fd=5),("pagmo-rosenbroc",pid=617749,fd=5),("pagmo-rosenbroc",pid=617748,fd=5),("pagmo-rosenbroc",pid=617747,fd=5),("hydra_pmi_proxy",pid=617746,fd=5),("mpirun",pid=617744,fd=5))
-tcp   LISTEN 0      4096         0.0.0.0:36979      0.0.0.0:*    users:(("pagmo-rosenbroc",pid=617771,fd=5),("pagmo-rosenbroc",pid=617770,fd=5),("pagmo-rosenbroc",pid=617769,fd=5),("pagmo-rosenbroc",pid=617768,fd=5),("hydra_pmi_proxy",pid=617767,fd=5),("mpirun",pid=617765,fd=5))
-tcp   LISTEN 0      4096      127.0.0.54:53         0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096         0.0.0.0:51269      0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096   127.0.0.53%lo:53         0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      128        127.0.0.1:17603      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=103))                                                                                                                                                                                
-tcp   LISTEN 0      128        127.0.0.1:17600      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=78))                                                                                                                                                                                 
-tcp   LISTEN 0      4096         0.0.0.0:22         0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096         0.0.0.0:111        0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096       127.0.0.1:631        0.0.0.0:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096         0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=75))                                                                                                                                                                                 
-tcp   LISTEN 0      4096           [::1]:631           [::]:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096            [::]:51443         [::]:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096            [::]:22            [::]:*                                                                                                                                                                                                                          
-tcp   LISTEN 0      4096            [::]:111           [::]:*                                                                                                                                                                                                                          
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+udp   UNCONN 0      0         127.0.0.54:53        0.0.0.0:*          
+udp   UNCONN 0      0      127.0.0.53%lo:53        0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:111       0.0.0.0:*          
+udp   UNCONN 0      0          127.0.0.1:323       0.0.0.0:*          
+udp   UNCONN 0      0            0.0.0.0:5353      0.0.0.0:*          
+udp   UNCONN 0      0               [::]:111          [::]:*          
+udp   UNCONN 0      0              [::1]:323          [::]:*          
+udp   UNCONN 0      0               [::]:5353         [::]:*          
+tcp   LISTEN 0      4096   127.0.0.53%lo:53        0.0.0.0:*          
+tcp   LISTEN 0      4096         0.0.0.0:22        0.0.0.0:*          
+tcp   LISTEN 0      4096         0.0.0.0:111       0.0.0.0:*          
+tcp   LISTEN 0      4096      127.0.0.54:53        0.0.0.0:*          
+tcp   LISTEN 0      4096       127.0.0.1:631       0.0.0.0:*          
+tcp   LISTEN 0      4096           [::1]:631          [::]:*          
+tcp   LISTEN 0      4096            [::]:22           [::]:*          
+tcp   LISTEN 0      4096            [::]:111          [::]:*          
 
 COMMAND: ip neigh
-10.11.26.37 dev enp11s0 lladdr e8:fc:af:e5:3b:d3 STALE 
-10.11.26.1 dev enp11s0 lladdr 4c:00:82:41:af:d9 REACHABLE 
-10.11.26.223 dev enp11s0 lladdr d8:be:65:4a:f0:70 STALE 
-10.11.26.238 dev enp12s0 lladdr 72:df:04:9f:ad:a5 STALE 
-10.11.26.5 dev enp11s0 lladdr 78:8c:77:79:9d:da STALE 
-10.11.26.57 dev enp12s0 lladdr 88:ae:dd:76:cb:89 STALE 
+10.11.26.57 dev enp11s0 lladdr 88:ae:dd:76:cb:89 DELAY 
 10.11.26.87 dev enp11s0 lladdr 74:da:78:27:5c:87 STALE 
-10.11.26.168 dev enp12s0 lladdr ea:06:46:9d:3e:a2 STALE 
-10.11.26.121 dev enp11s0 lladdr cc:2d:b7:04:84:d4 STALE 
-10.11.26.238 dev enp11s0 lladdr 72:df:04:9f:ad:a5 STALE 
-10.11.26.168 dev enp11s0 lladdr ea:06:46:9d:3e:a2 STALE 
-10.11.26.57 dev enp11s0 lladdr 88:ae:dd:76:cb:89 REACHABLE 
-10.11.26.37 dev enp12s0 lladdr e8:fc:af:e5:3b:d3 STALE 
-10.11.26.1 dev enp12s0 lladdr 4c:00:82:41:af:d9 STALE 
-10.11.26.223 dev enp12s0 lladdr d8:be:65:4a:f0:70 STALE 
-10.11.26.5 dev enp12s0 lladdr 78:8c:77:79:9d:da STALE 
-10.11.26.87 dev enp12s0 lladdr 74:da:78:27:5c:87 STALE 
-fe80::76da:78ff:fe27:5c87 dev enp12s0 lladdr 74:da:78:27:5c:87 STALE 
-fe80::7a8c:77ff:fe79:9dda dev enp11s0 lladdr 78:8c:77:79:9d:da STALE 
-fe80::7a8c:77ff:fe79:9dda dev enp12s0 lladdr 78:8c:77:79:9d:da STALE 
-fe80::76da:78ff:fe27:5c87 dev enp11s0 lladdr 74:da:78:27:5c:87 STALE 
+10.11.26.1 dev enp12s0 lladdr 4c:00:82:41:af:d9 DELAY 
+10.11.26.5 dev enp11s0 lladdr 78:8c:77:79:9d:da STALE 
+10.11.26.1 dev enp11s0 lladdr 4c:00:82:41:af:d9 REACHABLE 
