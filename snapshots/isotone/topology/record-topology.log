@@ -1,6 +1,6 @@
-Sun Dec 13 21:51:25 MST 2026  lstopo-xml           OK       time=0 seconds
-Sun Dec 13 21:51:25 MST 2026  lstopo-svg           OK       time=0 seconds
-Sun Dec 13 21:51:25 MST 2026  lstopo               OK       time=0 seconds
-Sun Dec 13 21:51:25 MST 2026  lstopo-physical      OK       time=0 seconds
-Sun Dec 13 21:51:25 MST 2026  lstopo-verbose       OK       time=0 seconds
-Sun Dec 13 21:51:25 MST 2026  record-topology      COMPLETE  time=0 seconds
+Tue Dec 15 21:29:26 MST 2026  lstopo               OK       time=0 seconds
+Tue Dec 15 21:29:26 MST 2026  lstopo-physical      OK       time=0 seconds
+Tue Dec 15 21:29:26 MST 2026  lstopo-svg           OK       time=1 seconds
+Tue Dec 15 21:29:26 MST 2026  lstopo-xml           OK       time=1 seconds
+Tue Dec 15 21:29:26 MST 2026  lstopo-verbose       OK       time=1 seconds
+Tue Dec 15 21:29:27 MST 2026  record-topology      COMPLETE  time=1 seconds

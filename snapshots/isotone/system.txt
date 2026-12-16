@@ -1,4 +1,4 @@
-Sun Dec 13 21:51:25 MST 2026
+Tue Dec 15 21:29:26 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotone
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
 Hardware Version: 1.0
 Firmware Version: 2103.160.2.0.0 (iBridge: 23.16.16068.0.0,0)
    Firmware Date: Sat 2026-07-11
-    Firmware Age: 5month 4d
+    Firmware Age: 5month 5d
 
 COMMAND: uname -a
 Linux isotone 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      6
 Socket(s):                               1
 Stepping:                                10
-CPU(s) scaling MHz:                      93%
+CPU(s) scaling MHz:                      81%
 CPU max MHz:                             4600.0000
 CPU min MHz:                             800.0000
 BogoMIPS:                                6399.96
@@ -74,8 +74,8 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi       1.8Gi       5.4Gi       123Mi        23Gi        28Gi
-Swap:          8.0Gi          0B       8.0Gi
+Mem:            30Gi       1.6Gi        12Gi       125Mi        16Gi        29Gi
+Swap:          8.0Gi       140Ki       8.0Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -112,13 +112,13 @@ nvme0n1     259:0    0   1.8T  0 disk
 COMMAND: df -hT
 Filesystem     Type   Size  Used Avail Use% Mounted on
 tmpfs          tmpfs  6.2G  5.5M  6.2G   1% /run
-/dev/nvme0n1p2 ext4   1.8T  153G  1.6T   9% /
+/dev/nvme0n1p2 ext4   1.8T  164G  1.6T  10% /
 tmpfs          tmpfs   16G   12K   16G   1% /dev/shm
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 tmpfs          tmpfs   16G  112M   16G   1% /tmp
 /dev/nvme0n1p1 vfat   1.1G  6.4M  1.1G   1% /boot/efi
-/dev/sda1      ext4   3.6T  8.0G  3.4T   1% /mnt/tethys
+/dev/sda1      ext4   3.6T  8.7G  3.4T   1% /mnt/tethys
 tmpfs          tmpfs  3.1G   60K  3.1G   1% /run/user/60578
 tmpfs          tmpfs  3.1G   52K  3.1G   1% /run/user/1000
 
