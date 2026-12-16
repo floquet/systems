@@ -1,4 +1,4 @@
-Tue Dec 15 21:26:00 MST 2026
+Tue Dec 15 21:26:54 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -74,7 +74,7 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        12Gi        11Gi       3.2Gi       8.5Gi        17Gi
+Mem:            30Gi        12Gi        11Gi       3.1Gi       8.5Gi        17Gi
 Swap:           15Gi       1.3Gi        14Gi
 
 COMMAND: lsblk
