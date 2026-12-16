@@ -1,4 +1,4 @@
-Tue Dec 15 21:31:31 MST 2026
+Tue Dec 15 21:31:56 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotope
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      12
 Socket(s):                               1
 Stepping:                                4
-CPU(s) scaling MHz:                      58%
+CPU(s) scaling MHz:                      69%
 CPU max MHz:                             3500.0000
 CPU min MHz:                             1200.0000
 BogoMIPS:                                5399.88
@@ -74,7 +74,7 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:           121Gi       2.4Gi       118Gi       8.5Mi       1.3Gi       119Gi
+Mem:           121Gi       2.3Gi       118Gi       8.5Mi       1.3Gi       119Gi
 Swap:          8.0Gi          0B       8.0Gi
 
 COMMAND: lsblk
