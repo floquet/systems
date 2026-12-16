@@ -1,4 +1,4 @@
-Tue Dec 15 21:26:13 MST 2026
+Tue Dec 15 21:26:24 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -48,7 +48,7 @@ Current DNS Server: 1.1.1.1
 
 COMMAND: ss -tulpn
 Netid State  Recv-Q Send-Q Local Address:Port  Peer Address:PortProcess                                                                                                                                                                                                                
-udp   UNCONN 960    0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=76))                                                                                                                                                                                 
+udp   UNCONN 0      0            0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2115270,fd=76))                                                                                                                                                                                 
 udp   UNCONN 0      0            0.0.0.0:51311      0.0.0.0:*                                                                                                                                                                                                                          
 udp   UNCONN 0      0         127.0.0.54:53         0.0.0.0:*                                                                                                                                                                                                                          
 udp   UNCONN 0      0      127.0.0.53%lo:53         0.0.0.0:*                                                                                                                                                                                                                          
