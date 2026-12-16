@@ -119,5 +119,4 @@ fi
 # run user scripts
 source ${HOME}/.${HOSTNAME}.sh
 
-# run user scripts
-source ${HOME}/.${HOSTNAME}.sh
+
