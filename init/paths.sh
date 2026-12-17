@@ -15,6 +15,7 @@ export pScaffold="${pGithub}/scaffold"
 export pNotes="${pGithub}/notes"
 export pSpacklandia="${pGithub}/spacklandia"
 export pShellLibrary="${pGithub}/shell-library"
+export pObseratory="pGitLab/spack-observatory"
 
 # Systems repository
 export pSnapshots="${pSystems}/snapshots"
