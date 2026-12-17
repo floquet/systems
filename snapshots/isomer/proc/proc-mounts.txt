@@ -1,4 +1,4 @@
-Tue Dec 15 22:36:16 MST 2026
+Wed Dec 16 21:58:47 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -80,24 +80,19 @@ nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
 nsfs /run/snapd/ns/desktop-security-center.mnt nsfs rw 0 0
 /dev/loop45 /snap/firmware-updater/293 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
-/dev/loop26 /snap/brave/715 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop15 /snap/snap-store/1522 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/snap-store.mnt nsfs rw 0 0
 /dev/loop1 /snap/core26/848 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop48 /snap/bitwarden/181 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop52 /snap/opera/525 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop21 /snap/firefox/9303 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop54 /snap/mesa-2604/123 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/mesa-2604.mnt nsfs rw 0 0
 /dev/loop55 /snap/gnome-core26/40 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0
 nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
-/dev/loop4 /snap/vivaldi/536 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop9 /snap/brave/717 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop57 /snap/vivaldi/539 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop41 /snap/opera/527 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
 /dev/loop31 /snap/core22/3177 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop58 /snap/thunderbird/1359 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
@@ -112,3 +107,9 @@ nsfs /run/snapd/ns/jabref.mnt nsfs rw 0 0
 /dev/loop13 /snap/gitkraken/337 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop61 /snap/cups/1317 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/cups.mnt nsfs rw 0 0
+/dev/loop14 /snap/opera/528 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
+/dev/loop17 /snap/vivaldi/545 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/vivaldi.mnt nsfs rw 0 0
+/dev/loop4 /snap/brave/719 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
