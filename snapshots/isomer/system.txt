@@ -1,4 +1,4 @@
-Thu Dec 17 16:30:53 MST 2026
+Thu Dec 17 16:30:56 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      69%
+CPU(s) scaling MHz:                      71%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,8 +74,8 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        17Gi       3.8Gi       6.7Gi        15Gi        13Gi
-Swap:           15Gi        12Gi       3.5Gi
+Mem:            30Gi        16Gi       4.2Gi       6.6Gi        15Gi        13Gi
+Swap:           15Gi        12Gi       3.4Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
