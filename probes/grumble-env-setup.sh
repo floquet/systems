@@ -46,10 +46,19 @@ sub_step "pwd"
 
 # ----------------------------------------------------------------------
 
-new_step "Verify Spack initialization"
+new_step "Ensure Spack initialization"
 
 sub_step "declare -F spack"
-          declare -F spack || return 1
+
+if declare -F spack; then
+    echo "Spack is already initialized."
+else
+    sub_step 'source "${HOME}/spacktivity/genesis/share/spack/setup-env.sh"'
+              source "${HOME}/spacktivity/genesis/share/spack/setup-env.sh" || return 1
+
+    sub_step "declare -F spack"
+              declare -F spack || return 1
+fi
 
 sub_step "spack --version"
           spack --version || return 1
