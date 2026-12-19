@@ -15,8 +15,14 @@ source "${pInit}/master.sh"
 # experiment with Latex alignment
 export pTheoremsGlobal=${pFramework}/global/latex-structures/theorems
 
-# machine-specific configuration
-# source "${pInit}/spack-tethys.sh"
+# Optional machine-specific configuration
+local_init="${HOME}/.${HOSTNAME}-local.sh"
+
+if [[ -r "${local_init}" ]]; then
+    source "${local_init}"
+fi
+
+unset local_init
 
 #   echo 'export PATH=$HOME/.local/bin:$PATH' >> ~/.bashrc
 #   source ~/.bashrc
