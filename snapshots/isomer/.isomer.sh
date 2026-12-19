@@ -16,7 +16,7 @@ source "${pInit}/master.sh"
 export pTheoremsGlobal=${pFramework}/global/latex-structures/theorems
 
 # Optional machine-specific configuration
-local_init="${HOME}/.${HOSTNAME}-local.sh"
+local_init="${HOME}/.local-${HOSTNAME}.sh"
 
 if [[ -r "${local_init}" ]]; then
     source "${local_init}"
