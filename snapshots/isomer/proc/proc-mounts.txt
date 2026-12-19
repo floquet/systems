@@ -1,4 +1,4 @@
-Fri Dec 18 22:40:03 MST 2026
+Sat Dec 19 15:01:46 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -113,3 +113,4 @@ nsfs /run/snapd/ns/vivaldi.mnt nsfs rw 0 0
 /dev/loop52 /snap/brave/721 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop9 /snap/cmake/1596 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/glab.mnt nsfs rw 0 0

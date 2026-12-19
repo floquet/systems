@@ -15,6 +15,8 @@ source "${pInit}/master.sh"
 # experiment with Latex alignment
 export pTheoremsGlobal=${pFramework}/global/latex-structures/theorems
 
+alias hot='echo "cd $pGithub/f/caf/numa/monte-carlo/grumble"; cd "$pGithub/f/caf/numa/monte-carlo/grumble"; pwd'
+
 # Optional machine-specific configuration
 local_init="${HOME}/.local-${HOSTNAME}.sh"
 

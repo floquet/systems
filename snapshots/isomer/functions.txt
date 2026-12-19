@@ -1,4 +1,4 @@
-Fri Dec 18 22:40:03 MST 2026
+Sat Dec 19 15:01:46 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -35,6 +35,7 @@ declare -f _comp__split_longopt
 declare -f _comp_abspath
 declare -f _comp_as_root
 declare -f _comp_awk
+declare -f _comp_cmd_cd
 declare -f _comp_command
 declare -f _comp_command_offset
 declare -f _comp_compgen
@@ -439,6 +440,7 @@ declare -f create-pres
 declare -fx date
 declare -f dequote
 declare -f display_total_elapsed_time
+declare -f feed_spack_mirror
 declare -f g-fortran
 declare -f g-general
 declare -f g-newcommand
@@ -1197,6 +1199,46 @@ _comp_as_root ()
 _comp_awk () 
 { 
     command awk "$@"
+}
+_comp_cmd_cd () 
+{ 
+    local cur prev words cword comp_args;
+    _comp_initialize -- "$@" || return;
+    if [[ $cur == -* ]]; then
+        _comp_compgen_help -c help "$1";
+        compopt +o nospace;
+        return;
+    fi;
+    local i j k;
+    compopt -o filenames;
+    if [[ ! -n ${CDPATH-} || $cur == ?(.)?(.)/* ]]; then
+        _comp_compgen_filedir -d;
+        return;
+    fi;
+    local mark_dirs="" mark_symdirs="";
+    _comp_readline_variable_on mark-directories && mark_dirs=set;
+    _comp_readline_variable_on mark-symlinked-directories && mark_symdirs=set;
+    local paths dirs;
+    _comp_split -F : paths "$CDPATH";
+    for i in "${paths[@]}";
+    do
+        k=${#COMPREPLY[@]};
+        _comp_compgen -v dirs -c "$i/$cur" -- -d;
+        for j in "${dirs[@]}";
+        do
+            if [[ ( -n $mark_symdirs && -L $j || -n $mark_dirs && ! -L $j ) && ! -d ${j#"$i/"} ]]; then
+                j+="/";
+            fi;
+            COMPREPLY[k++]=${j#"$i/"};
+        done;
+    done;
+    _comp_compgen -a filedir -d;
+    if ((${#COMPREPLY[@]} == 1)); then
+        i=${COMPREPLY[0]};
+        if [[ $i == "$cur" && $i != "*/" ]]; then
+            COMPREPLY[0]="${i}/";
+        fi;
+    fi
 }
 _comp_command () 
 { 
@@ -5481,6 +5523,12 @@ display_total_elapsed_time ()
     local total_seconds=$((total_elapsed_time % 60));
     echo "";
     printf "Total elapsed time: %02d:%02d (MM:SS)\n" "$total_minutes" "$total_seconds"
+}
+feed_spack_mirror () 
+{ 
+    echo "rsync from \${SPACK_ROOT} = ${SPACK_ROOT}";
+    echo "rsync to   \${spack_mirror} = ${spack_mirror}";
+    rsync -vauh "${SPACK_ROOT}/var/spack/cache/_source-cache/archive/." "${spack_mirror}/_source-cache/archive/."
 }
 g-fortran () 
 { 
