@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 printf "%s\n" "$(date), $(tput bold)${BASH_SOURCE[0]}$(tput sgr0)"
-# Invocation: fortran-probe.sh
+# Invocation: source fortran-probe.sh
 
 probe() {
     printf '\n$ %s\n' "$*"
