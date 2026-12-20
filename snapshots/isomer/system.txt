@@ -1,4 +1,4 @@
-Sat Dec 19 22:20:09 MST 2026
+Sun Dec 20 10:18:15 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
     Hardware SKU: meer10
 Firmware Version: CRARL579.0027.2025.0918.1706
    Firmware Date: Thu 2025-09-18
-    Firmware Age: 1y 3month 1d
+    Firmware Age: 1y 3month 2d
 
 COMMAND: uname -a
 Linux isomer 7.0.11-76070011-generic #202606011647~1784215337~26.04~57a4cdd~dev SMP PREEMPT_DYNAMIC T x86_64 GNU/Linux
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      71%
+CPU(s) scaling MHz:                      72%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,20 +74,20 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
-  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1576.0640
-  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1496.0439
-  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1800.7240
-  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1800.2770
-  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4303.5942
-  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4278.9712
-  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4250.0000
-  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4298.6841
-  8    0      0    8 1:0              yes 4400.0000 400.0000 4299.6519
-  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4301.1909
- 10    0      0   10 1:0              yes 4400.0000 400.0000 4300.1992
- 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4298.1348
- 12    0      0   12 64:64:8          yes 2500.0000 400.0000  400.2490
- 13    0      0   13 66:66:8          yes 2500.0000 400.0000  399.4350
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1700.1110
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1407.5100
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1551.1770
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1602.3950
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4289.5830
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4301.3789
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4295.5571
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4299.6812
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4300.2510
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4300.6548
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4196.9380
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4276.8862
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000 1100.1110
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000 1100.5840
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -100,15 +100,15 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
 node 0 size: 30885 MB
-node 0 free: 4412 MB
+node 0 free: 3061 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        19Gi       4.3Gi       6.5Gi        11Gi        10Gi
-Swap:           15Gi        11Gi       4.1Gi
+Mem:            30Gi        20Gi       3.0Gi       6.7Gi        12Gi       9.9Gi
+Swap:           15Gi        11Gi       4.2Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
