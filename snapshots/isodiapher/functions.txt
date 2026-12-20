@@ -1,4 +1,4 @@
-Sun Dec 13 22:05:13 MST 2026
+Sat Dec 19 21:41:11 MST 2026
 
 COMMAND: declare -F
 declare -f _pt_profile_uuid
@@ -264,10 +264,10 @@ pt ()
             profile_label="isotone (Navy)";
             command="ssh dantopa@${key}.local"
         ;;
-        host3)
-            title="🟢 HOST3";
-            profile_label="host3 (Forest)";
-            command="ssh dantopa@host3.local"
+        isodiapher)
+            title="🟢 ISODIAPHER";
+            profile_label="isodiapher (Forest)";
+            command="ssh dantopa@${key}.local"
         ;;
         host4)
             title="🟣 HOST4";
