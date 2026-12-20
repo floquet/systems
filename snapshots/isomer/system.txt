@@ -1,4 +1,4 @@
-Sat Dec 19 21:41:31 MST 2026
+Sat Dec 19 22:20:09 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      61%
+CPU(s) scaling MHz:                      71%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -72,9 +72,42 @@ Vulnerability Tsa:                       Not affected
 Vulnerability Tsx async abort:           Not affected
 Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspace
 
+COMMAND: lscpu -e
+CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1576.0640
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1496.0439
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1800.7240
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1800.2770
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4303.5942
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4278.9712
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4250.0000
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4298.6841
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4299.6519
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4301.1909
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4300.1992
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4298.1348
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000  400.2490
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000  399.4350
+
+COMMAND: lscpu -C
+NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
+L1d       48K     448K   12 Data            1    64        1             64
+L1i       64K     768K   16 Instruction     1    64        1             64
+L2         3M      22M   12 Unified         2  4096        1             64
+L3        18M      18M   12 Unified         3 24576        1             64
+
+COMMAND: numactl --hardware
+available: 1 nodes (0)
+node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
+node 0 size: 30885 MB
+node 0 free: 4412 MB
+node distances:
+node     0 
+   0:   10 
+
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        18Gi       4.8Gi       6.2Gi        11Gi        11Gi
+Mem:            30Gi        19Gi       4.3Gi       6.5Gi        11Gi        10Gi
 Swap:           15Gi        11Gi       4.1Gi
 
 COMMAND: lsblk
@@ -162,7 +195,7 @@ tmpfs          tmpfs      16G  5.8G  9.4G  39% /tmp
 /dev/sda1      ext4      1.8T  224G  1.5T  13% /mnt/T7-Shield
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none           tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-tmpfs          tmpfs     3.1G  4.3M  3.1G   1% /run/user/1000
+tmpfs          tmpfs     3.1G  4.2M  3.1G   1% /run/user/1000
 
 COMMAND: findmnt
 TARGET                                            SOURCE                 FSTYPE          OPTIONS
