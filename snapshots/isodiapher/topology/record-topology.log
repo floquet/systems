@@ -1,6 +1,6 @@
-Sat Dec 19 21:41:00 MST 2026  lstopo               FAILED   status=127  time=0 seconds
-Sat Dec 19 21:41:00 MST 2026  lstopo-verbose       FAILED   status=127  time=0 seconds
-Sat Dec 19 21:41:00 MST 2026  lstopo-physical      FAILED   status=127  time=0 seconds
-Sat Dec 19 21:41:00 MST 2026  lstopo-xml           FAILED   status=127  time=0 seconds
-Sat Dec 19 21:41:00 MST 2026  lstopo-svg           FAILED   status=127  time=0 seconds
-Sat Dec 19 21:41:00 MST 2026  record-topology      COMPLETE  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  lstopo-verbose       FAILED   status=127  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  lstopo               FAILED   status=127  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  lstopo-physical      FAILED   status=127  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  lstopo-xml           FAILED   status=127  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  lstopo-svg           FAILED   status=127  time=0 seconds
+Sat Dec 19 21:41:12 MST 2026  record-topology      COMPLETE  time=0 seconds
