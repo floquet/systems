@@ -1,0 +1,42 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: hostnamectl
+/Users/dantopa/repos-isodiapher/github/systems/init/record-system.sh: line 12: hostnamectl: command not found
+
+COMMAND: uname -a
+Darwin isodiapher 25.6.0 Darwin Kernel Version 25.6.0: Tue Aug 18 17:46:40 PDT 2026; root:xnu-12377.161.15.700.19~2/RELEASE_X86_64 x86_64
+
+COMMAND: lsb_release -a
+/Users/dantopa/repos-isodiapher/github/systems/init/record-system.sh: line 20: lsb_release: command not found
+
+COMMAND: lscpu
+Architecture:            x86_64
+Byte Order:              Little Endian
+Total CPU(s):            16
+Thread(s) per core:      2
+Core(s) per socket:      8
+Socket(s):               1
+Vendor:                  GenuineIntel
+CPU family:              6
+Model:                   158
+Model name:              MacBookPro16,1
+Stepping:                13
+L1d cache:               32K
+L1i cache:               32K
+L2 cache:                256K
+L3 cache:                16M
+Flags:                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 cflsh ds acpi mmx fxsr sse sse2 ss htt tm pbe sse3 pclmulqdq dtes64 monitor ds_cpl vmx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline aes xsave osxsave avx f16c rdrnd fsgsbase tsc_adjust sgx bmi1 avx2 smep bmi2 erms invpcid fpcsds mpx rdseed adx smap clflushopt intel_pt sgx_lc syscall nx pdpe1gb rdtscp lm lahf_lm lzcnt
+
+COMMAND: free -h
+/Users/dantopa/repos-isodiapher/github/systems/init/record-system.sh: line 28: free: command not found
+
+COMMAND: lsblk
+/Users/dantopa/repos-isodiapher/github/systems/init/record-system.sh: line 32: lsblk: command not found
+
+COMMAND: df -hT
+df: option requires an argument -- T
+usage: df [--libxo] [-b | -g | -H | -h | -k | -m | -P] [-acIilnY] [-,] [-T type] [-t type]
+          [file | filesystem ...]
+
+COMMAND: findmnt
+/Users/dantopa/repos-isodiapher/github/systems/init/record-system.sh: line 40: findmnt: command not found

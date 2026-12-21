@@ -1,0 +1,523 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: declare -F
+declare -f _pt_profile_uuid
+declare -f commit-builds
+declare -f config_git
+declare -f create-pres
+declare -fx date
+declare -f g-fortran
+declare -f g-general
+declare -f g-newcommand
+declare -f g-tex
+declare -f genesis
+declare -f gf
+declare -f goio
+declare -f gomirror
+declare -f gonb
+declare -f gospacktivity
+declare -f gowl
+declare -f goyaml
+declare -f harmonize-spack
+declare -f initspack
+declare -f l-spack
+declare -f open-file
+declare -f pt
+declare -f q-caf
+declare -f q-compiler
+declare -f q-fortran-env
+declare -f q-fortran-flags
+declare -f q-fortran-stack
+declare -f q-functions
+declare -f q-mpi
+declare -f q-selection
+declare -f q-symlinks
+declare -f q-symlinks-broken
+declare -f q-symlinks-functions
+declare -f q-symlinks-summary
+declare -f q-wrappers
+declare -f shotmove
+
+COMMAND: declare -f
+_pt_profile_uuid () 
+{ 
+    local target_label="$1";
+    local raw_uuids uid label;
+    raw_uuids=$(gsettings get org.gnome.Ptyxis profile-uuids 2> /dev/null | tr -d "[]',");
+    for uid in $raw_uuids;
+    do
+        label=$(gsettings get "org.gnome.Ptyxis.Profile:/org/gnome/Ptyxis/Profiles/${uid}/" label 2> /dev/null | tr -d "'");
+        if [[ "$label" == "$target_label" ]]; then
+            printf "%s" "$uid";
+            return 0;
+        fi;
+    done;
+    return 1
+}
+commit-builds () 
+{ 
+    local message="${1:-Update Ubuntu configuration: $HOSTNAME}";
+    pushd "${pBuilds}" > /dev/null || return 1;
+    git config pull.rebase false;
+    git add -A;
+    if ! git diff --cached --quiet; then
+        git commit -m "${message}";
+    fi;
+    popd > /dev/null
+}
+config_git () 
+{ 
+    echo "Setting Git configurations for Daniel Topa...";
+    git config --global user.name "Daniel Topa";
+    git config --global user.email "dantopa@gmail.com";
+    git config --global init.defaultBranch main;
+    git config --global pull.rebase false;
+    git config --global push.default simple;
+    git config --global push.autoSetupRemote true;
+    git config --global color.ui auto;
+    git config --global core.editor vim;
+    git config --global core.pager "less -FRX";
+    git config --global merge.tool meld;
+    git config --global rerere.enabled true;
+    echo "Git configuration for Daniel Topa is complete."
+}
+create-pres () 
+{ 
+    local project="${1:?Usage: create-pres PROJECT_NAME}";
+    "${pScaffold}/scripts/create-pres.sh" "$project" || return;
+    cd "${pScaffold}/projects/beamer/${project}/main" || return
+}
+date () 
+{ 
+    if (( $# == 0 )); then
+        command date '+%a %b %d %H:%M:%S %Z %Y';
+    else
+        command date "$@";
+    fi;
+    export -f date
+}
+declare -fx date
+g-fortran () 
+{ 
+    echo "grep -inr --include='*.f08' \"$1\" .";
+    grep -inr --include='*.f08' "$1" .
+}
+g-general () 
+{ 
+    echo "grep -inr --include='*.f*' \"$1\" .";
+    grep -inr --include='*.f*' "$1" .
+}
+g-newcommand () 
+{ 
+    local pattern="$1";
+    if [[ -z "$pattern" ]]; then
+        echo "Usage: g-newcommand <command_name>";
+        return 1;
+    fi;
+    echo "grep -Einr --include='*.tex' '\\(new|renew|provide)command\{[[:space:]]*\\\\${pattern}' .";
+    grep -Einr --include='*.tex' "\\\\(new|renew|provide)command\{[[:space:]]*\\\\${pattern}" .
+}
+g-tex () 
+{ 
+    echo "grep -inr --include='*.tex' \"$1\" .";
+    grep -inr --include='*.tex' "$1" .
+}
+genesis () 
+{ 
+    local target="${1:-spack-${HOSTNAME}}";
+    echo "git clone --depth 2 -c feature.manyFiles=true https://github.com/spack/spack.git ${target}";
+    git clone --depth 2 -c feature.manyFiles=true https://github.com/spack/spack.git "${target}"
+}
+gf () 
+{ 
+    local stem="$1";
+    if [[ -z "$stem" ]]; then
+        echo "Usage: gf <file-stem>";
+        return 1;
+    fi;
+    echo "gfortran ${allflags} ${stem}.f08 -o ${stem}";
+    gfortran-16 ${allflags} "${stem}.f08" -o "${stem}"
+}
+goio () 
+{ 
+    local p;
+    p="$(pwd | sed -E 's|/(nb|wl)/|/io/|')";
+    cd "${p}" && pwd
+}
+gomirror () 
+{ 
+    cd "${spack_mirror}" || return;
+    pwd
+}
+gonb () 
+{ 
+    local p;
+    p="$(pwd | sed -E 's|/(io|wl)/|/nb/|')";
+    cd "${p}" && pwd
+}
+gospacktivity () 
+{ 
+    cd "${HOME}/${spacktivity}" || return;
+    pwd
+}
+gowl () 
+{ 
+    local p;
+    p="$(pwd | sed -E 's|/(io|nb)/|/wl/|')";
+    cd "${p}" && pwd
+}
+goyaml () 
+{ 
+    cd "${spack_yaml}" || return;
+    pwd
+}
+harmonize-spack () 
+{ 
+    ( initspack || return 1;
+    printf '%s\n' "$(date), $(hostname), ${FUNCNAME[0]}";
+    if [[ -z "${SPACK_ROOT:-}" ]]; then
+        echo "ERROR: initialize Spack first";
+        return 1;
+    fi;
+    local package_repo;
+    package_repo="$(command spack location -p petsc)" || return 1;
+    package_repo="$(git -C "${package_repo}" rev-parse --show-toplevel)" || return 1;
+    local repo;
+    for repo in "${SPACK_ROOT}" "${package_repo}";
+    do
+        printf '\nRepository: %s\n\n' "${repo}";
+        ( set -x;
+        git -C "${repo}" remote -v && git -C "${repo}" branch -vv && git -C "${repo}" status --short && git -C "${repo}" rev-parse HEAD && git -C "${repo}" pull --ff-only && git -C "${repo}" rev-parse HEAD ) || return 1;
+    done;
+    date )
+}
+initspack () 
+{ 
+    if [[ ! -f share/spack/setup-env.sh ]]; then
+        echo "ERROR: not in a Spack checkout";
+        echo "missing:";
+        echo "  $(pwd)/share/spack/setup-env.sh";
+        return 1;
+    fi;
+    echo 'source share/spack/setup-env.sh';
+    source share/spack/setup-env.sh;
+    echo 'l-spack';
+    l-spack
+}
+l-spack () 
+{ 
+    source "${spack_bootstrap_dir}/spack-tools.sh"
+}
+open-file () 
+{ 
+    if (( $# != 1 )); then
+        printf 'Usage: open-file FILE\n' 1>&2;
+        return 1;
+    fi;
+    xdg-open "$1" > /dev/null 2>&1 & disown
+}
+pt () 
+{ 
+    local key="$1";
+    local mode="${2:-tab}";
+    local title;
+    local path="$HOME";
+    local command="";
+    local profile_label="";
+    case "$key" in 
+        builds)
+            title="Builds";
+            path="$HOME/repos-$(hostname)/github/builds"
+        ;;
+        framework)
+            title="Framework";
+            path="$HOME/repos-$(hostname)/gitlab/framework"
+        ;;
+        github)
+            title="GitHub";
+            path="$HOME/repos-$(hostname)/github"
+        ;;
+        gitlab)
+            title="GitLab";
+            path="$HOME/repos-$(hostname)/gitlab"
+        ;;
+        wolfram | Wolfram)
+            title="Wolfram";
+            path="$HOME";
+            command="/usr/local/Wolfram/Wolfram/15.0/Executables/wolfram"
+        ;;
+        jop)
+            title="JOP";
+            path="$HOME/repos-$(hostname)/github/jop"
+        ;;
+        f | fortran)
+            title="Fortran";
+            path="$HOME/repos-$(hostname)/github/f"
+        ;;
+        isotope)
+            title="🔴 ISOTOPE";
+            profile_label="isotope (Crimson)";
+            command="ssh dantopa@isotope.local"
+        ;;
+        isotone)
+            title="🔵 ISOTONE";
+            profile_label="isotone (Navy)";
+            command="ssh dantopa@${key}.local"
+        ;;
+        isodiapher)
+            title="🟢 ISODIAPHER";
+            profile_label="isodiapher (Forest)";
+            command="ssh dantopa@${key}.local"
+        ;;
+        host4)
+            title="🟣 HOST4";
+            profile_label="host4 (Plum)";
+            command="ssh dantopa@host4.local"
+        ;;
+        *)
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]";
+            return 1
+        ;;
+    esac;
+    if [[ ! -d "$path" ]]; then
+        echo "pt: directory does not exist: $path";
+        return 1;
+    fi;
+    local profile_uuid="";
+    if [[ -n "$profile_label" ]]; then
+        profile_uuid=$(_pt_profile_uuid "$profile_label");
+    fi;
+    local -a args=(--title="$title" --working-directory="$path");
+    if [[ -n "$profile_uuid" ]]; then
+        [[ "$mode" == "w" ]] && args+=(--new-window);
+        args+=(--tab-with-profile="$profile_uuid");
+    else
+        if [[ "$mode" == "w" ]]; then
+            args+=(--new-window);
+        else
+            args+=(--tab);
+        fi;
+    fi;
+    if [[ -n "$command" ]]; then
+        ptyxis "${args[@]}" -- $command;
+    else
+        ptyxis "${args[@]}";
+    fi
+}
+q-caf () 
+{ 
+    echo;
+    echo "=== CAF / OPENCOARRAYS ===";
+    echo "caf:";
+    type -a caf 2> /dev/null || true;
+    echo;
+    echo "cafrun:";
+    type -a cafrun 2> /dev/null || true;
+    echo;
+    echo "caf wrapper:";
+    command -v caf 2> /dev/null || true;
+    echo;
+    echo "cafrun wrapper:";
+    command -v cafrun 2> /dev/null || true;
+    echo;
+    echo "OpenCoarrays libraries:";
+    ldconfig -p 2> /dev/null | grep -i caf || true
+}
+q-compiler () 
+{ 
+    echo;
+    echo "=== COMPILER ===";
+    echo "FC=${FC:-<unset>}";
+    echo;
+    echo "type -a gfortran";
+    type -a gfortran || true;
+    echo "Default compiler executable (ignoring alias):";
+    readlink -f "$(type -P gfortran)";
+    echo;
+    echo "gfortran --version";
+    gfortran-16 --version 2> /dev/null | head -n 2;
+    echo;
+    echo "command -v caf";
+    command -v caf || true;
+    echo;
+    echo "caf --version";
+    caf --version 2>&1 | grep -i version
+}
+q-fortran-env () 
+{ 
+    echo;
+    echo "=== ENVIRONMENT ===";
+    printf 'FC=%s\n' "${FC:-<unset>}";
+    printf 'CC=%s\n' "${CC:-<unset>}";
+    printf 'CXX=%s\n' "${CXX:-<unset>}";
+    printf 'F77=%s\n' "${F77:-<unset>}";
+    printf 'F90=%s\n' "${F90:-<unset>}";
+    printf 'OMPI_FC=%s\n' "${OMPI_FC:-<unset>}";
+    printf 'OMPI_CC=%s\n' "${OMPI_CC:-<unset>}";
+    printf 'I_MPI_F90=%s\n' "${I_MPI_F90:-<unset>}";
+    printf 'PATH=%s\n' "$PATH";
+    printf 'LD_LIBRARY_PATH=%s\n' "${LD_LIBRARY_PATH:-<unset>}"
+}
+q-fortran-flags () 
+{ 
+    printf '\n=== WARNING FLAGS ===\n';
+    printf '%s\n' ${Wflags:-};
+    printf '\n=== DIAGNOSTIC FLAGS ===\n';
+    printf '%s\n' ${fflags:-};
+    printf '\n=== OPTIMIZATION FLAGS ===\n';
+    printf '%s\n' ${oflags:-};
+    printf '\n=== CANONICAL FLAGS ===\n';
+    printf '%s\n' ${allflags:-}
+}
+q-fortran-stack () 
+{ 
+    echo;
+    echo "============================================================";
+    echo " FORTRAN / CAF / MPI STACK";
+    echo "============================================================";
+    q-compiler;
+    q-caf;
+    q-mpi;
+    q-wrappers;
+    q-selection;
+    q-fortran-env;
+    q-fortran-flags;
+    echo;
+    echo "============================================================"
+}
+q-functions () 
+{ 
+    echo;
+    echo "=== FORTRAN STACK QUERY FUNCTIONS ===";
+    echo;
+    printf "%-20s %s\n" "q-compiler" "GNU Fortran and compiler selection";
+    printf "%-20s %s\n" "q-caf" "CAF and OpenCoarrays";
+    printf "%-20s %s\n" "q-mpi" "MPI implementation and commands";
+    printf "%-20s %s\n" "q-wrappers" "MPI and CAF wrapper internals";
+    printf "%-20s %s\n" "q-selection" "Alternatives and package selection";
+    printf "%-20s %s\n" "q-fortran-env" "Compiler/MPI environment variables";
+    printf "%-20s %s\n" "q-fortran-flags" "Compiler flag collections";
+    printf "%-20s %s\n" "q-fortran-stack" "Run all stack queries";
+    printf "%-20s %s\n" "q-functions" "Show this function catalog"
+}
+q-mpi () 
+{ 
+    echo;
+    echo "=== MPI ===";
+    echo "mpicc:";
+    type -a mpicc 2> /dev/null || true;
+    echo;
+    echo "mpifort:";
+    type -a mpifort 2> /dev/null || true;
+    echo;
+    echo "mpif90:";
+    type -a mpif90 2> /dev/null || true;
+    echo;
+    echo "mpirun:";
+    type -a mpirun 2> /dev/null || true;
+    echo;
+    echo "mpiexec:";
+    type -a mpiexec 2> /dev/null || true;
+    echo;
+    echo "MPI implementation:";
+    mpirun --version 2>&1 | head -n 5
+}
+q-selection () 
+{ 
+    echo;
+    echo "=== SYSTEM SELECTION ===";
+    echo "update-alternatives: MPI";
+    update-alternatives --display mpi 2> /dev/null || true;
+    echo;
+    echo "update-alternatives: mpirun";
+    update-alternatives --display mpirun 2> /dev/null || true;
+    echo;
+    echo "Package ownership: caf";
+    local path;
+    path="$(command -v caf 2> /dev/null)";
+    [[ -n "$path" ]] && dpkg -S "$path" 2> /dev/null || true;
+    echo;
+    echo "Installed MPI / OpenCoarrays packages:";
+    dpkg -l 2> /dev/null | grep -Ei 'openmpi|mpich|coarray|caf|open-coarrays' || true
+}
+q-symlinks () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "All symbolic links:";
+    find "${directory}" -type l -printf '%p -> %l\n'
+}
+q-symlinks-broken () 
+{ 
+    local directory;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "%s\n" "Broken symbolic links:";
+    find "${directory}" -xtype l -printf '%p -> %l\n'
+}
+q-symlinks-functions () 
+{ 
+    printf "\n%s\n\n" "Symbolic link interrogation functions:";
+    printf "  %-24s %s\n" "q-symlinks" "Inventory all symbolic links" "q-symlinks-broken" "Identify broken symbolic links" "q-symlinks-summary" "Summarize symbolic link integrity" "q-symlinks-functions" "Display this function catalogue";
+    printf "\n%s\n" "Usage: q-symlinks[-broken|-summary] [directory]";
+    printf "%s\n" "Default directory: current working directory";
+    printf "%s\n" "Searches are recursive and read-only."
+}
+q-symlinks-summary () 
+{ 
+    local directory total broken;
+    directory="$(realpath -e -- "${1:-.}")" || return 1;
+    total="$(find "${directory}" -type l -printf '.' | wc -c)";
+    broken="$(find "${directory}" -xtype l -printf '.' | wc -c)";
+    printf "\nHost: %s\nDirectory: %s\n\n" "$(hostname)" "${directory}";
+    printf "Total symbolic links:  %8d\n" "${total}";
+    printf "Valid symbolic links:  %8d\n" "$((total - broken))";
+    printf "Broken symbolic links: %8d\n" "${broken}"
+}
+q-wrappers () 
+{ 
+    echo;
+    echo "=== WRAPPERS ===";
+    if command -v mpifort > /dev/null 2>&1; then
+        echo "mpifort --showme";
+        mpifort --showme 2> /dev/null || true;
+        echo;
+        echo "mpifort --showme:command";
+        mpifort --showme:command 2> /dev/null || true;
+        echo;
+        echo "mpifort --showme:compile";
+        mpifort --showme:compile 2> /dev/null || true;
+        echo;
+        echo "mpifort --showme:link";
+        mpifort --showme:link 2> /dev/null || true;
+    fi;
+    echo;
+    printf "\n$ caf --show\n";
+    caf --show;
+    echo;
+    echo "caf wrapper implementation:";
+    local caf_path;
+    caf_path="$(command -v caf 2> /dev/null)";
+    if [[ -n "$caf_path" ]]; then
+        echo "$caf_path";
+        readlink -f "$caf_path";
+        grep -vE "^[[:space:]]*(#|$)" "$caf_path" | head -n 40 2> /dev/null || true;
+    fi
+}
+shotmove () 
+{ 
+    local src name;
+    [[ -n "${land:-}" ]] || { 
+        echo "shotmove: land is not set" 1>&2;
+        return 1
+    };
+    name="${1:?Usage: shotmove NAME}";
+    src=$(find "$HOME/Pictures/Screenshots" -maxdepth 1 -type f -name 'Screenshot From *.png' -printf '%T@ %p\n' | sort -nr | head -1 | cut -d' ' -f2-);
+    [[ -n "$src" ]] || { 
+        echo "shotmove: no screenshot found" 1>&2;
+        return 1
+    };
+    mkdir -p "$land";
+    mv -i -- "$src" "$land/${name%.png}.png"
+}

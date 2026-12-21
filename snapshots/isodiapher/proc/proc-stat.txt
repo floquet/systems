@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/stat
+DESCRIPTION: Kernel and system statistics since boot
+
+NOT AVAILABLE: /proc/stat

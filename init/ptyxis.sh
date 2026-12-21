@@ -78,10 +78,10 @@ pt()
             command="ssh dantopa@${key}.local"
             ;;
 
-        host3)
-            title="🟢 HOST3"
-            profile_label="host3 (Forest)"
-            command="ssh dantopa@host3.local"
+        isodiapher)
+            title="🟢 ISODIAPHER"
+            profile_label="isodiapher (Forest)"
+            command="ssh dantopa@${key}.local"
             ;;
 
         host4)
@@ -91,7 +91,7 @@ pt()
             ;;
 
         *)
-            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]"
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|isodiapher|host3|host4} [w]"
             return 1
             ;;
 

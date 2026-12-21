@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/execdomains
+DESCRIPTION: Execution domains supported by the kernel
+
+NOT AVAILABLE: /proc/execdomains

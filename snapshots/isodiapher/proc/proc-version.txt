@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/version
+DESCRIPTION: Kernel version and compiler build information
+
+NOT AVAILABLE: /proc/version

@@ -1,0 +1,5 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: grep -i 'model name' /proc/cpuinfo | sort -u
+
+grep: /proc/cpuinfo: No such file or directory

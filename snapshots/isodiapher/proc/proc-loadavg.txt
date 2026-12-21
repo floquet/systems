@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/loadavg
+DESCRIPTION: System load averages and scheduler information
+
+NOT AVAILABLE: /proc/loadavg

@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/ioports
+DESCRIPTION: Registered I/O port regions
+
+NOT AVAILABLE: /proc/ioports

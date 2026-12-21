@@ -1,0 +1,6 @@
+Sun Dec 13 21:57:43 MST 2026
+
+COMMAND: cat /proc/modules
+DESCRIPTION: Currently loaded kernel modules
+
+NOT AVAILABLE: /proc/modules
