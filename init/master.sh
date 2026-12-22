@@ -59,5 +59,8 @@ if command -v dircolors >/dev/null 2>&1; then
 fi
 
 # Swap unreadable dark blue path (01;34m / 1;34m) in PS1 for bold bright cyan (01;96m)
-PS1="${PS1//01;34m/01;96m}"
-PS1="${PS1//1;34m/01;96m}"
+# PS1="${PS1//01;34m/01;96m}"
+# PS1="${PS1//1;34m/01;96m}"
+
+# Standardized prompt across all hosts
+PS1='\[\e[01;32m\]\u@\h\[\e[00m\]:\[\e[01;96m\]\w\[\e[00m\]\$ '

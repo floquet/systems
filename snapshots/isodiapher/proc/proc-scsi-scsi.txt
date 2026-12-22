@@ -1,0 +1,6 @@
+Sat Dec 19 21:41:11 MST 2026
+
+COMMAND: cat /proc/scsi/scsi
+DESCRIPTION: SCSI devices known to the kernel
+
+NOT AVAILABLE: /proc/scsi/scsi

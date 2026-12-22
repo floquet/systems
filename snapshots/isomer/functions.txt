@@ -1,4 +1,4 @@
-Sun Dec 13 19:23:39 MST 2026
+Sat Dec 19 21:41:31 MST 2026
 
 COMMAND: declare -F
 declare -f __expand_tilde_by_ref
@@ -187,6 +187,7 @@ declare -f gonb
 declare -f gospacktivity
 declare -f gowl
 declare -f goyaml
+declare -f harmonize-spack
 declare -f initspack
 declare -f l-spack
 declare -f open-file
@@ -3213,6 +3214,26 @@ goyaml ()
     cd "${spack_yaml}" || return;
     pwd
 }
+harmonize-spack () 
+{ 
+    ( initspack || return 1;
+    printf '%s\n' "$(date), $(hostname), ${FUNCNAME[0]}";
+    if [[ -z "${SPACK_ROOT:-}" ]]; then
+        echo "ERROR: initialize Spack first";
+        return 1;
+    fi;
+    local package_repo;
+    package_repo="$(command spack location -p petsc)" || return 1;
+    package_repo="$(git -C "${package_repo}" rev-parse --show-toplevel)" || return 1;
+    local repo;
+    for repo in "${SPACK_ROOT}" "${package_repo}";
+    do
+        printf '\nRepository: %s\n\n' "${repo}";
+        ( set -x;
+        git -C "${repo}" remote -v && git -C "${repo}" branch -vv && git -C "${repo}" status --short && git -C "${repo}" rev-parse HEAD && git -C "${repo}" pull --ff-only && git -C "${repo}" rev-parse HEAD ) || return 1;
+    done;
+    date )
+}
 initspack () 
 { 
     if [[ ! -f share/spack/setup-env.sh ]]; then
@@ -3286,10 +3307,10 @@ pt ()
             profile_label="isotone (Navy)";
             command="ssh dantopa@${key}.local"
         ;;
-        host3)
-            title="🟢 HOST3";
-            profile_label="host3 (Forest)";
-            command="ssh dantopa@host3.local"
+        isodiapher)
+            title="🟢 ISODIAPHER";
+            profile_label="isodiapher (Forest)";
+            command="ssh dantopa@${key}.local"
         ;;
         host4)
             title="🟣 HOST4";
@@ -3297,7 +3318,7 @@ pt ()
             command="ssh dantopa@host4.local"
         ;;
         *)
-            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]";
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|isodiapher|host3|host4} [w]";
             return 1
         ;;
     esac;
