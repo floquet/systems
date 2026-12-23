@@ -1,4 +1,4 @@
-Wed Dec 23 16:29:24 MST 2026
+Wed Dec 23 16:29:30 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -61,7 +61,7 @@ udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0
 udp   UNCONN 0      0                              10.10.10.4:49697      0.0.0.0:*    users:(("firefox",pid=1753148,fd=483))  
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                            
 udp   UNCONN 0      0                                 0.0.0.0:50052      0.0.0.0:*    users:(("python3",pid=1771432,fd=9))    
-udp   UNCONN 2880   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=77))   
+udp   UNCONN 1920   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=77))   
 udp   UNCONN 0      0                                 0.0.0.0:34117      0.0.0.0:*    users:(("firefox",pid=1753148,fd=289))  
 udp   UNCONN 0      0                                 0.0.0.0:50986      0.0.0.0:*    users:(("firefox",pid=1753148,fd=88))   
 udp   UNCONN 0      0                              10.10.10.4:52334      0.0.0.0:*    users:(("firefox",pid=1753148,fd=461))  
@@ -80,7 +80,6 @@ udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755640,fd=54))    
 udp   UNCONN 0      0                                 0.0.0.0:54942      0.0.0.0:*    users:(("firefox",pid=1753148,fd=246))  
 udp   UNCONN 0      0                             10.11.26.57:55380      0.0.0.0:*    users:(("firefox",pid=1753148,fd=482))  
-udp   UNCONN 0      0                                 0.0.0.0:39980      0.0.0.0:*    users:(("firefox",pid=1753148,fd=110))  
 udp   UNCONN 0      0                                 0.0.0.0:56976      0.0.0.0:*    users:(("firefox",pid=1753148,fd=480))  
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                            
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                            
