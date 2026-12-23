@@ -1,4 +1,4 @@
-Sun Dec 20 20:36:14 MST 2026
+Wed Dec 23 16:29:11 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -75,12 +75,8 @@ none /run/credentials/systemd-resolved.service tmpfs ro,nosuid,nodev,noexec,rela
 /dev/loop11 /snap/gitkraken/335 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop2 /snap/prompting-client/286 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop44 /snap/desktop-security-center/252 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
-nsfs /run/snapd/ns/desktop-security-center.mnt nsfs rw 0 0
 /dev/loop45 /snap/firmware-updater/293 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
 /dev/loop15 /snap/snap-store/1522 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/snap-store.mnt nsfs rw 0 0
 /dev/loop1 /snap/core26/848 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop21 /snap/firefox/9303 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop54 /snap/mesa-2604/123 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -88,12 +84,8 @@ nsfs /run/snapd/ns/mesa-2604.mnt nsfs rw 0 0
 /dev/loop55 /snap/gnome-core26/40 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0
 nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
-/dev/loop41 /snap/opera/527 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop31 /snap/core22/3177 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop58 /snap/thunderbird/1359 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/thunderbird.mnt nsfs rw 0 0
-nsfs /run/snapd/ns/gedit.mnt nsfs rw 0 0
-/dev/loop5 /snap/glab/7525 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop35 /snap/bitwarden/183 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3162656k,nr_inodes=790664,mode=700,uid=1000,gid=1000,inode64 0 0
 portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
@@ -103,14 +95,16 @@ nsfs /run/snapd/ns/jabref.mnt nsfs rw 0 0
 /dev/loop13 /snap/gitkraken/337 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop61 /snap/cups/1317 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 nsfs /run/snapd/ns/cups.mnt nsfs rw 0 0
-/dev/loop14 /snap/opera/528 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
 /dev/loop17 /snap/vivaldi/545 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop4 /snap/brave/719 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop26 /snap/bitwarden/185 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop48 /snap/vivaldi/547 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/vivaldi.mnt nsfs rw 0 0
 /dev/loop52 /snap/brave/721 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
 /dev/loop9 /snap/cmake/1596 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-nsfs /run/snapd/ns/glab.mnt nsfs rw 0 0
+/dev/loop57 /snap/gnome-46-2404/188 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
+/dev/loop62 /snap/opera/529 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop41 /snap/glab/7608 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop5 /snap/brave/723 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
+/dev/loop4 /snap/opera/530 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/opera.mnt nsfs rw 0 0
