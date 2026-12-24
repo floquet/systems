@@ -1,4 +1,4 @@
-Thu Dec 24 12:27:03 MST 2026
+Thu Dec 24 12:27:35 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -63,21 +63,15 @@ udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0
 udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0:*                                            
 udp   UNCONN 0      0                                 0.0.0.0:49513      0.0.0.0:*    users:(("firefox",pid=1753148,fd=934))  
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                            
-udp   UNCONN 0      0                                 0.0.0.0:33664      0.0.0.0:*    users:(("firefox",pid=1753148,fd=892))  
 udp   UNCONN 0      0                                 0.0.0.0:50052      0.0.0.0:*    users:(("python3",pid=1771432,fd=9))    
 udp   UNCONN 2880   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=77))   
 udp   UNCONN 0      0                                 0.0.0.0:34231      0.0.0.0:*                                            
-udp   UNCONN 0      0                                 0.0.0.0:34742      0.0.0.0:*    users:(("firefox",pid=1753148,fd=809))  
 udp   UNCONN 0      0                             10.11.26.57:52376      0.0.0.0:*    users:(("firefox",pid=1753148,fd=789))  
 udp   UNCONN 0      0                                 0.0.0.0:52377      0.0.0.0:*    users:(("firefox",pid=1753148,fd=349))  
-udp   UNCONN 0      0                                 0.0.0.0:52545      0.0.0.0:*    users:(("firefox",pid=1753148,fd=827))  
-udp   UNCONN 0      0                                 0.0.0.0:36265      0.0.0.0:*    users:(("firefox",pid=1753148,fd=250))  
-udp   UNCONN 0      0                                 0.0.0.0:36283      0.0.0.0:*    users:(("firefox",pid=1753148,fd=951))  
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=13))   
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=11))   
 udp   UNCONN 0      0                              10.10.10.4:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=10))   
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=8))    
-udp   UNCONN 0      0                                 0.0.0.0:36612      0.0.0.0:*    users:(("firefox",pid=1753148,fd=914))  
 udp   UNCONN 0      0                                 0.0.0.0:53771      0.0.0.0:*    users:(("python3",pid=1771432,fd=12))   
 udp   UNCONN 0      0                                 0.0.0.0:5353       0.0.0.0:*                                            
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755577,fd=496))   
@@ -88,14 +82,9 @@ udp   UNCONN 0      0                                 0.0.0.0:38617      0.0.0.0
 udp   UNCONN 0      0                                 0.0.0.0:38773      0.0.0.0:*    users:(("firefox",pid=1753148,fd=791))  
 udp   UNCONN 0      0                                 0.0.0.0:55573      0.0.0.0:*    users:(("firefox",pid=1753148,fd=652))  
 udp   UNCONN 0      0                             10.11.26.57:55677      0.0.0.0:*    users:(("firefox",pid=1753148,fd=770))  
-udp   UNCONN 0      0                                 0.0.0.0:40824      0.0.0.0:*    users:(("firefox",pid=1753148,fd=859))  
-udp   UNCONN 0      0                                 0.0.0.0:41053      0.0.0.0:*    users:(("firefox",pid=1753148,fd=936))  
-udp   UNCONN 0      0                                 0.0.0.0:57777      0.0.0.0:*    users:(("firefox",pid=1753148,fd=954))  
-udp   UNCONN 0      0                                 0.0.0.0:41643      0.0.0.0:*    users:(("firefox",pid=1753148,fd=862))  
 udp   UNCONN 0      0                                 0.0.0.0:58886      0.0.0.0:*    users:(("firefox",pid=1753148,fd=253))  
-udp   UNCONN 0      0                                 0.0.0.0:44529      0.0.0.0:*    users:(("firefox",pid=1753148,fd=922))  
+udp   UNCONN 0      0                                 0.0.0.0:59745      0.0.0.0:*    users:(("firefox",pid=1753148,fd=658))  
 udp   UNCONN 0      0                              10.10.10.4:45146      0.0.0.0:*    users:(("firefox",pid=1753148,fd=738))  
-udp   UNCONN 0      0                                 0.0.0.0:45411      0.0.0.0:*    users:(("firefox",pid=1753148,fd=952))  
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                            
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                            
 udp   UNCONN 0      0                                    [::]:34298         [::]:*                                            
@@ -192,7 +181,7 @@ COMMAND: ip neigh
 10.11.26.120 dev enp87s0 FAILED 
 10.11.26.247 dev enp87s0 FAILED 
 10.11.26.243 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
-10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 REACHABLE 
+10.10.10.1 dev enp86s0 lladdr ec:1a:c3:11:76:b0 STALE 
 10.11.26.106 dev enp87s0 FAILED 
 10.11.26.235 dev enp87s0 lladdr 46:1a:a5:26:19:d0 STALE 
 10.11.26.229 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 

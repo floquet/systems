@@ -1,4 +1,4 @@
-Thu Dec 24 12:27:04 MST 2026
+Thu Dec 24 12:27:35 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      65%
+CPU(s) scaling MHz:                      70%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,20 +74,20 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
-  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1700.1150
-  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000  400.0000
-  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000  400.0000
-  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1306.1121
-  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4287.8569
-  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4346.5508
-  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4339.0898
-  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4301.2720
-  8    0      0    8 1:0              yes 4400.0000 400.0000 4292.1289
-  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4405.2881
- 10    0      0   10 1:0              yes 4400.0000 400.0000 4322.1348
- 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4279.7158
- 12    0      0   12 64:64:8          yes 2500.0000 400.0000  502.4800
- 13    0      0   13 66:66:8          yes 2500.0000 400.0000  400.0000
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1285.8030
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1642.5740
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1799.7080
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1789.8130
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4271.8418
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4301.3262
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4239.0498
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4283.9658
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4317.9121
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4292.0278
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4304.6011
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4317.5640
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000 1099.2930
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000  462.8670
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -100,15 +100,15 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
 node 0 size: 30885 MB
-node 0 free: 1220 MB
+node 0 free: 1295 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        17Gi       1.2Gi       5.0Gi        14Gi        13Gi
-Swap:           15Gi        15Gi       863Mi
+Mem:            30Gi        17Gi       1.3Gi       4.9Gi        14Gi        13Gi
+Swap:           15Gi        15Gi       874Mi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
