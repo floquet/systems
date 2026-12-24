@@ -1,4 +1,4 @@
-Thu Dec 24 12:29:07 MST 2026
+Thu Dec 24 12:29:09 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -114,7 +114,7 @@ COMMAND: ip neigh
 10.11.26.192 dev enp87s0 FAILED 
 10.11.26.252 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
 10.11.26.127 dev enp87s0 FAILED 
-10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 DELAY 
+10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 REACHABLE 
 10.11.26.250 dev enp87s0 lladdr a8:1d:16:2e:b5:43 STALE 
 10.11.26.169 dev enp86s0 lladdr b2:3d:ba:be:79:cb STALE 
 10.11.26.242 dev enp87s0 lladdr 68:6c:e6:05:85:84 STALE 
