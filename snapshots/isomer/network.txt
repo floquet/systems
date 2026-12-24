@@ -1,4 +1,4 @@
-Wed Dec 23 16:29:30 MST 2026
+Thu Dec 24 12:05:42 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -53,36 +53,36 @@ Link 4 (wlo1)
 
 COMMAND: ss -tulpn
 Netid State  Recv-Q Send-Q                      Local Address:Port  Peer Address:PortProcess                                  
+udp   UNCONN 0      0                                 0.0.0.0:47917      0.0.0.0:*    users:(("firefox",pid=1753148,fd=495))  
 udp   UNCONN 0      0                                 0.0.0.0:48305      0.0.0.0:*                                            
+udp   UNCONN 0      0                              10.10.10.4:48478      0.0.0.0:*    users:(("firefox",pid=1753148,fd=779))  
+udp   UNCONN 0      0                                 0.0.0.0:49163      0.0.0.0:*    users:(("firefox",pid=1753148,fd=650))  
 udp   UNCONN 0      0                              127.0.0.54:53         0.0.0.0:*                                            
 udp   UNCONN 0      0                           127.0.0.53%lo:53         0.0.0.0:*                                            
 udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0:*                                            
 udp   UNCONN 0      0                               127.0.0.1:323        0.0.0.0:*                                            
-udp   UNCONN 0      0                              10.10.10.4:49697      0.0.0.0:*    users:(("firefox",pid=1753148,fd=483))  
 udp   UNCONN 0      0                               127.0.0.1:697        0.0.0.0:*                                            
 udp   UNCONN 0      0                                 0.0.0.0:50052      0.0.0.0:*    users:(("python3",pid=1771432,fd=9))    
-udp   UNCONN 1920   0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=77))   
-udp   UNCONN 0      0                                 0.0.0.0:34117      0.0.0.0:*    users:(("firefox",pid=1753148,fd=289))  
-udp   UNCONN 0      0                                 0.0.0.0:50986      0.0.0.0:*    users:(("firefox",pid=1753148,fd=88))   
-udp   UNCONN 0      0                              10.10.10.4:52334      0.0.0.0:*    users:(("firefox",pid=1753148,fd=461))  
+udp   UNCONN 0      0                                 0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=77))   
+udp   UNCONN 0      0                                 0.0.0.0:34231      0.0.0.0:*                                            
+udp   UNCONN 0      0                             10.11.26.57:52376      0.0.0.0:*    users:(("firefox",pid=1753148,fd=789))  
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=13))   
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=11))   
 udp   UNCONN 0      0                              10.10.10.4:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=10))   
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=1771432,fd=8))    
-udp   UNCONN 0      0                                 0.0.0.0:53297      0.0.0.0:*    users:(("firefox",pid=1753148,fd=89))   
-udp   UNCONN 0      0                             10.11.26.57:36989      0.0.0.0:*    users:(("firefox",pid=1753148,fd=484))  
-udp   UNCONN 0      0                                 0.0.0.0:37373      0.0.0.0:*    users:(("firefox",pid=1753148,fd=49))   
 udp   UNCONN 0      0                                 0.0.0.0:53771      0.0.0.0:*    users:(("python3",pid=1771432,fd=12))   
 udp   UNCONN 0      0                                 0.0.0.0:5353       0.0.0.0:*                                            
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755577,fd=496))   
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755577,fd=485))   
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755640,fd=55))    
 udp   UNCONN 0      0                             224.0.0.251:5353       0.0.0.0:*    users:(("chrome",pid=1755640,fd=54))    
-udp   UNCONN 0      0                                 0.0.0.0:54942      0.0.0.0:*    users:(("firefox",pid=1753148,fd=246))  
-udp   UNCONN 0      0                             10.11.26.57:55380      0.0.0.0:*    users:(("firefox",pid=1753148,fd=482))  
-udp   UNCONN 0      0                                 0.0.0.0:56976      0.0.0.0:*    users:(("firefox",pid=1753148,fd=480))  
+udp   UNCONN 0      0                             10.11.26.57:55677      0.0.0.0:*    users:(("firefox",pid=1753148,fd=770))  
+udp   UNCONN 0      0                                 0.0.0.0:40391      0.0.0.0:*    users:(("firefox",pid=1753148,fd=263))  
+udp   UNCONN 0      0                                 0.0.0.0:59734      0.0.0.0:*    users:(("firefox",pid=1753148,fd=250))  
+udp   UNCONN 0      0                              10.10.10.4:45146      0.0.0.0:*    users:(("firefox",pid=1753148,fd=738))  
 udp   UNCONN 0      0                                    [::]:111           [::]:*                                            
 udp   UNCONN 0      0                                   [::1]:323           [::]:*                                            
+udp   UNCONN 0      0                                    [::]:34298         [::]:*                                            
 udp   UNCONN 0      0                                    [::]:36163         [::]:*                                            
 udp   UNCONN 0      0      [fe80::5d6:4641:7d3d:f0b3]%enp87s0:3702          [::]:*    users:(("python3",pid=1771432,fd=16))   
 udp   UNCONN 0      0                       [ff02::c]%enp87s0:3702          [::]:*    users:(("python3",pid=1771432,fd=14))   
@@ -96,6 +96,7 @@ tcp   LISTEN 0      4096                              0.0.0.0:34101      0.0.0.0
 tcp   LISTEN 0      4096                              0.0.0.0:17500      0.0.0.0:*    users:(("dropbox",pid=2618163,fd=76))   
 tcp   LISTEN 0      5                               127.0.0.1:23116      0.0.0.0:*    users:(("zotero-bin",pid=3037646,fd=84))
 tcp   LISTEN 0      37                              127.0.0.1:23119      0.0.0.0:*    users:(("zotero-bin",pid=3037646,fd=74))
+tcp   LISTEN 0      4096                              0.0.0.0:34383      0.0.0.0:*                                            
 tcp   LISTEN 0      4096                              0.0.0.0:22         0.0.0.0:*                                            
 tcp   LISTEN 0      4096                              0.0.0.0:111        0.0.0.0:*                                            
 tcp   LISTEN 0      4096                              0.0.0.0:32873      0.0.0.0:*                                            
@@ -105,6 +106,7 @@ tcp   LISTEN 0      4096                                 [::]:22            [::]
 tcp   LISTEN 0      4096                                 [::]:111           [::]:*                                            
 tcp   LISTEN 0      4096                                 [::]:49697         [::]:*                                            
 tcp   LISTEN 0      4096                                [::1]:631           [::]:*                                            
+tcp   LISTEN 0      4096                                 [::]:35793         [::]:*                                            
 tcp   LISTEN 0      1                      [::ffff:127.0.0.1]:6050             *:*    users:(("java",pid=1772573,fd=53))      
 
 COMMAND: ip neigh
@@ -112,7 +114,7 @@ COMMAND: ip neigh
 10.11.26.192 dev enp87s0 FAILED 
 10.11.26.252 dev enp87s0 lladdr 2e:f2:80:fe:17:22 STALE 
 10.11.26.127 dev enp87s0 FAILED 
-10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 REACHABLE 
+10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 DELAY 
 10.11.26.250 dev enp87s0 lladdr a8:1d:16:2e:b5:43 STALE 
 10.11.26.169 dev enp86s0 lladdr b2:3d:ba:be:79:cb STALE 
 10.11.26.242 dev enp87s0 lladdr 68:6c:e6:05:85:84 STALE 
@@ -129,7 +131,7 @@ COMMAND: ip neigh
 10.11.26.25 dev enp87s0 lladdr ea:51:fa:77:dc:84 STALE 
 10.11.26.27 dev enp87s0 FAILED 
 10.11.26.10 dev enp86s0 lladdr 68:6c:e6:05:85:84 STALE 
-10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 REACHABLE 
+10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 STALE 
 10.11.26.23 dev enp87s0 lladdr 68:6c:e6:05:85:84 STALE 
 10.11.26.14 dev enp86s0 lladdr 68:6c:e6:05:85:84 STALE 
 10.11.26.19 dev enp87s0 lladdr 7c:27:bc:18:c1:f8 STALE 
