@@ -1,4 +1,4 @@
-Thu Dec 24 12:05:42 MST 2026
+Thu Dec 24 12:23:52 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      73%
+CPU(s) scaling MHz:                      68%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,20 +74,20 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
-  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1800.4550
-  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1801.4150
-  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1397.7700
-  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1786.4010
-  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4301.6719
-  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4295.0889
-  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4286.4028
-  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4301.2422
-  8    0      0    8 1:0              yes 4400.0000 400.0000 4279.3779
-  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4301.4829
- 10    0      0   10 1:0              yes 4400.0000 400.0000 4298.6470
- 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4291.6660
- 12    0      0   12 64:64:8          yes 2500.0000 400.0000  400.0000
- 13    0      0   13 66:66:8          yes 2500.0000 400.0000 2116.5420
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1616.1920
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000  400.0000
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000  400.0000
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1413.2450
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4256.6660
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4347.5000
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4137.8091
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4270.7339
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4301.3291
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4288.2490
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4234.3218
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4299.2500
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000  674.1410
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000  399.5300
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -100,15 +100,15 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
 node 0 size: 30885 MB
-node 0 free: 4153 MB
+node 0 free: 2133 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        16Gi       4.1Gi       4.5Gi        12Gi        13Gi
-Swap:           15Gi        15Gi       777Mi
+Mem:            30Gi        16Gi       2.1Gi       4.6Gi        14Gi        13Gi
+Swap:           15Gi        15Gi       836Mi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -199,6 +199,7 @@ none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd
 none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 tmpfs                   tmpfs     3.1G  4.2M  3.1G   1% /run/user/1000
 isobar:/srv/nfs/cathode nfs       2.7T  5.4G  2.7T   1% /mnt/cathode
+isobar:/srv/nfs/anode   nfs       2.7T  147G  2.6T   6% /mnt/anode
 
 COMMAND: findmnt
 TARGET                                            SOURCE                  FSTYPE          OPTIONS
@@ -247,6 +248,7 @@ TARGET                                            SOURCE                  FSTYPE
 ├─/snap/desktop-security-center/252               /dev/loop44             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/snap-store/1522                           /dev/loop15             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/mnt/anode                                      systemd-1               autofs          rw,relatime,fd=107,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=15995016
+│ └─/mnt/anode                                    isobar:/srv/nfs/anode   nfs             rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37
 ├─/boot/efi                                       /dev/nvme0n1p1          vfat            rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
 ├─/snap/chromium-ffmpeg/124                       /dev/loop6              squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/core24/2307                               /dev/loop23             squashfs        ro,nodev,relatime,errors=continue,threads=single
