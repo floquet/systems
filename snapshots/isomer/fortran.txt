@@ -1,4 +1,4 @@
-Fri Dec 25 23:58:04 MST 2026
+Fri Dec 25 23:58:35 MST 2026
 isomer
 dantopa
 
@@ -232,8 +232,6 @@ LD_LIBRARY_PATH=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libf
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
-#
--Wrealloc-lhs-all
 -Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
@@ -266,8 +264,6 @@ LD_LIBRARY_PATH=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libf
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
-#
--Wrealloc-lhs-all
 -Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra

@@ -24,7 +24,6 @@ export Wflags="
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
-# -Wrealloc-lhs-all
 -Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
@@ -141,7 +140,6 @@ gf() {
 # Reserve for specialized investigations
 # ----------------------------------------------------------------------
 #
-# -Wrealloc-lhs-all
 #     Diagnose potential reallocation, including scalar characters.
 #     Useful for detailed allocation audits but unnecessarily noisy
 #     for intentional deferred-length character assignments.
