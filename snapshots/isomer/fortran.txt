@@ -1,4 +1,4 @@
-Fri Dec 25 16:39:11 MST 2026
+Fri Dec 25 23:58:04 MST 2026
 isomer
 dantopa
 
@@ -14,32 +14,34 @@ gfortran is aliased to `gfortran-16'
 gfortran is /usr/bin/gfortran
 gfortran is /bin/gfortran
 Default compiler executable (ignoring alias):
-/usr/bin/x86_64-linux-gnu-gfortran-15
+/usr/bin/x86_64-linux-gnu-gfortran-16
 
 gfortran --version
 GNU Fortran (Ubuntu 16-20260322-1ubuntu1.1) 16.0.1 20260322 (experimental) [trunk r16-8246-g569ace1fa50]
 Copyright (C) 2026 Free Software Foundation, Inc.
 
 command -v caf
-/usr/bin/caf
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/caf
 
 caf --version
-OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.9.2)
+OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.11.0)
 
 === CAF / OPENCOARRAYS ===
 caf:
+caf is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/caf
 caf is /usr/bin/caf
 caf is /bin/caf
 
 cafrun:
+cafrun is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/cafrun
 cafrun is /usr/bin/cafrun
 cafrun is /bin/cafrun
 
 caf wrapper:
-/usr/bin/caf
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/caf
 
 cafrun wrapper:
-/usr/bin/cafrun
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/cafrun
 
 OpenCoarrays libraries:
 	libcaf_openmpi.so.3 (libc6,x86-64) => /usr/lib/x86_64-linux-gnu/libcaf_openmpi.so.3
@@ -49,68 +51,82 @@ OpenCoarrays libraries:
 
 === MPI ===
 mpicc:
+mpicc is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpicc
 mpicc is /usr/bin/mpicc
 mpicc is /bin/mpicc
 
 mpifort:
+mpifort is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpifort
 mpifort is /usr/bin/mpifort
 mpifort is /bin/mpifort
 
 mpif90:
+mpif90 is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpif90
 mpif90 is /usr/bin/mpif90
 mpif90 is /bin/mpif90
 
 mpirun:
+mpirun is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpirun
 mpirun is /usr/bin/mpirun
 mpirun is /bin/mpirun
 
 mpiexec:
+mpiexec is /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpiexec
 mpiexec is /usr/bin/mpiexec
 mpiexec is /bin/mpiexec
 
 MPI implementation:
---------------------------------------------------------------------------
-Sorry!  You were supposed to get help about:
-    version
-But I couldn't open the help file:
-    /usr/lib/x86_64-linux-gnu/pmix2/share/pmix/help-schizo-ompi.txt: No such file or directory
+HYDRA build details:
+    Version:                                 5.0.2
+    Release Date:                            Fri Sep 25 20:45:26 UTC 2026
+    CC:                              /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/compiler-wrapper-1.1.0-47j5grnpzvujslbxx47c4yqlrvl4sczf/libexec/spack/gcc/gcc        
+    Configure options:                       '--disable-option-checking' '--prefix=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb' '--disable-maintainer-mode' '--disable-silent-rules' '--enable-shared' '--with-pm=hydra' '--enable-romio' '--without-ibverbs' '--enable-wrapper-rpath=yes' '--with-yaksa=embedded' '--without-ze' '--with-hwloc=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/hwloc-2.13.0-vxdcibmzoiyuwo4zox34qj2s52gyyixj' '--enable-fortran' '--disable-mpi-abi' '--with-slurm=no' '--without-cuda' '--without-hip' '--with-device=ch4:ofi' '--with-libfabric=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv' '--enable-libxml2' '--with-datatype-engine=auto' 'CC=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/compiler-wrapper-1.1.0-47j5grnpzvujslbxx47c4yqlrvl4sczf/libexec/spack/gcc/gcc' 'CXX=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/compiler-wrapper-1.1.0-47j5grnpzvujslbxx47c4yqlrvl4sczf/libexec/spack/gcc/g++' 'FC=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/compiler-wrapper-1.1.0-47j5grnpzvujslbxx47c4yqlrvl4sczf/libexec/spack/gcc/gfortran' 'F77=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/compiler-wrapper-1.1.0-47j5grnpzvujslbxx47c4yqlrvl4sczf/libexec/spack/gcc/gfortran' '--cache-file=/dev/null' '--srcdir=.' 'CFLAGS= -O2' 'LDFLAGS= -L/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/lib -L/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/hwloc-2.13.0-vxdcibmzoiyuwo4zox34qj2s52gyyixj/lib' 'LIBS= ' 'CPPFLAGS= -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/include -DNETMOD_INLINE=__netmod_inline_ofi__ -DPOSIX_EAGER_INLINE=__posix_eager_inline_iqueue__ -I/home/dantopa/spack-tmp/spack-stage/spack-stage-mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/spack-src/src/mpl/include -I/home/dantopa/spack-tmp/spack-stage/spack-stage-mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/spack-src/modules/json-c -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/hwloc-2.13.0-vxdcibmzoiyuwo4zox34qj2s52gyyixj/include -D_REENTRANT -I/home/dantopa/spack-tmp/spack-stage/spack-stage-mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/spack-src/src/pmi/include -I/home/dantopa/spack-tmp/spack-stage/spack-stage-mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/spack-src/src/mpi/romio/include -I/home/dantopa/spack-tmp/spack-stage/spack-stage-mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/spack-src/src/mpi/datatype/typerep/yaksa/src/frontend/include'
 
 === WRAPPERS ===
 mpifort --showme
-gfortran-15 -I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 
 mpifort --showme:command
-gfortran-15
 
 mpifort --showme:compile
--I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include
 
 mpifort --showme:link
--I/usr/lib/x86_64-linux-gnu/openmpi/lib/../../fortran/gfortran-mod-16/openmpi -I/usr/lib/x86_64-linux-gnu/openmpi/include -L/usr/lib/x86_64-linux-gnu/openmpi/lib -lmpi_usempif08 -lmpi_usempi_ignore_tkr -lmpi_mpifh -lmpi
 
 
 $ caf --show
-/usr/bin/mpif90.openmpi -I/usr/lib/x86_64-linux-gnu/fortran/ -fcoarray=lib ${@} /usr/lib/x86_64-linux-gnu/open-coarrays/openmpi/lib/libcaf_openmpi.a
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpif90 -I/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/include/OpenCoarrays-2.11.0_GNU-16.2.0 -fcoarray=lib ${@} /home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/lib/libcaf_mpi.a
 
 caf wrapper implementation:
-/usr/bin/caf
-/usr/lib/x86_64-linux-gnu/open-coarrays/openmpi/bin/caf
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/caf
+/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin/caf
 set -o errexit
 set -o errtrace
 set -o nounset
 set -o pipefail
-caf_version='2.9.2' # fetched from `git describe` and/or
+caf_version='2.11.0' # fetched from `git describe` and/or
 oca_compiler="true" # True for GFortran > 5.0.0
-cafc="/usr/bin/mpif90.openmpi"
-if [[ "${cafc}" == @*@ ]]; then
+cafc="/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin/mpif90"
+if [[ "${cafc}" == @*@ || -z "${cafc}" ]]; then
   cafc=gfortran
 fi
-caf_mod_dir="XXX"    # location of extensions module, needed for non-OCA compilers
+caf_mod_dir="include/OpenCoarrays-2.11.0_GNU-16.2.0"    # location of extensions module, needed for non-OCA compilers
 mod_dir_flag="-I"
 mpi_link_flags=() # e.g. `pkg-config
 mpi_compile_flags=()
-caf_libs=(lib/libcaf_openmpi.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+caf_libs=(lib/libcaf_mpi.a) # e.g. "libcaf_mpi" "libcaf_extensions",
+threads_lib= # pthreads or compatible, needed for windows
 mpi_libs=() # e.g. `pkg-config --libs-only-l` or full paths
+IFS= read -r configured_identity <<'CAF_CONFIGURED'
+CAF_CONFIGURED
+IFS= read -r configured_identifier <<'CAF_CONFIGURED'
+CAF_CONFIGURED
+codesign_identity="${CAF_CODESIGN_IDENTITY-${configured_identity}}"
+if [[ "${codesign_identity}" == @*@ ]]; then
+  codesign_identity=""
+fi
+codesign_identifier="${CAF_CODESIGN_IDENTIFIER:-${configured_identifier}}"
+if [[ "${codesign_identifier}" == @*@ || -z "${codesign_identifier}" ]]; then
+  codesign_identifier="org.opencoarrays.caf"
+fi
 if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
   __i_am_main_script="0" # false
   if [[ "${__usage+x}" ]]; then
@@ -122,19 +138,6 @@ if [[ "${BASH_SOURCE[0]}" != "${0}" ]]; then
 else
   __i_am_main_script="1" # true
 fi
-__dir="$(cd "$(dirname "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")" && pwd)"
-__file="${__dir}/$(basename "${BASH_SOURCE[${__caf_tmp_source_idx:-0}]}")"
-__base="$(basename "${__file}")"
-cmd="${__base}"
-current_dir="${PWD}"
-cd "${__dir}" || exit 5
-  target_file="${__file}"
-  max_iter=1000
-  iter=0
-  while [[ -L "${target_file}" ]]; do
-    target_file="$(readlink "${target_file}")"
-    cd "$(dirname "${target_file}")" || exit 5
-    target_file="$(basename "${target_file}")"
 
 === SYSTEM SELECTION ===
 update-alternatives: MPI
@@ -195,18 +198,18 @@ mpirun - auto mode
 Package ownership: caf
 
 Installed MPI / OpenCoarrays packages:
-ii  libcaf-mpich-3t64:amd64                          2.10.3-4                                                        amd64        Co-Array Fortran libraries  (MPICH)
-ii  libcaf-openmpi-3t64:amd64                        2.10.3-4                                                        amd64        Co-Array Fortran libraries  (OpenMPI)
-ii  libcoarrays-dev:amd64                            2.10.3-4                                                        amd64        Co-Array Fortran libraries
-ii  libcoarrays-mpich-dev:amd64                      2.10.3-4                                                        amd64        Co-Array Fortran libraries for - development files (MPICH)
-ii  libcoarrays-openmpi-dev:amd64                    2.10.3-4                                                        amd64        Co-Array Fortran libraries  - development files (OpenMPI)
-ii  libmpich-dev:amd64                               4.3.2-2                                                         amd64        Development files for MPICH
-ii  libmpich12:amd64                                 4.3.2-2                                                         amd64        Shared libraries for MPICH
-ii  libopenmpi-dev                                   5.0.10-1                                                        amd64        high performance message passing library -- header files
-ii  libopenmpi40:amd64                               5.0.10-1                                                        amd64        high performance message passing library -- shared library
-ii  mpich                                            4.3.2-2                                                         amd64        Implementation of the MPI Message Passing Interface standard
-ii  openmpi-bin                                      5.0.10-1                                                        amd64        high performance message passing library -- binaries
-ii  openmpi-common                                   5.0.10-1                                                        all          high performance message passing library -- common files
+ii  libcaf-mpich-3t64:amd64                          2.10.3-4                                                       amd64        Co-Array Fortran libraries  (MPICH)
+ii  libcaf-openmpi-3t64:amd64                        2.10.3-4                                                       amd64        Co-Array Fortran libraries  (OpenMPI)
+ii  libcoarrays-dev:amd64                            2.10.3-4                                                       amd64        Co-Array Fortran libraries
+ii  libcoarrays-mpich-dev:amd64                      2.10.3-4                                                       amd64        Co-Array Fortran libraries for - development files (MPICH)
+ii  libcoarrays-openmpi-dev:amd64                    2.10.3-4                                                       amd64        Co-Array Fortran libraries  - development files (OpenMPI)
+ii  libmpich-dev:amd64                               4.3.2-2                                                        amd64        Development files for MPICH
+ii  libmpich12:amd64                                 4.3.2-2                                                        amd64        Shared libraries for MPICH
+ii  libopenmpi-dev                                   5.0.10-1                                                       amd64        high performance message passing library -- header files
+ii  libopenmpi40:amd64                               5.0.10-1                                                       amd64        high performance message passing library -- shared library
+ii  mpich                                            4.3.2-2                                                        amd64        Implementation of the MPI Message Passing Interface standard
+ii  openmpi-bin                                      5.0.10-1                                                       amd64        high performance message passing library -- binaries
+ii  openmpi-common                                   5.0.10-1                                                       all          high performance message passing library -- common files
 
 === ENVIRONMENT ===
 FC=caf
@@ -217,8 +220,8 @@ F90=<unset>
 OMPI_FC=<unset>
 OMPI_CC=<unset>
 I_MPI_F90=<unset>
-PATH=/home/dantopa/repos-isomer/github/systems/bin:/home/dantopa/.cargo/bin:/home/dantopa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
-LD_LIBRARY_PATH=<unset>
+PATH=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/sprng-5.0-tncglgacp5hle4b6ed6rge75z3no2eaj/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/opencoarrays-2.11.0-f3bx4xzregehp66jtbjqrrmhbpk5k3lh/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/mpich-5.0.2-nl3zui445stx7njpmsw5us7dhbip6csb/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/hwloc-2.13.0-vxdcibmzoiyuwo4zox34qj2s52gyyixj/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libxml2-2.15.3-ldwalog4eh2yxq76htprpix3i7sqdovg/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/ncurses-6.6-ysmg62sukc42xs4ctbxxjx6zjkxqcoef/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libiconv-1.18-q5femyauve76qswbyavanv77dsvu5wod/bin:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/xz-5.8.3-55huk62q62d65enuhdqbmidrzt4hoont/bin:/home/dantopa/spacktivity/genesis/bin:/home/dantopa/repos-isomer/github/systems/bin:/home/dantopa/.cargo/bin:/home/dantopa/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin
+LD_LIBRARY_PATH=/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/lib64:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/lib:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/lib64:/home/dantopa/spacktivity/genesis/opt/spack/linux-alderlake/libfabric-2.6.0-p2sj75ffmfrdbngts6hjy57yslnrnruv/lib
 
 === WARNING FLAGS ===
 -Wall
@@ -229,7 +232,9 @@ LD_LIBRARY_PATH=<unset>
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
+#
 -Wrealloc-lhs-all
+-Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
 
@@ -261,7 +266,9 @@ LD_LIBRARY_PATH=<unset>
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
+#
 -Wrealloc-lhs-all
+-Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
 -ffpe-trap=denormal,invalid,zero

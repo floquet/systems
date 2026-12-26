@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+printf "%s\n" "$(date), $(tput bold)$(realpath "${BASH_SOURCE[0]}")$(tput sgr0)"
+
+# Usage:
+#   switch-gcc 16      # switch to /usr/bin/gcc-16
+#   switch-gcc 15      # switch to /usr/bin/gcc-15
+#   switch-gcc 14      # switch to /usr/bin/gcc-14
+#   switch-gcc status  # display current alternatives and versions
+
+case "${1:-status}" in
+    14|15|16)
+        sudo update-alternatives --set gcc "/usr/bin/gcc-${1}"
+        echo ""
+        gcc --version | head -n 1
+        g++ --version | head -n 1
+        gfortran --version | head -n 1
+        ;;
+    status)
+        update-alternatives --display gcc
+        echo ""
+        gfortran --version | head -n 1
+        ;;
+    *)
+        echo "Usage: $(basename "$0") [14|15|16|status]"
+        exit 1
+        ;;
+esac

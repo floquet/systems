@@ -24,7 +24,8 @@ export Wflags="
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
--Wrealloc-lhs-all
+# -Wrealloc-lhs-all
+-Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
 "
