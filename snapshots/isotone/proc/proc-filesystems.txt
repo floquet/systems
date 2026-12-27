@@ -1,4 +1,4 @@
-Tue Dec 15 21:41:34 MST 2026
+Sun Dec 27 12:58:54 MST 2026
 
 COMMAND: cat /proc/filesystems
 DESCRIPTION: Filesystem types supported by the kernel
@@ -33,3 +33,6 @@ nodev	mqueue
 nodev	pstore
 nodev	autofs
 nodev	binfmt_misc
+nodev	rpc_pipefs
+nodev	nfs
+nodev	nfs4

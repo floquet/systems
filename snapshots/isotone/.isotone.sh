@@ -17,3 +17,8 @@ export pTheoremsGlobal=${pFramework}/global/latex-structures/theorems
 
 # machine-specific configuration
 # source "${pInit}/spack-tethys.sh"
+
+# Optional machine-local configuration
+if [[ -r "${HOME}/.local-${HOSTNAME}.sh" ]]; then
+    source "${HOME}/.local-${HOSTNAME}.sh"
+fi
