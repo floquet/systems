@@ -1,4 +1,4 @@
-Sat Dec 26 19:49:36 MST 2026
+Sat Dec 26 20:33:02 MST 2026
 
 COMMAND: cat /proc/devices
 DESCRIPTION: Configured character and block device major numbers
@@ -27,7 +27,6 @@ Character devices:
 180 usb
 189 usb_device
 202 cpu/msr
-203 cpu/cpuid
 204 ttyMAX
 216 rfcomm
 226 drm
