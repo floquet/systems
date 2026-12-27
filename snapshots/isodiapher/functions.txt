@@ -1,4 +1,4 @@
-Thu Dec 24 14:21:03 MST 2026
+Sun Dec 27 13:04:32 MST 2026
 
 COMMAND: declare -F
 declare -f _pt_profile_uuid
@@ -136,7 +136,7 @@ gf ()
         return 1;
     fi;
     echo "gfortran ${allflags} ${stem}.f08 -o ${stem}";
-    gfortran ${allflags} "${stem}.f08" -o "${stem}"
+    gfortran-16 ${allflags} "${stem}.f08" -o "${stem}"
 }
 goio () 
 { 
@@ -335,7 +335,7 @@ q-compiler ()
     readlink -f "$(type -P gfortran)";
     echo;
     echo "gfortran --version";
-    gfortran --version 2> /dev/null | head -n 2;
+    gfortran-16 --version 2> /dev/null | head -n 2;
     echo;
     echo "command -v caf";
     command -v caf || true;

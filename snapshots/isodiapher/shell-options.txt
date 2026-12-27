@@ -1,19 +1,19 @@
-Thu Dec 24 14:21:03 MST 2026
+Sun Dec 27 13:04:32 MST 2026
 
 COMMAND: set -o
 allexport      	off
 braceexpand    	on
-emacs          	off
+emacs          	on
 errexit        	off
 errtrace       	off
 functrace      	off
 hashall        	on
-histexpand     	off
-history        	off
+histexpand     	on
+history        	on
 ignoreeof      	off
 interactive-comments	on
 keyword        	off
-monitor        	off
+monitor        	on
 noclobber      	off
 noexec         	off
 noglob         	off
@@ -52,7 +52,7 @@ shopt -u direxpand
 shopt -u dirspell
 shopt -u dotglob
 shopt -u execfail
-shopt -u expand_aliases
+shopt -s expand_aliases
 shopt -u extdebug
 shopt -u extglob
 shopt -s extquote
@@ -73,7 +73,7 @@ shopt -u lastpipe
 shopt -u lithist
 shopt -u localvar_inherit
 shopt -u localvar_unset
-shopt -u login_shell
+shopt -s login_shell
 shopt -u mailwarn
 shopt -u no_empty_cmd_completion
 shopt -u nocaseglob

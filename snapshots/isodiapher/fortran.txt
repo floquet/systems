@@ -1,4 +1,4 @@
-Thu Dec 24 14:21:03 MST 2026
+Sun Dec 27 13:04:32 MST 2026
 isodiapher
 dantopa
 
@@ -10,14 +10,12 @@ dantopa
 FC=caf
 
 type -a gfortran
-gfortran is /opt/local/bin/gfortran
+gfortran is aliased to `gfortran-16'
 gfortran is /opt/local/bin/gfortran
 Default compiler executable (ignoring alias):
 /opt/local/bin/gfortran-mp-15
 
 gfortran --version
-GNU Fortran (MacPorts gcc15 15.3.0_0+stdlib_flag) 15.3.0
-Copyright (C) 2025 Free Software Foundation, Inc.
 
 command -v caf
 /opt/local/bin/caf
@@ -28,10 +26,8 @@ OpenCoarrays Coarray Fortran Compiler Wrapper (caf version 2.10.2)
 === CAF / OPENCOARRAYS ===
 caf:
 caf is /opt/local/bin/caf
-caf is /opt/local/bin/caf
 
 cafrun:
-cafrun is /opt/local/bin/cafrun
 cafrun is /opt/local/bin/cafrun
 
 caf wrapper:
@@ -45,22 +41,17 @@ OpenCoarrays libraries:
 === MPI ===
 mpicc:
 mpicc is /opt/local/bin/mpicc
-mpicc is /opt/local/bin/mpicc
 
 mpifort:
-mpifort is /opt/local/bin/mpifort
 mpifort is /opt/local/bin/mpifort
 
 mpif90:
 mpif90 is /opt/local/bin/mpif90
-mpif90 is /opt/local/bin/mpif90
 
 mpirun:
 mpirun is /opt/local/bin/mpirun
-mpirun is /opt/local/bin/mpirun
 
 mpiexec:
-mpiexec is /opt/local/bin/mpiexec
 mpiexec is /opt/local/bin/mpiexec
 
 MPI implementation:
@@ -148,7 +139,7 @@ F90=<unset>
 OMPI_FC=<unset>
 OMPI_CC=<unset>
 I_MPI_F90=<unset>
-PATH=/opt/local/bin:/opt/local/sbin:/Users/dantopa/repos-isodiapher/github/systems/bin:/opt/local/bin:/opt/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/opt/podman/bin:/Users/dantopa/.cabal/bin:/Users/dantopa/.ghcup/bin
+PATH=/Users/dantopa/repos-isodiapher/github/systems/bin:/opt/local/bin:/opt/local/sbin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/opt/X11/bin:/Library/Apple/usr/bin:/Library/TeX/texbin:/opt/podman/bin:/Users/dantopa/.cabal/bin:/Users/dantopa/.ghcup/bin
 LD_LIBRARY_PATH=<unset>
 
 === WARNING FLAGS ===
