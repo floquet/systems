@@ -1,4 +1,4 @@
-Tue Dec 15 21:31:56 MST 2026
+Sat Dec 26 19:49:36 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -28,8 +28,6 @@ systemd-1 /mnt/anode autofs rw,relatime,fd=75,pgrp=1,timeout=600,minproto=5,maxp
 systemd-1 /mnt/cathode autofs rw,relatime,fd=88,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=7396 0 0
 /dev/loop1 /snap/bare/5 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop0 /snap/canonical-livepatch/425 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop3 /snap/brave/717 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop2 /snap/brave/715 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop4 /snap/canonical-livepatch/428 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop5 /snap/core22/2955 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop6 /snap/core22/3177 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -37,7 +35,6 @@ systemd-1 /mnt/cathode autofs rw,relatime,fd=88,pgrp=1,timeout=600,minproto=5,ma
 /dev/loop8 /snap/core24/2307 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop9 /snap/desktop-security-center/206 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop10 /snap/desktop-security-center/252 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop11 /snap/firefox/9269 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop12 /snap/firefox/9322 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop13 /snap/firmware-updater/262 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop14 /snap/firmware-updater/293 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -68,3 +65,24 @@ nsfs /run/snapd/ns/snapd-desktop-integration.mnt nsfs rw 0 0
 tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=1000,gid=1000,inode64 0 0
 portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
+nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
+/dev/loop2 /snap/brave/721 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+/dev/loop3 /snap/jabref/4182 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/jabref.mnt nsfs rw 0 0
+/dev/loop31 /snap/firefox/9372 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0
+/dev/loop11 /snap/brave/723 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/brave.mnt nsfs rw 0 0
+/dev/disk/by-uuid/26027a61-dd16-46aa-884d-845af9926179 /mnt/isotope-spinners/sdb4 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/ae14dce0-ef10-4611-9046-65a0ee9a5877 /mnt/isotope-spinners/sdb2 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/1695f29a-f37a-43ca-99aa-cd0adc0574a6 /mnt/isotope-spinners/sdb3 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/a5510ed6-4324-4569-b875-b3a15d81c31f /mnt/isotope-spinners/sdb5 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/8dcab4ec-0b6a-47fb-aee9-0ccaf797e4cb /mnt/isotope-spinners/sdb6 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/813dd5c6-70b7-42fe-ae12-08aa2fb7dd3a /mnt/isotope-spinners/sdb7 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/c2819971-7b29-4368-abc6-09d53acb91f5 /mnt/isotope-spinners/sdb8 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/bf319838-d652-4bca-a71a-0b34b85331e3 /mnt/isotope-spinners/sdb9 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/disk/by-uuid/8e885d46-d954-4824-8e09-3b3b3edd91eb /mnt/isotope-spinners/sdb10 fuse ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other 0 0
+/dev/sdb4 /mnt/isotope-spinners/Purgatorium hfsplus ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8 0 0
+/dev/sdb2 /mnt/isotope-spinners/sda2-unlabeled hfsplus ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8 0 0
+/dev/sdb3 /mnt/isotope-spinners/Infernum hfsplus ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8 0 0
+isobar:/srv/nfs/cathode /mnt/cathode nfs rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37 0 0
