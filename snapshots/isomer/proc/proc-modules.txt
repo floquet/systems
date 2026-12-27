@@ -1,4 +1,4 @@
-Sun Dec 27 12:42:45 MST 2026
+Sun Dec 27 12:46:53 MST 2026
 
 COMMAND: cat /proc/modules
 DESCRIPTION: Currently loaded kernel modules
@@ -124,7 +124,7 @@ spi_intel_pci 12288 1 - Live 0x0000000000000000
 processor_thermal_soc_slider 16384 1 processor_thermal_device, Live 0x0000000000000000
 iwlwifi 655360 1 iwlmld, Live 0x0000000000000000
 snd_timer 53248 3 snd_hrtimer,snd_pcm,snd_seq, Live 0x0000000000000000
-i915 5099520 46 - Live 0x0000000000000000
+i915 5099520 45 - Live 0x0000000000000000
 i2c_i801 36864 0 - Live 0x0000000000000000
 platform_profile 20480 2 asus_wmi,processor_thermal_soc_slider, Live 0x0000000000000000
 spi_intel 36864 1 spi_intel_pci, Live 0x0000000000000000

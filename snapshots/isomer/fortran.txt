@@ -1,4 +1,4 @@
-Sun Dec 27 12:42:44 MST 2026
+Sun Dec 27 12:46:53 MST 2026
 isomer
 dantopa
 
@@ -10,6 +10,7 @@ dantopa
 FC=caf
 
 type -a gfortran
+gfortran is aliased to `gfortran-16'
 gfortran is /usr/bin/gfortran
 gfortran is /bin/gfortran
 Default compiler executable (ignoring alias):
