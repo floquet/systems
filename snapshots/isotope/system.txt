@@ -1,4 +1,4 @@
-Sat Dec 26 20:33:33 MST 2026
+Sun Dec 27 01:45:03 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotope
@@ -40,7 +40,7 @@ Thread(s) per core:                      2
 Core(s) per socket:                      12
 Socket(s):                               1
 Stepping:                                4
-CPU(s) scaling MHz:                      78%
+CPU(s) scaling MHz:                      56%
 CPU max MHz:                             3500.0000
 CPU min MHz:                             1200.0000
 BogoMIPS:                                5399.91
@@ -74,30 +74,30 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ    MINMHZ       MHZ
-  0    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 1543.5320
-  1    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 1200.0000
-  2    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 3500.0000
-  3    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 3200.0000
-  4    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 1200.0000
-  5    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 2300.4070
-  6    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 3500.0000
-  7    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 2699.9570
-  8    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 2699.9041
-  9    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 3500.0000
- 10    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 3500.0000
- 11    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 2448.1531
- 12    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 2700.0991
- 13    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 3500.0000
- 14    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 1200.0000
- 15    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 3400.0000
- 16    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 1200.0000
- 17    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 3500.0000
- 18    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 2700.3269
+  0    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 2300.0669
+  1    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 1600.0000
+  2    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 1200.0000
+  3    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 2300.8621
+  4    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 2299.7749
+  5    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 1200.0000
+  6    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 1200.0000
+  7    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 1200.0000
+  8    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 1200.0000
+  9    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 2300.0000
+ 10    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 2520.1150
+ 11    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 1200.0000
+ 12    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 1200.0000
+ 13    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 1200.0000
+ 14    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 2400.3811
+ 15    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 1200.0000
+ 16    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 2502.6860
+ 17    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 2436.7190
+ 18    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 2494.8181
  19    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 3500.0000
- 20    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 3500.0000
- 21    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 3400.0000
- 22    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 2700.0400
- 23    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 3300.0000
+ 20    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 1200.0000
+ 21    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 2553.3040
+ 22    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 1200.0000
+ 23    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 1400.0000
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -110,14 +110,14 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
 node 0 size: 124424 MB
-node 0 free: 121745 MB
+node 0 free: 119385 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:           121Gi       2.3Gi       118Gi       8.4Mi       1.3Gi       119Gi
+Mem:           121Gi       2.4Gi       116Gi       8.6Mi       3.6Gi       119Gi
 Swap:          8.0Gi          0B       8.0Gi
 
 COMMAND: lsblk
@@ -153,6 +153,7 @@ loop27        7:27   0  44.7M  1 loop /snap/snapd/28254
 loop28        7:28   0  32.5M  1 loop /snap/snapd/28332
 loop29        7:29   0   580K  1 loop /snap/snapd-desktop-integration/361
 loop30        7:30   0   828K  1 loop /snap/snapd-desktop-integration/391
+loop31        7:31   0    36M  1 loop /snap/glab/7608
 sda           8:0    0  16.4T  0 disk 
 ├─sda1        8:1    0   200M  0 part 
 ├─sda2        8:2    0   1.8T  0 part 
@@ -175,7 +176,7 @@ nvme0n1     259:0    0   1.8T  0 disk
 
 COMMAND: df -hT
 Filesystem     Type   Size  Used Avail Use% Mounted on
-tmpfs          tmpfs   25G  6.0M   25G   1% /run
+tmpfs          tmpfs   25G  6.2M   25G   1% /run
 /dev/nvme0n1p2 ext4   1.8T  388G  1.4T  23% /
 tmpfs          tmpfs   61G     0   61G   0% /dev/shm
 none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
@@ -183,7 +184,7 @@ none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.se
 tmpfs          tmpfs   61G  8.0K   61G   1% /tmp
 /dev/nvme0n1p1 vfat   1.1G  6.4M  1.1G   1% /boot/efi
 tmpfs          tmpfs   13G   56K   13G   1% /run/user/60578
-tmpfs          tmpfs   13G   56K   13G   1% /run/user/1000
+tmpfs          tmpfs   13G   60K   13G   1% /run/user/1000
 
 COMMAND: findmnt
 TARGET                                            SOURCE                 FSTYPE      OPTIONS
@@ -197,7 +198,9 @@ TARGET                                            SOURCE                 FSTYPE 
 │ ├─/run/snapd/ns                                 tmpfs[/snapd/ns]       tmpfs       rw,nosuid,nodev,size=25482140k,nr_inodes=819200,mode=755,inode64
 │ │ ├─/run/snapd/ns/canonical-livepatch.mnt       nsfs[mnt:[4026533429]] nsfs        rw
 │ │ ├─/run/snapd/ns/snapd-desktop-integration.mnt nsfs[mnt:[4026533493]] nsfs        rw
-│ │ └─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533137]] nsfs        rw
+│ │ ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533137]] nsfs        rw
+│ │ ├─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533176]] nsfs        rw
+│ │ └─/run/snapd/ns/glab.mnt                      nsfs[mnt:[4026533177]] nsfs        rw
 │ └─/run/user/60578                               tmpfs                  tmpfs       rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=60578,gid=975,inode64
 │   └─/run/user/60578/doc                         portal                 fuse.portal rw,nosuid,nodev,relatime,user_id=60578,group_id=975
 ├─/mnt/anode                                      systemd-1              autofs      rw,relatime,fd=86,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=24843
@@ -252,4 +255,5 @@ TARGET                                            SOURCE                 FSTYPE 
 ├─/tmp                                            tmpfs                  tmpfs       rw,nosuid,nodev,nr_inodes=1048576,inode64,usrquota
 ├─/snap/snapd-desktop-integration/361             /dev/loop29            squashfs    ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/snapd-desktop-integration/391             /dev/loop30            squashfs    ro,nodev,relatime,errors=continue,threads=single
-└─/boot/efi                                       /dev/nvme0n1p1         vfat        rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+├─/boot/efi                                       /dev/nvme0n1p1         vfat        rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+└─/snap/glab/7608                                 /dev/loop31            squashfs    ro,nodev,relatime,errors=continue,threads=single
