@@ -1,19 +1,19 @@
-Fri Dec 25 23:58:36 MST 2026
+Sun Dec 27 12:42:18 MST 2026
 
 COMMAND: set -o
 allexport      	off
 braceexpand    	on
-emacs          	on
+emacs          	off
 errexit        	off
 errtrace       	off
 functrace      	off
 hashall        	on
-histexpand     	on
-history        	on
+histexpand     	off
+history        	off
 ignoreeof      	off
 interactive-comments	on
 keyword        	off
-monitor        	on
+monitor        	off
 noclobber      	off
 noexec         	off
 noglob         	off
@@ -52,9 +52,9 @@ shopt -u direxpand
 shopt -u dirspell
 shopt -u dotglob
 shopt -u execfail
-shopt -s expand_aliases
+shopt -u expand_aliases
 shopt -u extdebug
-shopt -s extglob
+shopt -u extglob
 shopt -s extquote
 shopt -u failglob
 shopt -s force_fignore
@@ -62,10 +62,10 @@ shopt -s globasciiranges
 shopt -s globskipdots
 shopt -u globstar
 shopt -u gnu_errfmt
-shopt -s histappend
+shopt -u histappend
 shopt -u histreedit
 shopt -u histverify
-shopt -u hostcomplete
+shopt -s hostcomplete
 shopt -u huponexit
 shopt -u inherit_errexit
 shopt -s interactive_comments
@@ -99,7 +99,7 @@ core file size              (blocks, -c) unlimited
 data seg size               (kbytes, -d) unlimited
 scheduling priority                 (-e) 0
 file size                   (blocks, -f) unlimited
-pending signals                     (-i) 123369
+pending signals                     (-i) 123367
 max locked memory           (kbytes, -l) 8192
 max memory size             (kbytes, -m) unlimited
 open files                          (-n) 1024
@@ -108,6 +108,6 @@ POSIX message queues         (bytes, -q) 819200
 real-time priority                  (-r) 0
 stack size                  (kbytes, -s) 8192
 cpu time                   (seconds, -t) unlimited
-max user processes                  (-u) 123369
+max user processes                  (-u) 123367
 virtual memory              (kbytes, -v) unlimited
 file locks                          (-x) unlimited
