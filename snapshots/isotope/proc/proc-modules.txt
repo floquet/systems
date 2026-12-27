@@ -1,4 +1,4 @@
-Sun Dec 27 12:57:16 MST 2026
+Sun Dec 27 12:57:40 MST 2026
 
 COMMAND: cat /proc/modules
 DESCRIPTION: Currently loaded kernel modules
@@ -24,7 +24,7 @@ bnep 32768 2 - Live 0x0000000000000000
 b43 589824 0 - Live 0x0000000000000000
 cordic 12288 1 b43, Live 0x0000000000000000
 sunrpc 860160 5 nfsv3,nfs_acl,nfs,lockd, Live 0x0000000000000000
-binfmt_misc 24576 1 - Live 0x0000000000000000
+binfmt_misc 24576 2 - Live 0x0000000000000000
 intel_rapl_msr 20480 0 - Live 0x0000000000000000
 intel_rapl_common 57344 1 intel_rapl_msr, Live 0x0000000000000000
 sb_edac 45056 0 - Live 0x0000000000000000
