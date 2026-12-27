@@ -1,4 +1,4 @@
-Sun Dec 27 12:59:17 MST 2026
+Sun Dec 27 14:53:24 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -65,3 +65,4 @@ systemd-1 /mnt/cathode autofs rw,relatime,fd=106,pgrp=1,timeout=600,minproto=5,m
 nsfs /run/snapd/ns/glab.mnt nsfs rw 0 0
 tmpfs /run/user/1000 tmpfs rw,nosuid,nodev,relatime,size=3217808k,nr_inodes=804452,mode=700,uid=1000,gid=1000,inode64 0 0
 portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
+isobar:/srv/nfs/cathode /mnt/cathode nfs rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37 0 0

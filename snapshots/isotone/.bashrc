@@ -120,3 +120,9 @@ fi
 source ${HOME}/.${HOSTNAME}.sh
 
 
+
+# 1Password service account authentication
+if [[ -r "$HOME/.config/1password/service-account.token" ]]
+then
+    export OP_SERVICE_ACCOUNT_TOKEN="$(cat "$HOME/.config/1password/service-account.token")"
+fi
