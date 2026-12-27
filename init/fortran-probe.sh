@@ -42,6 +42,7 @@ for cmd in caf cafrun; do
 done
 
 printf '\n===== MPI =====\n'
+# mpifort -show
 for cmd in mpifort mpicc mpirun; do
     if command -v "${cmd}" >/dev/null 2>&1; then
         probe type -a "${cmd}"

@@ -23,6 +23,7 @@ popd >/dev/null
 # Navigation
 # ----------------------------------------------------------------------
 
+unalias gospack 2>/dev/null
 gospack() {
     cd "${SPACK_ROOT}" || return
     pwd
