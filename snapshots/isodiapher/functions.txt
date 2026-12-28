@@ -1,4 +1,4 @@
-Sat Dec 19 21:41:11 MST 2026
+Sun Dec 27 13:04:56 MST 2026
 
 COMMAND: declare -F
 declare -f _pt_profile_uuid
@@ -275,7 +275,7 @@ pt ()
             command="ssh dantopa@host4.local"
         ;;
         *)
-            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|host3|host4} [w]";
+            echo "usage: pt {builds|framework|github|gitlab|jop|wolfram|f|isotope|isotone|isodiapher|host3|host4} [w]";
             return 1
         ;;
     esac;
