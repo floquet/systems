@@ -1,4 +1,4 @@
-Sun Dec 27 19:54:12 MST 2026
+Mon Dec 28 16:54:12 MST 2026
 
 COMMAND: ip -br addr
 lo               UNKNOWN        127.0.0.1/8 ::1/128 
@@ -54,22 +54,20 @@ Link 4 (wlo1)
 COMMAND: ss -tulpn
 Netid State  Recv-Q Send-Q                      Local Address:Port  Peer Address:PortProcess                             
 udp   UNCONN 0      0                               127.0.0.1:794        0.0.0.0:*                                       
-udp   UNCONN 0      0                              10.10.10.4:50743      0.0.0.0:*    users:(("firefox",pid=8143,fd=302))
 udp   UNCONN 0      0                                 0.0.0.0:34616      0.0.0.0:*    users:(("python3",pid=9635,fd=9))  
-udp   UNCONN 0      0                                 0.0.0.0:34790      0.0.0.0:*    users:(("firefox",pid=8143,fd=449))
-udp   UNCONN 0      0                             10.11.26.57:35627      0.0.0.0:*    users:(("firefox",pid=8143,fd=314))
+udp   UNCONN 0      0                             10.11.26.57:52477      0.0.0.0:*    users:(("firefox",pid=8143,fd=626))
 udp   UNCONN 0      0                             10.11.26.57:3702       0.0.0.0:*    users:(("python3",pid=9635,fd=13)) 
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=9635,fd=11)) 
 udp   UNCONN 0      0                              10.10.10.4:3702       0.0.0.0:*    users:(("python3",pid=9635,fd=10)) 
 udp   UNCONN 0      0                         239.255.255.250:3702       0.0.0.0:*    users:(("python3",pid=9635,fd=8))  
-udp   UNCONN 0      0                                 0.0.0.0:37695      0.0.0.0:*    users:(("firefox",pid=8143,fd=48)) 
+udp   UNCONN 0      0                             10.11.26.57:53063      0.0.0.0:*    users:(("firefox",pid=8143,fd=624))
 udp   UNCONN 0      0                                 0.0.0.0:37710      0.0.0.0:*                                       
 udp   UNCONN 0      0                                 0.0.0.0:5353       0.0.0.0:*                                       
 udp   UNCONN 0      0                                 0.0.0.0:57217      0.0.0.0:*    users:(("python3",pid=9635,fd=12)) 
-udp   UNCONN 0      0                              10.10.10.4:40840      0.0.0.0:*    users:(("firefox",pid=8143,fd=319))
-udp   UNCONN 0      0                             10.11.26.57:42823      0.0.0.0:*    users:(("firefox",pid=8143,fd=320))
+udp   UNCONN 0      0                              10.10.10.4:41116      0.0.0.0:*    users:(("firefox",pid=8143,fd=625))
 udp   UNCONN 0      0                                 0.0.0.0:43122      0.0.0.0:*                                       
-udp   UNCONN 0      0                                 0.0.0.0:48473      0.0.0.0:*    users:(("firefox",pid=8143,fd=369))
+udp   UNCONN 0      0                                 0.0.0.0:43275      0.0.0.0:*    users:(("firefox",pid=8143,fd=387))
+udp   UNCONN 0      0                              10.10.10.4:48493      0.0.0.0:*    users:(("firefox",pid=8143,fd=620))
 udp   UNCONN 0      0                              127.0.0.54:53         0.0.0.0:*                                       
 udp   UNCONN 0      0                           127.0.0.53%lo:53         0.0.0.0:*                                       
 udp   UNCONN 0      0                                 0.0.0.0:111        0.0.0.0:*                                       
@@ -100,8 +98,8 @@ COMMAND: ip neigh
 10.11.26.1 dev enp87s0 lladdr 4c:00:82:41:af:d9 REACHABLE 
 10.11.26.149 dev enp87s0 lladdr 00:3e:e1:ca:cc:92 STALE 
 10.10.10.1 dev enp87s0 lladdr ec:1a:c3:11:76:b0 STALE 
-10.11.26.37 dev enp87s0 lladdr e8:fc:af:e5:3b:d3 REACHABLE 
-10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 REACHABLE 
+10.11.26.37 dev enp87s0 lladdr e8:fc:af:e5:3b:d3 DELAY 
+10.11.26.150 dev enp87s0 lladdr 00:3e:e1:ca:cc:93 STALE 
 10.11.26.5 dev enp87s0 lladdr 78:8c:77:79:9d:da STALE 
 10.11.26.87 dev enp87s0 lladdr 74:da:78:27:5c:87 STALE 
 10.11.26.121 dev enp87s0 lladdr cc:2d:b7:04:84:d4 STALE 
