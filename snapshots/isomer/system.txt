@@ -1,4 +1,4 @@
-Sun Dec 27 12:46:53 MST 2026
+Sun Dec 27 19:54:12 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      82%
+CPU(s) scaling MHz:                      75%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,20 +74,20 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
-  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1416.6270
-  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1596.0450
-  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 3486.0330
-  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 4704.1572
-  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4270.3120
-  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4279.7891
-  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4215.0859
-  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4300.6841
-  8    0      0    8 1:0              yes 4400.0000 400.0000 4166.3101
-  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4292.2329
- 10    0      0   10 1:0              yes 4400.0000 400.0000 4268.1592
- 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4240.9922
- 12    0      0   12 64:64:8          yes 2500.0000 400.0000 1100.9561
- 13    0      0   13 66:66:8          yes 2500.0000 400.0000  890.3380
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 2777.7649
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1765.1880
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1670.5280
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 4600.0000
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4299.2500
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4259.2588
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4213.7749
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4058.5750
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4314.2852
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4313.1938
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4346.0220
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4301.2852
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000  553.6130
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000  400.0000
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -100,15 +100,15 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
 node 0 size: 30885 MB
-node 0 free: 949 MB
+node 0 free: 6729 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi       4.7Gi       947Mi       1.5Gi        26Gi        25Gi
-Swap:           15Gi       1.5Gi        14Gi
+Mem:            30Gi       8.6Gi       6.6Gi       3.2Gi        18Gi        21Gi
+Swap:           15Gi       1.2Gi        14Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -190,18 +190,18 @@ nvme0n1     259:0    0 953.9G  0 disk
 COMMAND: df -hT
 Filesystem              Type      Size  Used Avail Use% Mounted on
 tmpfs                   tmpfs     6.1G  3.4M  6.1G   1% /run
-/dev/nvme0n1p2          ext4      937G  351G  540G  40% /
-tmpfs                   tmpfs      16G  3.6M   16G   1% /dev/shm
+/dev/nvme0n1p2          ext4      937G  351G  539G  40% /
+tmpfs                   tmpfs      16G  6.3M   16G   1% /dev/shm
 efivarfs                efivarfs  192K  135K   53K  72% /sys/firmware/efi/efivars
 none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 /dev/nvme0n1p1          vfat      975M   92M  883M  10% /boot/efi
-tmpfs                   tmpfs      16G  500K   16G   1% /tmp
+tmpfs                   tmpfs      16G  1.6M   16G   1% /tmp
 /dev/sdb1               ext4      916G  408G  462G  47% /mnt/mirovia
-tmpfs                   tmpfs     3.1G  148K  3.1G   1% /run/user/1000
+tmpfs                   tmpfs     3.1G  4.2M  3.1G   1% /run/user/1000
 /dev/sda1               ext4      1.8T  1.2T  562G  68% /mnt/T7-Shield
-isobar:/srv/nfs/cathode nfs       2.7T  176G  2.6T   7% /mnt/cathode
-isobar:/srv/nfs/anode   nfs       2.7T  166G  2.6T   7% /mnt/anode
+isobar:/srv/nfs/cathode nfs       2.7T  222G  2.5T   9% /mnt/cathode
+isobar:/srv/nfs/anode   nfs       2.7T  336G  2.4T  13% /mnt/anode
 
 COMMAND: findmnt
 TARGET                                            SOURCE                  FSTYPE          OPTIONS
@@ -218,7 +218,8 @@ TARGET                                            SOURCE                  FSTYPE
 │   ├─/run/snapd/ns/snapd-desktop-integration.mnt nsfs[mnt:[4026533195]]  nsfs            rw
 │   ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533200]]  nsfs            rw
 │   ├─/run/snapd/ns/firefox.mnt                   nsfs[mnt:[4026532770]]  nsfs            rw
-│   └─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533599]]  nsfs            rw
+│   ├─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533599]]  nsfs            rw
+│   └─/run/snapd/ns/glab.mnt                      nsfs[mnt:[4026533600]]  nsfs            rw
 ├─/dev                                            devtmpfs                devtmpfs        rw,nosuid,size=15689436k,nr_inodes=3922359,mode=755,inode64
 │ ├─/dev/hugepages                                hugetlbfs               hugetlbfs       rw,nosuid,nodev,relatime,pagesize=2M
 │ ├─/dev/mqueue                                   mqueue                  mqueue          rw,nosuid,nodev,noexec,relatime

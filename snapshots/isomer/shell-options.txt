@@ -1,4 +1,4 @@
-Sun Dec 27 12:46:53 MST 2026
+Sun Dec 27 19:54:11 MST 2026
 
 COMMAND: set -o
 allexport      	off
@@ -47,7 +47,7 @@ shopt -u compat41
 shopt -u compat42
 shopt -u compat43
 shopt -u compat44
-shopt -s complete_fullquote
+shopt -u complete_fullquote
 shopt -u direxpand
 shopt -u dirspell
 shopt -u dotglob
