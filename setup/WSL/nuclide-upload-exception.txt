@@ -1,0 +1,133 @@
+REQUEST FOR A CONTROLLED OUTBOUND UPLOAD EXCEPTION
+Daniel M. Topa
+December 30, 2026
+
+Purpose
+
+I request a narrowly scoped exception permitting authenticated uploads to
+GitHub, GitLab, Bitbucket, and authorized scientific conference submission
+portals for professional development and participation in open scientific
+and high-performance computing (HPC) communities.
+
+I am a computational physicist and applied mathematician with a career in
+scientific computing, including work at Los Alamos National Laboratory,
+the Air Force Research Laboratory, and the Defense Threat Reduction Agency.
+Maintaining technical currency and participating in the broader scientific
+community are natural and continuing parts of my professional development.
+
+Open science and scientific software
+
+Scientific software advances through cooperation among researchers,
+national laboratories, universities, and industry. The U.S. Department of
+Energy-supported Extreme-scale Scientific Software Stack (E4S), for example,
+brings together open-source computational libraries and tools to improve
+reproducibility, portability, and interoperability across HPC systems.
+
+My continuing scientific interests include Spack, Open MPI, parallel
+Fortran, numerical analysis, and the deployment of reproducible scientific
+computing environments. My standing contributions to the Spack and Open
+MPI communities are part of this professional activity. I have an
+established history of contributions to scientific software packaging.
+In December 2026, for example, I submitted Spack package pull request
+#8260 to restore MPI Fortran and modern C++ build compatibility for SPRNG.
+This is precisely the type of nonproprietary technical contribution that
+requires an outbound repository operation.
+
+A working computational scientist must be able to report reproducible
+software defects, submit patches and test cases, respond to code review,
+maintain version-controlled examples, and collaborate with maintainers.
+Read-only access allows me to consume the community's work but prevents
+me from contributing to it. Git pushes and pull requests are the standard
+mechanisms for this exchange, not exceptional forms of file sharing.
+
+Professional conferences and publication
+
+Scientific participation also entails submitting manuscripts, abstracts,
+presentation slides, reproducibility artifacts, and revisions through
+conference submission systems. I need an approved means of submitting
+this material to relevant venues, including SIAM's Applied Linear
+Algebra meeting (ALA/LA27) and the Supercomputing conference (SC).
+
+Examples of my scientific work and engagement include:
+
+  - Daniel M. Topa, "Optimized methods for focal spot location using
+    center-of-mass algorithms," Proceedings of SPIE, vol. 4769 (2002),
+    pp. 116-129. DOI: 10.1117/12.481180.
+
+  - U.S. patent 7,078,665, "System and method of wavefront sensing for
+    determining a location of focal spot," issued July 18, 2006.
+
+  - Documented participation in Spack community technical meetings,
+    including discussions of POWER9 issues (February 22, 2018) and
+    compiler configuration (February 28, 2019).
+
+  - Spack package pull request #8260, "sprng: restore MPI Fortran and
+    modern C++ build compatibility," submitted December 2026.
+
+  - "The Geometry of Rank-One Least Squares: Revisiting the Trinity
+    Fireball," presentation in preparation for SIAM LA27. This is a
+    planned contribution, not a claim of acceptance or publication.
+
+These examples establish the continuity of a scientific career and the
+need for participation in external technical communities. Additional
+publications and presentation records can be supplied as appropriate.
+
+Separation from BAE Systems activities
+
+This request concerns independent scientific and professional development
+activities, not the publication or transfer of BAE Systems work products.
+The requested access would be limited to material authorized for external
+release, such as independently developed scientific examples, public
+open-source code, and approved scholarly manuscripts.
+
+I recognize the need to protect BAE Systems and customer information.
+I would maintain a clear separation between scientific repositories and
+corporate project repositories. No classified information, controlled
+unclassified information (CUI), export-controlled material, proprietary
+company or customer information, internal program documentation,
+credentials, or unauthorized work product would be uploaded. Applicable
+company intellectual property, outside-activity, software, publication,
+and export-control procedures would continue to apply. Private external
+repositories would be subject to the same rules as public repositories.
+Where release or other approval is required, it would precede transfer.
+
+Requested implementation
+
+I request outbound HTTPS Git operations and authenticated web uploads to
+approved repositories and scientific submission portals. An approved SSH
+Git mechanism would also be useful if permitted; HTTPS alone could serve
+the principal need. The scope may be restricted to designated accounts,
+repositories, and destinations, and use may be subject to existing
+logging, monitoring, inspection, and review.
+
+If direct uploads are not permissible, I request a documented, practical
+alternative, such as an approved publication-transfer process or an
+authorized external-collaboration environment. I am not seeking to
+circumvent security controls or obtain unrestricted outbound access.
+
+The current inability to push also exposes local unpublished scientific
+work to loss if a development environment fails. An authorized backup
+and publication workflow would reduce that risk and support responsible
+version control.
+
+Professional development benefits BAE Systems by maintaining my
+technical expertise, knowledge of contemporary scientific software,
+and ability to evaluate reproducible computing methods. The research
+and contributions described here are separate from BAE program activity;
+the exception would enable ordinary professional scientific engagement
+while preserving the company's security and information-handling
+requirements.
+
+Public references for verification
+
+E4S: https://e4s.io/
+SPIE paper: https://doi.org/10.1117/12.481180
+U.S. patent: https://patents.google.com/patent/US7078665B2/en
+Spack community meeting, February 22, 2018:
+https://github.com/spack/spack/wiki/Telcon%3A-2018-02-22
+Spack community meeting, February 28, 2019:
+https://github.com/spack/spack/wiki/Telcon%3A-2019-02-28
+
+Respectfully,
+
+Daniel M. Topa

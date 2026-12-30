@@ -1,0 +1,138 @@
+NUCLIDE - WSL RECONNAISSANCE, EXTINGUISH, RECLAMATION, AND GENESIS
+2026-12-30
+
+Execute each section separately. Inspect the results before continuing.
+The Ubuntu-26.04 distribution name below is an example: confirm the exact
+registered name and the available installation name in Section 1.
+
+1. RECONNAISSANCE
+Machine: NUCLIDE / Windows PowerShell
+
+Set-Location $env:USERPROFILE
+hostname
+wsl --version
+wsl --status
+wsl --list --verbose
+wsl --list --online
+Get-Volume -DriveLetter C
+
+Record SizeRemaining before dismantling WSL. Confirm the replacement is
+available through an IT-approved installation method.
+
+Optional: run the previously prepared 01-windows-reconnaissance.ps1 and,
+if WSL is usable, 02-wsl-reconnaissance.sh inside Ubuntu.
+
+
+2. PRESERVATION GATE
+
+Do not proceed until the recovery assets have been verified outside the
+WSL filesystem: repositories and unpublished commits, configuration,
+APT and LaTeX inventories, authorized documents and necessary credentials.
+Verify archive readability, SHA-256 checksums and independent retrieval.
+A WSL export is an additional fallback when feasible and authorized.
+
+
+3. EXTINGUISH
+Machine: NUCLIDE / Windows PowerShell
+
+Set-Location $env:USERPROFILE
+wsl --shutdown
+
+The following command is DESTRUCTIVE. It permanently deletes the specified
+distribution and its filesystem. Confirm the distribution name and backup
+before executing.
+
+wsl --unregister Ubuntu-26.04
+
+wsl --list --verbose
+
+
+4. WINDOWS DISK RECLAMATION
+Machine: NUCLIDE / Windows PowerShell
+
+Set-Location $env:USERPROFILE
+Get-Volume -DriveLetter C
+
+Compare SizeRemaining with the original reading. WSL2 normally uses a
+virtual disk file on the Windows filesystem, not a physical partition.
+Unregistering the distribution should normally reclaim its virtual disk
+space automatically.
+
+If storage has not returned, inspect for residual ext4.vhdx files:
+
+Get-ChildItem "$env:LOCALAPPDATA" -Filter ext4.vhdx -Recurse -Force -ErrorAction SilentlyContinue |
+    Select-Object FullName, @{Name='GiB';Expression={[math]::Round($_.Length / 1GB, 2)}}
+
+This is read-only and may take several minutes. Do not delete any residual
+virtual disks until their ownership and purpose have been verified.
+
+Open Windows Storage settings:
+
+Start-Process "ms-settings:storagesense"
+
+Do not repartition Windows without evidence and IT approval. Verify adequate
+free space before installation.
+
+
+5. GENESIS
+Machine: NUCLIDE / Windows PowerShell
+
+Set-Location $env:USERPROFILE
+wsl --list --online
+
+If Ubuntu-26.04 appears in the list and installation is approved:
+
+wsl --set-default-version 2
+wsl --install -d Ubuntu-26.04
+
+There is normally no need to uninstall WSL itself. Follow any approved
+installation or restart requirements. On first launch, establish the
+Linux username and password.
+
+wsl --list --verbose
+wsl -d Ubuntu-26.04
+
+
+6. FIRST LIGHT
+Machine: NUCLIDE / Ubuntu WSL
+
+cd "$HOME"
+hostname -s
+cat /etc/os-release
+df -h /
+free -h
+
+
+7. NAME THE LINUX HOST
+Machine: NUCLIDE / Ubuntu WSL
+
+sudo nano /etc/wsl.conf
+
+Add or update the network section, preserving other settings:
+
+[network]
+hostname=nuclide
+generateHosts=true
+
+Machine: NUCLIDE / Windows PowerShell
+
+Set-Location $env:USERPROFILE
+wsl --shutdown
+wsl -d Ubuntu-26.04
+
+Machine: NUCLIDE / Ubuntu WSL
+
+cd "$HOME"
+hostname -s
+
+Expected output:
+nuclide
+
+This changes the Linux hostname, not the registered WSL distribution name.
+
+
+REFERENCES
+
+https://learn.microsoft.com/en-us/windows/wsl/basic-commands
+https://learn.microsoft.com/en-us/windows/wsl/disk-space
+https://learn.microsoft.com/en-us/windows/wsl/manage
