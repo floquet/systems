@@ -2,8 +2,10 @@
 printf "%s\n" "$(date), $(tput bold)${BASH_SOURCE[0]}$(tput sgr0)"
 
 # Invocation:
-#   ./git-audit-repos.sh              # Scans all forges; writes <host>-<flavor>.txt and <host>-all.txt
-#   ./git-audit-repos.sh $pGithub     # Scans GitHub only; writes <host>-gh.txt
+#   ./git-audit-repos.sh [--pull] [root_or_forge_dir]
+#
+# Options:
+#   --pull    Safely fast-forward (`git pull --ff-only`) clean repos that are strictly behind upstream
 
 # Initialize counters
 counter=0
@@ -97,14 +99,27 @@ function resolve_targets() {
     return 1
 }
 
-resolve_targets "$1" || exit 1
+AUTO_PULL=false
+EXPLICIT_TARGET=""
+
+for arg in "$@"; do
+    case "$arg" in
+        --pull) AUTO_PULL=true ;;
+        *)      EXPLICIT_TARGET="$arg" ;;
+    esac
+done
+
+resolve_targets "$EXPLICIT_TARGET" || exit 1
 
 C_RED=$(tput setaf 1)
+C_GREEN=$(tput setaf 2)
 C_YELLOW=$(tput setaf 3)
 C_BLUE=$(tput setaf 4)
 C_RESET=$(tput sgr0)
 
 declare -a ALL_PULL=()
+declare -a ALL_PULLED=()
+declare -a ALL_SKIP_PULL=()
 declare -a ALL_PUSH=()
 declare -a ALL_DIRTY=()
 declare -a ALL_NO_UPSTREAM=()
@@ -112,7 +127,7 @@ declare -a WRITTEN_FILES=()
 
 RUN_STAMP=$(date "+%Y-%m-%d %H:%M:%S %Z")
 
-new_step "Scanning ${#TARGET_DIRS[@]} forge target(s) on ${HOST_NAME}"
+new_step "Scanning ${#TARGET_DIRS[@]} forge target(s) on ${HOST_NAME} (auto_pull=${AUTO_PULL})"
 
 for host_dir in "${TARGET_DIRS[@]}"; do
     host=$(basename "$host_dir")
@@ -120,6 +135,8 @@ for host_dir in "${TARGET_DIRS[@]}"; do
     report_file="${REPORT_DIR}/${HOST_NAME}-${flavor}.txt"
 
     declare -a FORGE_PULL=()
+    declare -a FORGE_PULLED=()
+    declare -a FORGE_SKIP_PULL=()
     declare -a FORGE_PUSH=()
     declare -a FORGE_DIRTY=()
     declare -a FORGE_NO_UPSTREAM=()
@@ -160,13 +177,42 @@ for host_dir in "${TARGET_DIRS[@]}"; do
 
         color_flags=""
         plain_flags=""
+
         if [[ "$behind" -gt 0 ]]; then
-            entry="${repo_label} (${behind} behind)"
-            FORGE_PULL+=("$entry")
-            ALL_PULL+=("$entry")
-            color_flags+=" ${C_BLUE}[PULL: -${behind}]${C_RESET}"
-            plain_flags+=" [PULL: -${behind}]"
+            if [[ "$AUTO_PULL" == true && "$is_dirty" == false && "$ahead" -eq 0 ]]; then
+                if GIT_TERMINAL_PROMPT=0 git -C "$repo" pull --ff-only -q 2>/dev/null; then
+                    entry="${repo_label} (pulled ${behind})"
+                    FORGE_PULLED+=("$entry")
+                    ALL_PULLED+=("$entry")
+                    color_flags+=" ${C_GREEN}[PULLED: -${behind}]${C_RESET}"
+                    plain_flags+=" [PULLED: -${behind}]"
+                else
+                    entry="${repo_label} (${behind} behind - ff-only failed)"
+                    FORGE_PULL+=("$entry")
+                    ALL_PULL+=("$entry")
+                    FORGE_SKIP_PULL+=("$entry")
+                    ALL_SKIP_PULL+=("$entry")
+                    color_flags+=" ${C_RED}[PULL FAILED: -${behind}]${C_RESET}"
+                    plain_flags+=" [PULL FAILED: -${behind}]"
+                fi
+            else
+                entry="${repo_label} (${behind} behind)"
+                FORGE_PULL+=("$entry")
+                ALL_PULL+=("$entry")
+                if [[ "$AUTO_PULL" == true ]]; then
+                    reason="dirty"
+                    [[ "$ahead" -gt 0 ]] && reason="diverged"
+                    FORGE_SKIP_PULL+=("${repo_label} (${reason})")
+                    ALL_SKIP_PULL+=("${repo_label} (${reason})")
+                    color_flags+=" ${C_BLUE}[PULL: -${behind} (skipped: ${reason})]${C_RESET}"
+                    plain_flags+=" [PULL: -${behind} (skipped: ${reason})]"
+                else
+                    color_flags+=" ${C_BLUE}[PULL: -${behind}]${C_RESET}"
+                    plain_flags+=" [PULL: -${behind}]"
+                fi
+            fi
         fi
+
         if [[ "$ahead" -gt 0 ]]; then
             entry="${repo_label} (${ahead} ahead)"
             FORGE_PUSH+=("$entry")
@@ -174,6 +220,7 @@ for host_dir in "${TARGET_DIRS[@]}"; do
             color_flags+=" ${C_YELLOW}[PUSH: +${ahead}]${C_RESET}"
             plain_flags+=" [PUSH: +${ahead}]"
         fi
+
         if [[ "$is_dirty" == true ]]; then
             color_flags+=" ${C_RED}[DIRTY]${C_RESET}"
             plain_flags+=" [DIRTY]"
@@ -191,6 +238,7 @@ for host_dir in "${TARGET_DIRS[@]}"; do
         printf "Forge:     %s (%s)\n" "$host" "$flavor"
         printf "Path:      %s\n" "$host_dir"
         printf "Timestamp: %s\n" "$RUN_STAMP"
+        printf "Auto-Pull: %s\n" "$AUTO_PULL"
         printf "============================================================\n"
         if [[ ${#FORGE_LINES[@]} -eq 0 ]]; then
             printf "All repositories clean and up to date.\n"
@@ -198,6 +246,12 @@ for host_dir in "${TARGET_DIRS[@]}"; do
             printf "%s\n" "${FORGE_LINES[@]}"
         fi
         printf "\nSummary [%s/%s]:\n" "$HOST_NAME" "$flavor"
+        if [[ "$AUTO_PULL" == true ]]; then
+            printf "  Pulled (%d):\n" "${#FORGE_PULLED[@]}"
+            for item in "${FORGE_PULLED[@]}"; do printf "    - %s\n" "$item"; done
+            printf "  Skipped Pull (%d):\n" "${#FORGE_SKIP_PULL[@]}"
+            for item in "${FORGE_SKIP_PULL[@]}"; do printf "    - %s\n" "$item"; done
+        fi
         printf "  Need PULL (%d):\n" "${#FORGE_PULL[@]}"
         for item in "${FORGE_PULL[@]}"; do printf "    - %s\n" "$item"; done
         printf "  Need PUSH (%d):\n" "${#FORGE_PUSH[@]}"
@@ -211,14 +265,20 @@ for host_dir in "${TARGET_DIRS[@]}"; do
     WRITTEN_FILES+=("$report_file")
 done
 
-# If multiple forges were scanned, also write a combined host report
 if [[ ${#TARGET_DIRS[@]} -gt 1 ]]; then
     all_report="${REPORT_DIR}/${HOST_NAME}-all.txt"
     {
         printf "Host:      %s\n" "$HOST_NAME"
         printf "Forges:    %s\n" "${ALL_FORGES[*]}"
         printf "Timestamp: %s\n" "$RUN_STAMP"
+        printf "Auto-Pull: %s\n" "$AUTO_PULL"
         printf "============================================================\n"
+        if [[ "$AUTO_PULL" == true ]]; then
+            printf "Pulled (%d):\n" "${#ALL_PULLED[@]}"
+            for item in "${ALL_PULLED[@]}"; do printf "  - %s\n" "$item"; done
+            printf "Skipped Pull (%d):\n" "${#ALL_SKIP_PULL[@]}"
+            for item in "${ALL_SKIP_PULL[@]}"; do printf "  - %s\n" "$item"; done
+        fi
         printf "Need PULL (%d):\n" "${#ALL_PULL[@]}"
         for item in "${ALL_PULL[@]}"; do printf "  - %s\n" "$item"; done
         printf "Need PUSH (%d):\n" "${#ALL_PUSH[@]}"
@@ -232,6 +292,14 @@ if [[ ${#TARGET_DIRS[@]} -gt 1 ]]; then
 fi
 
 new_step "Summary Report (${HOST_NAME})"
+
+if [[ "$AUTO_PULL" == true ]]; then
+    echo "  Pulled (${#ALL_PULLED[@]}):"
+    for item in "${ALL_PULLED[@]}"; do echo "    - $item"; done
+
+    echo "  Skipped Pull (${#ALL_SKIP_PULL[@]}):"
+    for item in "${ALL_SKIP_PULL[@]}"; do echo "    - $item"; done
+fi
 
 echo "  Need PULL (${#ALL_PULL[@]}):"
 for item in "${ALL_PULL[@]}"; do echo "    - $item"; done
@@ -251,4 +319,5 @@ for f in "${WRITTEN_FILES[@]}"; do
 done
 
 display_total_elapsed_time
+
 

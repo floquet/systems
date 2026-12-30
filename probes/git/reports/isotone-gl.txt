@@ -1,0 +1,16 @@
+Host:      isotone
+Forge:     gitlab (gl)
+Path:      /home/dantopa/repos-isotone/gitlab
+Timestamp: 2026-12-30 08:01:00 MST
+Auto-Pull: true
+============================================================
+  gl/zebra                               [PULLED: -8]
+
+Summary [isotone/gl]:
+  Pulled (1):
+    - gl/zebra (pulled 8)
+  Skipped Pull (0):
+  Need PULL (0):
+  Need PUSH (0):
+  Dirty (0):
+  No Upstream (0):

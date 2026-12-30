@@ -1,0 +1,33 @@
+Host:      isotone
+Forges:    bitbucket gitlab github
+Timestamp: 2026-12-30 08:01:00 MST
+Auto-Pull: true
+============================================================
+Pulled (17):
+  - gl/zebra (pulled 8)
+  - gh/builds (pulled 2)
+  - gh/echo (pulled 8)
+  - gh/framework (pulled 2)
+  - gh/info (pulled 1)
+  - gh/jop (pulled 1)
+  - gh/mathematica-harvest (pulled 2)
+  - gh/notes (pulled 2)
+  - gh/nursery-reports (pulled 5)
+  - gh/nursery-slide-decks (pulled 1)
+  - gh/observatory-ftlc (pulled 2)
+  - gh/observatory-rcs (pulled 4)
+  - gh/observatory-repository (pulled 3)
+  - gh/observatory-research (pulled 9)
+  - gh/reference-books (pulled 1)
+  - gh/shell-library (pulled 6)
+  - gh/vault-ls-primary (pulled 1)
+Skipped Pull (1):
+  - gh/f (dirty)
+Need PULL (1):
+  - gh/f (7 behind)
+Need PUSH (0):
+Dirty (3):
+  - gh/f
+  - gh/systems
+  - gh/vault-fortran
+No Upstream (0):

@@ -1,0 +1,54 @@
+Host:      isotone
+Forge:     github (gh)
+Path:      /home/dantopa/repos-isotone/github
+Timestamp: 2026-12-30 08:01:00 MST
+Auto-Pull: true
+============================================================
+  gh/builds                              [PULLED: -2]
+  gh/echo                                [PULLED: -8]
+  gh/f                                   [PULL: -7 (skipped: dirty)] [DIRTY]
+  gh/framework                           [PULLED: -2]
+  gh/info                                [PULLED: -1]
+  gh/jop                                 [PULLED: -1]
+  gh/mathematica-harvest                 [PULLED: -2]
+  gh/notes                               [PULLED: -2]
+  gh/nursery-reports                     [PULLED: -5]
+  gh/nursery-slide-decks                 [PULLED: -1]
+  gh/observatory-ftlc                    [PULLED: -2]
+  gh/observatory-rcs                     [PULLED: -4]
+  gh/observatory-repository              [PULLED: -3]
+  gh/observatory-research                [PULLED: -9]
+  gh/reference-books                     [PULLED: -1]
+  gh/shell-library                       [PULLED: -6]
+  gh/systems                             [DIRTY]
+  gh/vault-fortran                       [DIRTY]
+  gh/vault-ls-primary                    [PULLED: -1]
+
+Summary [isotone/gh]:
+  Pulled (16):
+    - gh/builds (pulled 2)
+    - gh/echo (pulled 8)
+    - gh/framework (pulled 2)
+    - gh/info (pulled 1)
+    - gh/jop (pulled 1)
+    - gh/mathematica-harvest (pulled 2)
+    - gh/notes (pulled 2)
+    - gh/nursery-reports (pulled 5)
+    - gh/nursery-slide-decks (pulled 1)
+    - gh/observatory-ftlc (pulled 2)
+    - gh/observatory-rcs (pulled 4)
+    - gh/observatory-repository (pulled 3)
+    - gh/observatory-research (pulled 9)
+    - gh/reference-books (pulled 1)
+    - gh/shell-library (pulled 6)
+    - gh/vault-ls-primary (pulled 1)
+  Skipped Pull (1):
+    - gh/f (dirty)
+  Need PULL (1):
+    - gh/f (7 behind)
+  Need PUSH (0):
+  Dirty (3):
+    - gh/f
+    - gh/systems
+    - gh/vault-fortran
+  No Upstream (0):
