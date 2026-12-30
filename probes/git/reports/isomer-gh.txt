@@ -1,0 +1,18 @@
+Host:      isomer
+Forge:     github (gh)
+Path:      /home/dantopa/repos-isomer/github
+Timestamp: 2026-12-30 08:45:33 MST
+Auto-Pull: false
+============================================================
+  gh/reference-books                     [PULL: -1]
+  gh/spacklandia                         [PUSH: +4]
+  gh/systems                             [DIRTY]
+
+Summary [isomer/gh]:
+  Need PULL (1):
+    - gh/reference-books (1 behind)
+  Need PUSH (1):
+    - gh/spacklandia (4 ahead)
+  Dirty (1):
+    - gh/systems
+  No Upstream (0):

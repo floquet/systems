@@ -1,0 +1,17 @@
+Host:      isomer
+Forge:     gitlab (gl)
+Path:      /home/dantopa/repos-isomer/gitlab
+Timestamp: 2026-12-30 08:45:33 MST
+Auto-Pull: false
+============================================================
+  gl/code-fortran                        [PULL: -7] [DIRTY]
+  gl/zebra                               [PULL: -1]
+
+Summary [isomer/gl]:
+  Need PULL (2):
+    - gl/code-fortran (7 behind)
+    - gl/zebra (1 behind)
+  Need PUSH (0):
+  Dirty (1):
+    - gl/code-fortran
+  No Upstream (0):
