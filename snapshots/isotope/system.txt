@@ -1,11 +1,11 @@
-Sat Dec 26 19:49:36 MST 2026
+Sun Dec 27 12:57:40 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isotope
        Icon name: computer-desktop
          Chassis: desktop 🖥️
       Machine ID: 3f53e29daaeb488da762839902ac0533
-         Boot ID: d2fab92f84c64cd5b93567b341a473cb
+         Boot ID: 5a5e889a01964d7e97723b188c075cf4
 Operating System: Ubuntu 26.04.1 LTS
           Kernel: Linux 7.0.0-48-generic
     Architecture: x86-64
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
 Hardware Version: 1.0
 Firmware Version: 481.0.0.0.0
    Firmware Date: Sat 2023-10-07
-    Firmware Age: 3y 2month 2w 6d
+    Firmware Age: 3y 2month 3w
 
 COMMAND: uname -a
 Linux isotope 7.0.0-48-generic #48-Ubuntu SMP PREEMPT_DYNAMIC Wed Dec  2 13:12:37 UTC 2026 x86_64 GNU/Linux
@@ -40,10 +40,10 @@ Thread(s) per core:                      2
 Core(s) per socket:                      12
 Socket(s):                               1
 Stepping:                                4
-CPU(s) scaling MHz:                      53%
+CPU(s) scaling MHz:                      63%
 CPU max MHz:                             3500.0000
 CPU min MHz:                             1200.0000
-BogoMIPS:                                5399.88
+BogoMIPS:                                5399.91
 Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid dca sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti intel_ppin ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts vnmi md_clear flush_l1d
 Virtualization:                          VT-x
 L1d cache:                               384 KiB (12 instances)
@@ -74,30 +74,30 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ    MINMHZ       MHZ
-  0    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 2701.3369
-  1    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 2700.2739
+  0    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 2081.4109
+  1    0      0    0 0:0:0:0          yes 3500.0000 1200.0000 1200.0000
   2    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 1200.0000
-  3    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 3000.0000
-  4    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 1200.0000
+  3    0      0    1 1:1:1:0          yes 3500.0000 1200.0000 1200.0000
+  4    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 2200.0000
   5    0      0    2 2:2:2:0          yes 3500.0000 1200.0000 1200.0000
-  6    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 2700.6941
-  7    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 1200.0000
-  8    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 1200.0000
-  9    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 1200.0000
- 10    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 2400.0601
- 11    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 3200.0000
- 12    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 2700.5181
+  6    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 2700.3611
+  7    0      0    3 3:3:3:0          yes 3500.0000 1200.0000 3500.0000
+  8    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 2699.9580
+  9    0      0    4 4:4:4:0          yes 3500.0000 1200.0000 3300.0000
+ 10    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 2700.9360
+ 11    0      0    5 5:5:5:0          yes 3500.0000 1200.0000 3500.0000
+ 12    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 2631.8450
  13    0      0    6 8:8:8:0          yes 3500.0000 1200.0000 1200.0000
- 14    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 1200.0000
- 15    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 1200.0000
- 16    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 1800.0000
- 17    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 1200.0000
- 18    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 2699.8640
- 19    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 1200.0000
- 20    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 2499.9431
- 21    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 3500.0000
+ 14    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 2592.7090
+ 15    0      0    7 9:9:9:0          yes 3500.0000 1200.0000 3500.0000
+ 16    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 2500.8450
+ 17    0      0    8 10:10:10:0       yes 3500.0000 1200.0000 3300.0000
+ 18    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 1200.0000
+ 19    0      0    9 11:11:11:0       yes 3500.0000 1200.0000 2453.1130
+ 20    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 1200.0000
+ 21    0      0   10 12:12:12:0       yes 3500.0000 1200.0000 2700.6660
  22    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 1200.0000
- 23    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 1200.0000
+ 23    0      0   11 13:13:13:0       yes 3500.0000 1200.0000 2200.0000
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -110,22 +110,22 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23
 node 0 size: 124424 MB
-node 0 free: 10920 MB
+node 0 free: 119097 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:           121Gi        18Gi        10Gi        43Mi        93Gi       102Gi
-Swap:          8.0Gi       788Ki       8.0Gi
+Mem:           121Gi       2.5Gi       116Gi       8.6Mi       3.8Gi       119Gi
+Swap:          8.0Gi          0B       8.0Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
-loop0         7:0    0  14.9M  1 loop /snap/canonical-livepatch/425
-loop1         7:1    0     4K  1 loop /snap/bare/5
-loop2         7:2    0   231M  1 loop /snap/brave/721
-loop3         7:3    0 235.7M  1 loop /snap/jabref/4182
+loop0         7:0    0   231M  1 loop /snap/brave/721
+loop1         7:1    0   231M  1 loop /snap/brave/723
+loop2         7:2    0     4K  1 loop /snap/bare/5
+loop3         7:3    0  14.9M  1 loop /snap/canonical-livepatch/425
 loop4         7:4    0  14.9M  1 loop /snap/canonical-livepatch/428
 loop5         7:5    0    74M  1 loop /snap/core22/2955
 loop6         7:6    0    74M  1 loop /snap/core22/3177
@@ -133,8 +133,8 @@ loop7         7:7    0  66.8M  1 loop /snap/core24/2124
 loop8         7:8    0  66.8M  1 loop /snap/core24/2307
 loop9         7:9    0  14.2M  1 loop /snap/desktop-security-center/206
 loop10        7:10   0  14.4M  1 loop /snap/desktop-security-center/252
-loop11        7:11   0   231M  1 loop /snap/brave/723
-loop12        7:12   0 287.3M  1 loop /snap/firefox/9322
+loop11        7:11   0 287.3M  1 loop /snap/firefox/9322
+loop12        7:12   0 287.3M  1 loop /snap/firefox/9372
 loop13        7:13   0  12.7M  1 loop /snap/firmware-updater/262
 loop14        7:14   0  12.8M  1 loop /snap/firmware-updater/293
 loop15        7:15   0 531.5M  1 loop /snap/gnome-42-2204/263
@@ -142,17 +142,18 @@ loop16        7:16   0 614.5M  1 loop /snap/gnome-46-2404/164
 loop17        7:17   0 615.3M  1 loop /snap/gnome-46-2404/168
 loop18        7:18   0  91.7M  1 loop /snap/gtk-common-themes/1535
 loop19        7:19   0 208.5M  1 loop /snap/jabref/3232
-loop20        7:20   0   395M  1 loop /snap/mesa-2404/1165
-loop21        7:21   0   402M  1 loop /snap/mesa-2404/1839
-loop22        7:22   0  18.4M  1 loop /snap/prompting-client/228
-loop23        7:23   0  14.5M  1 loop /snap/prompting-client/286
-loop24        7:24   0  11.9M  1 loop /snap/snap-store/1509
-loop25        7:25   0  11.9M  1 loop /snap/snap-store/1522
-loop26        7:26   0  44.7M  1 loop /snap/snapd/28254
-loop27        7:27   0  32.5M  1 loop /snap/snapd/28332
-loop28        7:28   0   580K  1 loop /snap/snapd-desktop-integration/361
-loop29        7:29   0   828K  1 loop /snap/snapd-desktop-integration/391
-loop31        7:31   0 287.3M  1 loop /snap/firefox/9372
+loop20        7:20   0 235.7M  1 loop /snap/jabref/4182
+loop21        7:21   0   395M  1 loop /snap/mesa-2404/1165
+loop22        7:22   0   402M  1 loop /snap/mesa-2404/1839
+loop23        7:23   0  18.4M  1 loop /snap/prompting-client/228
+loop24        7:24   0  14.5M  1 loop /snap/prompting-client/286
+loop25        7:25   0  11.9M  1 loop /snap/snap-store/1509
+loop26        7:26   0  11.9M  1 loop /snap/snap-store/1522
+loop27        7:27   0  44.7M  1 loop /snap/snapd/28254
+loop28        7:28   0  32.5M  1 loop /snap/snapd/28332
+loop29        7:29   0   580K  1 loop /snap/snapd-desktop-integration/361
+loop30        7:30   0   828K  1 loop /snap/snapd-desktop-integration/391
+loop31        7:31   0    36M  1 loop /snap/glab/7608
 sda           8:0    0  16.4T  0 disk 
 ├─sda1        8:1    0   200M  0 part 
 ├─sda2        8:2    0   1.8T  0 part 
@@ -166,120 +167,93 @@ sda           8:0    0  16.4T  0 disk
 └─sda10       8:10   0   1.8T  0 part 
 sdb           8:16   0   9.1T  0 disk 
 ├─sdb1        8:17   0   200M  0 part 
-├─sdb2        8:18   0   2.7T  0 part /mnt/isotope-spinners/sda2-unlabeled
-├─sdb3        8:19   0   3.6T  0 part /mnt/isotope-spinners/Infernum
-└─sdb4        8:20   0   2.7T  0 part /mnt/isotope-spinners/Purgatorium
+├─sdb2        8:18   0   2.7T  0 part 
+├─sdb3        8:19   0   3.6T  0 part 
+└─sdb4        8:20   0   2.7T  0 part 
 nvme0n1     259:0    0   1.8T  0 disk 
 ├─nvme0n1p1 259:1    0     1G  0 part /boot/efi
 └─nvme0n1p2 259:2    0   1.8T  0 part /
 
 COMMAND: df -hT
-Filesystem              Type     Size  Used Avail Use% Mounted on
-tmpfs                   tmpfs     25G  6.6M   25G   1% /run
-/dev/nvme0n1p2          ext4     1.8T  388G  1.4T  23% /
-tmpfs                   tmpfs     61G   25M   61G   1% /dev/shm
-none                    tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-none                    tmpfs    1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
-tmpfs                   tmpfs     61G   11M   61G   1% /tmp
-/dev/nvme0n1p1          vfat     1.1G  6.4M  1.1G   1% /boot/efi
-tmpfs                   tmpfs     13G   56K   13G   1% /run/user/60578
-tmpfs                   tmpfs     13G   56K   13G   1% /run/user/1000
-/dev/sda4               fuse     1.9T   99G  1.8T   6% /mnt/isotope-spinners/sdb4
-/dev/sda2               fuse     1.9T   48G  1.8T   3% /mnt/isotope-spinners/sdb2
-/dev/sda3               fuse     1.9T  776G  1.1T  42% /mnt/isotope-spinners/sdb3
-/dev/sda5               fuse     1.9T   83G  1.8T   5% /mnt/isotope-spinners/sdb5
-/dev/sda6               fuse     1.9T  276G  1.6T  15% /mnt/isotope-spinners/sdb6
-/dev/sda7               fuse     1.9T  235G  1.6T  13% /mnt/isotope-spinners/sdb7
-/dev/sda8               fuse     1.9T  821G  1.1T  45% /mnt/isotope-spinners/sdb8
-/dev/sda9               fuse     1.9T  205G  1.7T  11% /mnt/isotope-spinners/sdb9
-/dev/sda10              fuse     1.9T   31G  1.8T   2% /mnt/isotope-spinners/sdb10
-/dev/sdb4               hfsplus  2.8T  2.5T  271G  91% /mnt/isotope-spinners/Purgatorium
-/dev/sdb2               hfsplus  2.8T  2.8T  109M 100% /mnt/isotope-spinners/sda2-unlabeled
-/dev/sdb3               hfsplus  3.7T  3.3T  444G  89% /mnt/isotope-spinners/Infernum
-isobar:/srv/nfs/cathode nfs      2.7T  131G  2.6T   5% /mnt/cathode
+Filesystem     Type   Size  Used Avail Use% Mounted on
+tmpfs          tmpfs   25G  6.2M   25G   1% /run
+/dev/nvme0n1p2 ext4   1.8T  388G  1.4T  23% /
+tmpfs          tmpfs   61G     0   61G   0% /dev/shm
+none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none           tmpfs  1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs          tmpfs   61G  8.0K   61G   1% /tmp
+/dev/nvme0n1p1 vfat   1.1G  6.4M  1.1G   1% /boot/efi
+tmpfs          tmpfs   13G   56K   13G   1% /run/user/60578
+tmpfs          tmpfs   13G   60K   13G   1% /run/user/1000
 
 COMMAND: findmnt
-TARGET                                            SOURCE                                                 FSTYPE      OPTIONS
-/                                                 /dev/nvme0n1p2                                         ext4        rw,relatime
-├─/run                                            tmpfs                                                  tmpfs       rw,nosuid,nodev,size=25482140k,nr_inodes=819200,mode=755,inode64
-│ ├─/run/credentials/systemd-journald.service     none                                                   tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
-│ ├─/run/user/1000                                tmpfs                                                  tmpfs       rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=1000,gid=1000,inode64
-│ │ └─/run/user/1000/doc                          portal                                                 fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
-│ ├─/run/credentials/systemd-resolved.service     none                                                   tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
-│ ├─/run/rpc_pipefs                               sunrpc                                                 rpc_pipefs  rw,relatime
-│ ├─/run/snapd/ns                                 tmpfs[/snapd/ns]                                       tmpfs       rw,nosuid,nodev,size=25482140k,nr_inodes=819200,mode=755,inode64
-│ │ ├─/run/snapd/ns/canonical-livepatch.mnt       nsfs[mnt:[4026533430]]                                 nsfs        rw
-│ │ ├─/run/snapd/ns/snapd-desktop-integration.mnt nsfs[mnt:[4026533493]]                                 nsfs        rw
-│ │ ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533428]]                                 nsfs        rw
-│ │ ├─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533281]]                                 nsfs        rw
-│ │ ├─/run/snapd/ns/brave.mnt                     nsfs[mnt:[4026533274]]                                 nsfs        rw
-│ │ ├─/run/snapd/ns/jabref.mnt                    nsfs[mnt:[4026533292]]                                 nsfs        rw
-│ │ └─/run/snapd/ns/firefox.mnt                   nsfs[mnt:[4026533315]]                                 nsfs        rw
-│ └─/run/user/60578                               tmpfs                                                  tmpfs       rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=60578,gid=975,inode64
-│   └─/run/user/60578/doc                         portal                                                 fuse.portal rw,nosuid,nodev,relatime,user_id=60578,group_id=975
-├─/dev                                            devtmpfs                                               devtmpfs    rw,nosuid,size=4096k,nr_inodes=13630744,mode=755,inode64
-│ ├─/dev/mqueue                                   mqueue                                                 mqueue      rw,nosuid,nodev,noexec,relatime
-│ ├─/dev/hugepages                                hugetlbfs                                              hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
-│ ├─/dev/shm                                      tmpfs                                                  tmpfs       rw,nosuid,nodev,inode64,usrquota
-│ └─/dev/pts                                      devpts                                                 devpts      rw,nosuid,noexec,relatime,gid=5,mode=600,ptmxmode=000
-├─/sys                                            sysfs                                                  sysfs       rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/kernel/tracing                           tracefs                                                tracefs     rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/kernel/debug                             debugfs                                                debugfs     rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/fs/fuse/connections                      fusectl                                                fusectl     rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/kernel/security                          securityfs                                             securityfs  rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/fs/cgroup                                cgroup2                                                cgroup2     rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
-│ ├─/sys/fs/pstore                                none                                                   pstore      rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/firmware/efi/efivars                     efivarfs                                               efivarfs    rw,nosuid,nodev,noexec,relatime
-│ ├─/sys/fs/bpf                                   bpf                                                    bpf         rw,nosuid,nodev,noexec,relatime,mode=700
-│ └─/sys/kernel/config                            configfs                                               configfs    rw,nosuid,nodev,noexec,relatime
-├─/proc                                           proc                                                   proc        rw,nosuid,nodev,noexec,relatime
-│ └─/proc/sys/fs/binfmt_misc                      systemd-1                                              autofs      rw,relatime,fd=41,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=8732
-│   └─/proc/sys/fs/binfmt_misc                    binfmt_misc                                            binfmt_misc rw,nosuid,nodev,noexec,relatime
-├─/snap/bare/5                                    /dev/loop1                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/canonical-livepatch/425                   /dev/loop0                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/canonical-livepatch/428                   /dev/loop4                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/mnt/anode                                      systemd-1                                              autofs      rw,relatime,fd=75,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=7393
-├─/snap/core22/2955                               /dev/loop5                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/core22/3177                               /dev/loop6                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/core24/2124                               /dev/loop7                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/core24/2307                               /dev/loop8                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/desktop-security-center/206               /dev/loop9                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/desktop-security-center/252               /dev/loop10                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/mnt/cathode                                    systemd-1                                              autofs      rw,relatime,fd=88,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=7396
-│ └─/mnt/cathode                                  isobar:/srv/nfs/cathode                                nfs         rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37
-├─/snap/brave/723                                 /dev/loop11                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/firefox/9322                              /dev/loop12                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/firmware-updater/262                      /dev/loop13                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/firmware-updater/293                      /dev/loop14                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/gnome-42-2204/263                         /dev/loop15                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/gnome-46-2404/164                         /dev/loop16                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/gtk-common-themes/1535                    /dev/loop18                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/gnome-46-2404/168                         /dev/loop17                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/jabref/3232                               /dev/loop19                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/mesa-2404/1165                            /dev/loop20                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/mesa-2404/1839                            /dev/loop21                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/prompting-client/228                      /dev/loop22                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/prompting-client/286                      /dev/loop23                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/snap-store/1509                           /dev/loop24                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/snap-store/1522                           /dev/loop25                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/snapd/28254                               /dev/loop26                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/snapd/28332                               /dev/loop27                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/tmp                                            tmpfs                                                  tmpfs       rw,nosuid,nodev,size=63705344k,nr_inodes=1048576,inode64,usrquota
-├─/snap/snapd-desktop-integration/361             /dev/loop28                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/snapd-desktop-integration/391             /dev/loop29                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/boot/efi                                       /dev/nvme0n1p1                                         vfat        rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
-├─/mnt/isotope-spinners/sdb4                      /dev/disk/by-uuid/26027a61-dd16-46aa-884d-845af9926179 fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/snap/jabref/4182                               /dev/loop3                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/brave/721                                 /dev/loop2                                             squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/snap/firefox/9372                              /dev/loop31                                            squashfs    ro,nodev,relatime,errors=continue,threads=single
-├─/mnt/isotope-spinners/sdb2                      /dev/disk/by-uuid/ae14dce0-ef10-4611-9046-65a0ee9a5877 fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb3                      /dev/disk/by-uuid/1695f29a-f37a-43ca-99aa-cd0adc0574a6 fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb5                      /dev/disk/by-uuid/a5510ed6-4324-4569-b875-b3a15d81c31f fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb6                      /dev/disk/by-uuid/8dcab4ec-0b6a-47fb-aee9-0ccaf797e4cb fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb7                      /dev/disk/by-uuid/813dd5c6-70b7-42fe-ae12-08aa2fb7dd3a fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb8                      /dev/disk/by-uuid/c2819971-7b29-4368-abc6-09d53acb91f5 fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb9                      /dev/disk/by-uuid/bf319838-d652-4bca-a71a-0b34b85331e3 fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/sdb10                     /dev/disk/by-uuid/8e885d46-d954-4824-8e09-3b3b3edd91eb fuse        ro,nosuid,nodev,relatime,user_id=0,group_id=0,allow_other
-├─/mnt/isotope-spinners/Purgatorium               /dev/sdb4                                              hfsplus     ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8
-├─/mnt/isotope-spinners/sda2-unlabeled            /dev/sdb2                                              hfsplus     ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8
-└─/mnt/isotope-spinners/Infernum                  /dev/sdb3                                              hfsplus     ro,nosuid,nodev,relatime,umask=22,uid=0,gid=0,nls=utf8
+TARGET                                            SOURCE                 FSTYPE      OPTIONS
+/                                                 /dev/nvme0n1p2         ext4        rw,relatime
+├─/run                                            tmpfs                  tmpfs       rw,nosuid,nodev,size=25482140k,nr_inodes=819200,mode=755,inode64
+│ ├─/run/credentials/systemd-journald.service     none                   tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
+│ ├─/run/user/1000                                tmpfs                  tmpfs       rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=1000,gid=1000,inode64
+│ │ └─/run/user/1000/doc                          portal                 fuse.portal rw,nosuid,nodev,relatime,user_id=1000,group_id=1000
+│ ├─/run/credentials/systemd-resolved.service     none                   tmpfs       ro,nosuid,nodev,noexec,relatime,nosymfollow,size=1024k,nr_inodes=1024,mode=700,inode64,noswap
+│ ├─/run/rpc_pipefs                               sunrpc                 rpc_pipefs  rw,relatime
+│ ├─/run/snapd/ns                                 tmpfs[/snapd/ns]       tmpfs       rw,nosuid,nodev,size=25482140k,nr_inodes=819200,mode=755,inode64
+│ │ ├─/run/snapd/ns/canonical-livepatch.mnt       nsfs[mnt:[4026533429]] nsfs        rw
+│ │ ├─/run/snapd/ns/snapd-desktop-integration.mnt nsfs[mnt:[4026533493]] nsfs        rw
+│ │ ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533137]] nsfs        rw
+│ │ ├─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533176]] nsfs        rw
+│ │ └─/run/snapd/ns/glab.mnt                      nsfs[mnt:[4026533177]] nsfs        rw
+│ └─/run/user/60578                               tmpfs                  tmpfs       rw,nosuid,nodev,relatime,size=12741068k,nr_inodes=3185267,mode=700,uid=60578,gid=975,inode64
+│   └─/run/user/60578/doc                         portal                 fuse.portal rw,nosuid,nodev,relatime,user_id=60578,group_id=975
+├─/mnt/anode                                      systemd-1              autofs      rw,relatime,fd=86,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=24843
+├─/dev                                            devtmpfs               devtmpfs    rw,nosuid,size=4096k,nr_inodes=13632017,mode=755,inode64
+│ ├─/dev/mqueue                                   mqueue                 mqueue      rw,nosuid,nodev,noexec,relatime
+│ ├─/dev/hugepages                                hugetlbfs              hugetlbfs   rw,nosuid,nodev,relatime,pagesize=2M
+│ ├─/dev/shm                                      tmpfs                  tmpfs       rw,nosuid,nodev,inode64,usrquota
+│ └─/dev/pts                                      devpts                 devpts      rw,nosuid,noexec,relatime,gid=5,mode=600,ptmxmode=000
+├─/sys                                            sysfs                  sysfs       rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/debug                             debugfs                debugfs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/tracing                           tracefs                tracefs     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/fuse/connections                      fusectl                fusectl     rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/kernel/security                          securityfs             securityfs  rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/cgroup                                cgroup2                cgroup2     rw,nosuid,nodev,noexec,relatime,nsdelegate,memory_recursiveprot,memory_hugetlb_accounting
+│ ├─/sys/fs/pstore                                none                   pstore      rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/firmware/efi/efivars                     efivarfs               efivarfs    rw,nosuid,nodev,noexec,relatime
+│ ├─/sys/fs/bpf                                   bpf                    bpf         rw,nosuid,nodev,noexec,relatime,mode=700
+│ └─/sys/kernel/config                            configfs               configfs    rw,nosuid,nodev,noexec,relatime
+├─/proc                                           proc                   proc        rw,nosuid,nodev,noexec,relatime
+│ └─/proc/sys/fs/binfmt_misc                      systemd-1              autofs      rw,relatime,fd=41,pgrp=1,timeout=0,minproto=5,maxproto=5,direct,pipe_ino=24740
+│   └─/proc/sys/fs/binfmt_misc                    binfmt_misc            binfmt_misc rw,nosuid,nodev,noexec,relatime
+├─/snap/bare/5                                    /dev/loop2             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/brave/721                                 /dev/loop0             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/brave/723                                 /dev/loop1             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/canonical-livepatch/425                   /dev/loop3             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/canonical-livepatch/428                   /dev/loop4             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core22/2955                               /dev/loop5             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core22/3177                               /dev/loop6             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core24/2124                               /dev/loop7             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/core24/2307                               /dev/loop8             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/desktop-security-center/206               /dev/loop9             squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/desktop-security-center/252               /dev/loop10            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/mnt/cathode                                    systemd-1              autofs      rw,relatime,fd=88,pgrp=1,timeout=600,minproto=5,maxproto=5,direct,pipe_ino=24846
+├─/snap/firefox/9322                              /dev/loop11            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/firefox/9372                              /dev/loop12            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/firmware-updater/262                      /dev/loop13            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/firmware-updater/293                      /dev/loop14            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/gnome-42-2204/263                         /dev/loop15            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/gnome-46-2404/164                         /dev/loop16            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/gnome-46-2404/168                         /dev/loop17            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/gtk-common-themes/1535                    /dev/loop18            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/jabref/3232                               /dev/loop19            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/jabref/4182                               /dev/loop20            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/mesa-2404/1165                            /dev/loop21            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/mesa-2404/1839                            /dev/loop22            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/prompting-client/228                      /dev/loop23            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/prompting-client/286                      /dev/loop24            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snap-store/1509                           /dev/loop25            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snap-store/1522                           /dev/loop26            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snapd/28254                               /dev/loop27            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snapd/28332                               /dev/loop28            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/tmp                                            tmpfs                  tmpfs       rw,nosuid,nodev,nr_inodes=1048576,inode64,usrquota
+├─/snap/snapd-desktop-integration/361             /dev/loop29            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/snap/snapd-desktop-integration/391             /dev/loop30            squashfs    ro,nodev,relatime,errors=continue,threads=single
+├─/boot/efi                                       /dev/nvme0n1p1         vfat        rw,relatime,fmask=0022,dmask=0022,codepage=437,iocharset=iso8859-1,shortname=mixed,errors=remount-ro
+└─/snap/glab/7608                                 /dev/loop31            squashfs    ro,nodev,relatime,errors=continue,threads=single

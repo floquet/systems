@@ -1,0 +1,13 @@
+Host:      isotope
+Forge:     gitlab (gl)
+Path:      /home/dantopa/repos-isotope/gitlab
+Timestamp: 2026-12-30 06:59:21 MST
+============================================================
+  gl/code-fortran                        [PULL: -1]
+
+Summary [isotope/gl]:
+  Need PULL (1):
+    - gl/code-fortran (1 behind)
+  Need PUSH (0):
+  Dirty (0):
+  No Upstream (0):

@@ -1,4 +1,4 @@
-Sat Dec 26 19:49:35 MST 2026
+Sun Dec 27 12:57:39 MST 2026
 isotope
 dantopa
 
@@ -191,7 +191,7 @@ LD_LIBRARY_PATH=<unset>
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
--Wrealloc-lhs-all
+-Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
 
@@ -223,7 +223,7 @@ LD_LIBRARY_PATH=<unset>
 -Wintrinsics-std
 -Wfunction-elimination
 -Wc-binding-type
--Wrealloc-lhs-all
+-Wrealloc-lhs
 -Wuse-without-only
 -Wconversion-extra
 -ffpe-trap=denormal,invalid,zero

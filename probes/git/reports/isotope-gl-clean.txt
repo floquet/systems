@@ -1,0 +1,10 @@
+Host:      isotope
+Forge:     gitlab (gl)
+Path:      /home/dantopa/repos-isotope/gitlab
+Timestamp: 2026-12-30 07:00:50 MST
+Options:   aggressive=false clean_untracked=false force=false dry_run=false
+============================================================
+Footprint: 52 MB -> 50 MB (Saved: 2 MB)
+
+Reclaimed (>1 MB):
+  gl/pagmo                               reclaimed 1 MB (3 MB -> 1 MB)
