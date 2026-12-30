@@ -1,0 +1,19 @@
+Host:      isotope
+Forge:     github (gh)
+Path:      /home/dantopa/repos-isotope/github
+Timestamp: 2026-12-30 07:00:50 MST
+Options:   aggressive=false clean_untracked=false force=false dry_run=false
+============================================================
+Footprint: 4613 MB -> 4379 MB (Saved: 234 MB)
+
+Reclaimed (>1 MB):
+  gh/builds                              reclaimed 7 MB (67 MB -> 60 MB)
+  gh/f                                   reclaimed 9 MB (1229 MB -> 1219 MB)
+  gh/framework                           reclaimed 152 MB (2209 MB -> 2056 MB)
+  gh/jop                                 reclaimed 1 MB (31 MB -> 30 MB)
+  gh/observatory-repository              reclaimed 1 MB (1 MB -> 0 MB)
+  gh/observatory-research                reclaimed 1 MB (2 MB -> 1 MB)
+  gh/pdf-harvest                         reclaimed 1 MB (7 MB -> 5 MB)
+  gh/spacklandia                         reclaimed 14 MB (19 MB -> 4 MB)
+  gh/spack-packages                      reclaimed 25 MB (273 MB -> 248 MB)
+  gh/systems                             reclaimed 17 MB (28 MB -> 11 MB)
