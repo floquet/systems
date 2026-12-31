@@ -1,4 +1,4 @@
-Mon Dec 28 16:54:17 MST 2026
+Thu Dec 31 12:26:11 MST 2026
 
 COMMAND: cat /proc/scsi/scsi
 DESCRIPTION: SCSI devices known to the kernel
@@ -9,4 +9,7 @@ Host: scsi0 Channel: 00 Id: 00 Lun: 00
   Type:   Direct-Access                    ANSI  SCSI revision: 06
 Host: scsi1 Channel: 00 Id: 00 Lun: 00
   Vendor: LaCie    Model: Rugged USB-C     Rev: 1153
+  Type:   Direct-Access                    ANSI  SCSI revision: 06
+Host: scsi2 Channel: 00 Id: 00 Lun: 00
+  Vendor: PHD 3.0  Model: Silicon-Power    Rev: 0   
   Type:   Direct-Access                    ANSI  SCSI revision: 06

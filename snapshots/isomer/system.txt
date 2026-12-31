@@ -1,4 +1,4 @@
-Mon Dec 28 16:54:17 MST 2026
+Thu Dec 31 12:26:11 MST 2026
 
 COMMAND: hostnamectl
  Static hostname: isomer
@@ -14,7 +14,7 @@ Operating System: Ubuntu 26.04.1 LTS
     Hardware SKU: meer10
 Firmware Version: CRARL579.0027.2025.0918.1706
    Firmware Date: Thu 2025-09-18
-    Firmware Age: 1y 3month 1w 3d
+    Firmware Age: 1y 3month 1w 6d
 
 COMMAND: uname -a
 Linux isomer 7.0.11-76070011-generic #202606011647~1784215337~26.04~57a4cdd~dev SMP PREEMPT_DYNAMIC T x86_64 GNU/Linux
@@ -40,7 +40,7 @@ Thread(s) per core:                      1
 Core(s) per socket:                      14
 Socket(s):                               1
 Stepping:                                2
-CPU(s) scaling MHz:                      70%
+CPU(s) scaling MHz:                      76%
 CPU max MHz:                             4900.0000
 CPU min MHz:                             400.0000
 BogoMIPS:                                7372.80
@@ -74,20 +74,20 @@ Vulnerability Vmscape:                   Mitigation; IBPB before exit to userspa
 
 COMMAND: lscpu -e
 CPU NODE SOCKET CORE L1d:L1i:L2:L3 ONLINE    MAXMHZ   MINMHZ       MHZ
-  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 4108.1431
-  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 1823.5220
-  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1281.9330
-  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1630.9240
-  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 3902.3989
-  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 3907.9009
-  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 3917.7419
-  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 3905.2690
-  8    0      0    8 1:0              yes 4400.0000 400.0000 3937.0349
-  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4004.6079
- 10    0      0   10 1:0              yes 4400.0000 400.0000 4005.7949
- 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 3973.8630
- 12    0      0   12 64:64:8          yes 2500.0000 400.0000  899.8560
- 13    0      0   13 66:66:8          yes 2500.0000 400.0000  886.0490
+  0    0      0    0 8:8:2:0          yes 4900.0000 400.0000 1166.7020
+  1    0      0    1 12:12:3:0        yes 4900.0000 400.0000 2027.0740
+  2    0      0    2 16:16:4:0        yes 4900.0000 400.0000 1400.0000
+  3    0      0    3 20:20:5:0        yes 4900.0000 400.0000 1502.5920
+  4    0      0    4 0:0:0:0          yes 4400.0000 400.0000 4202.5391
+  5    0      0    5 2:2:0:0          yes 4400.0000 400.0000 4201.8428
+  6    0      0    6 4:4:0:0          yes 4400.0000 400.0000 4204.3828
+  7    0      0    7 6:6:0:0          yes 4400.0000 400.0000 4214.2881
+  8    0      0    8 1:0              yes 4400.0000 400.0000 4203.0122
+  9    0      0    9 10:10:1:0        yes 4400.0000 400.0000 4212.9111
+ 10    0      0   10 1:0              yes 4400.0000 400.0000 4200.9058
+ 11    0      0   11 14:14:1:0        yes 4400.0000 400.0000 4199.1592
+ 12    0      0   12 64:64:8          yes 2500.0000 400.0000 1799.8010
+ 13    0      0   13 66:66:8          yes 2500.0000 400.0000 1296.7729
 
 COMMAND: lscpu -C
 NAME ONE-SIZE ALL-SIZE WAYS TYPE        LEVEL  SETS PHY-LINE COHERENCY-SIZE
@@ -100,15 +100,15 @@ COMMAND: numactl --hardware
 available: 1 nodes (0)
 node 0 cpus: 0 1 2 3 4 5 6 7 8 9 10 11 12 13
 node 0 size: 30885 MB
-node 0 free: 1356 MB
+node 0 free: 2850 MB
 node distances:
 node     0 
    0:   10 
 
 COMMAND: free -h
                total        used        free      shared  buff/cache   available
-Mem:            30Gi        11Gi       1.3Gi       3.1Gi        18Gi        18Gi
-Swap:           15Gi       1.1Gi        14Gi
+Mem:            30Gi        20Gi       2.8Gi       4.3Gi       9.5Gi         9Gi
+Swap:           15Gi       8.4Gi       7.6Gi
 
 COMMAND: lsblk
 NAME        MAJ:MIN RM   SIZE RO TYPE MOUNTPOINTS
@@ -176,32 +176,35 @@ loop60        7:60   0   828K  1 loop /snap/snapd-desktop-integration/391
 loop61        7:61   0 228.9M  1 loop /snap/thunderbird/1346
 loop62        7:62   0   230M  1 loop /snap/thunderbird/1359
 loop63        7:63   0 128.5M  1 loop /snap/sublime-text/270
-loop64        7:64   0 216.6M  1 loop /snap/vivaldi/545
 loop65        7:65   0 216.6M  1 loop /snap/vivaldi/547
 loop66        7:66   0     4M  1 loop /snap/webfortran/8
+loop67        7:67   0 216.6M  1 loop /snap/vivaldi/550
 sda           8:0    0   1.8T  0 disk 
 └─sda1        8:1    0   1.8T  0 part /mnt/T7-Shield
 sdb           8:16   0 931.5G  0 disk 
 └─sdb1        8:17   0 931.5G  0 part /mnt/mirovia
+sdc           8:32   0 931.5G  0 disk 
+└─sdc1        8:33   0 931.5G  0 part /mnt/Xochiquetzal
 nvme0n1     259:0    0 953.9G  0 disk 
 ├─nvme0n1p1 259:1    0   976M  0 part /boot/efi
 └─nvme0n1p2 259:2    0 952.9G  0 part /
 
 COMMAND: df -hT
 Filesystem              Type      Size  Used Avail Use% Mounted on
-tmpfs                   tmpfs     6.1G  3.5M  6.1G   1% /run
-/dev/nvme0n1p2          ext4      937G  346G  544G  39% /
-tmpfs                   tmpfs      16G  6.2M   16G   1% /dev/shm
+tmpfs                   tmpfs     6.1G  3.6M  6.1G   1% /run
+/dev/nvme0n1p2          ext4      937G  348G  543G  40% /
+tmpfs                   tmpfs      16G  7.4M   16G   1% /dev/shm
 efivarfs                efivarfs  192K  135K   53K  72% /sys/firmware/efi/efivars
 none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
 none                    tmpfs     1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
 /dev/nvme0n1p1          vfat      975M   92M  883M  10% /boot/efi
-tmpfs                   tmpfs      16G  5.5M   16G   1% /tmp
+tmpfs                   tmpfs      16G   76M   16G   1% /tmp
 tmpfs                   tmpfs     3.1G  4.2M  3.1G   1% /run/user/1000
-isobar:/srv/nfs/cathode nfs       2.7T  249G  2.5T  10% /mnt/cathode
-/dev/sda1               ext4      1.8T  225G  1.5T  13% /mnt/T7-Shield
+/dev/sda1               ext4      1.8T  229G  1.5T  14% /mnt/T7-Shield
 /dev/sdb1               ext4      916G  408G  462G  47% /mnt/mirovia
+/dev/sdc1               ext4      916G   25G  892G   3% /mnt/Xochiquetzal
 isobar:/srv/nfs/anode   nfs       2.7T  373G  2.4T  14% /mnt/anode
+isobar:/srv/nfs/cathode nfs       2.7T  273G  2.5T  10% /mnt/cathode
 
 COMMAND: findmnt
 TARGET                                            SOURCE                  FSTYPE          OPTIONS
@@ -219,7 +222,9 @@ TARGET                                            SOURCE                  FSTYPE
 │   ├─/run/snapd/ns/prompting-client.mnt          nsfs[mnt:[4026533200]]  nsfs            rw
 │   ├─/run/snapd/ns/firefox.mnt                   nsfs[mnt:[4026532770]]  nsfs            rw
 │   ├─/run/snapd/ns/firmware-updater.mnt          nsfs[mnt:[4026533599]]  nsfs            rw
-│   └─/run/snapd/ns/glab.mnt                      nsfs[mnt:[4026533600]]  nsfs            rw
+│   ├─/run/snapd/ns/glab.mnt                      nsfs[mnt:[4026533600]]  nsfs            rw
+│   ├─/run/snapd/ns/jabref.mnt                    nsfs[mnt:[4026535772]]  nsfs            rw
+│   └─/run/snapd/ns/vivaldi.mnt                   nsfs[mnt:[4026535442]]  nsfs            rw
 ├─/dev                                            devtmpfs                devtmpfs        rw,nosuid,size=15689436k,nr_inodes=3922359,mode=755,inode64
 │ ├─/dev/hugepages                                hugetlbfs               hugetlbfs       rw,nosuid,nodev,relatime,pagesize=2M
 │ ├─/dev/mqueue                                   mqueue                  mqueue          rw,nosuid,nodev,noexec,relatime
@@ -307,9 +312,10 @@ TARGET                                            SOURCE                  FSTYPE
 ├─/snap/thunderbird/1346                          /dev/loop61             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/sublime-text/270                          /dev/loop63             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/thunderbird/1359                          /dev/loop62             squashfs        ro,nodev,relatime,errors=continue,threads=single
-├─/snap/vivaldi/545                               /dev/loop64             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/snap/vivaldi/547                               /dev/loop65             squashfs        ro,nodev,relatime,errors=continue,threads=single
 ├─/tmp                                            tmpfs                   tmpfs           rw,nosuid,nodev,size=15813284k,nr_inodes=1048576,inode64,usrquota
 ├─/snap/webfortran/8                              /dev/loop66             squashfs        ro,nodev,relatime,errors=continue,threads=single
+├─/mnt/mirovia                                    /dev/sdb1               ext4            ro,relatime,norecovery
 ├─/mnt/T7-Shield                                  /dev/sda1               ext4            rw,relatime,stripe=8191
-└─/mnt/mirovia                                    /dev/sdb1               ext4            ro,relatime,norecovery
+├─/mnt/Xochiquetzal                               /dev/sdc1               ext4            rw,relatime
+└─/snap/vivaldi/550                               /dev/loop67             squashfs        ro,nodev,relatime,errors=continue,threads=single

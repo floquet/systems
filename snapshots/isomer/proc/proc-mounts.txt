@@ -1,4 +1,4 @@
-Mon Dec 28 16:54:17 MST 2026
+Thu Dec 31 12:26:11 MST 2026
 
 COMMAND: cat /proc/mounts
 DESCRIPTION: Mounted filesystems
@@ -91,7 +91,6 @@ none /run/credentials/systemd-resolved.service tmpfs ro,nosuid,nodev,noexec,rela
 /dev/loop61 /snap/thunderbird/1346 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop63 /snap/sublime-text/270 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop62 /snap/thunderbird/1359 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
-/dev/loop64 /snap/vivaldi/545 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 /dev/loop65 /snap/vivaldi/547 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
 tmpfs /tmp tmpfs rw,nosuid,nodev,size=15813284k,nr_inodes=1048576,inode64,usrquota 0 0
 /dev/loop66 /snap/webfortran/8 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
@@ -105,9 +104,13 @@ portal /run/user/1000/doc fuse.portal rw,nosuid,nodev,relatime,user_id=1000,grou
 nsfs /run/snapd/ns/prompting-client.mnt nsfs rw 0 0
 gvfsd-fuse /run/user/1000/gvfs fuse.gvfsd-fuse rw,nosuid,nodev,relatime,user_id=1000,group_id=1000 0 0
 nsfs /run/snapd/ns/firefox.mnt nsfs rw 0 0
-isobar:/srv/nfs/cathode /mnt/cathode nfs rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37 0 0
 nsfs /run/snapd/ns/firmware-updater.mnt nsfs rw 0 0
 nsfs /run/snapd/ns/glab.mnt nsfs rw 0 0
 /dev/sda1 /mnt/T7-Shield ext4 rw,relatime,stripe=8191 0 0
+nsfs /run/snapd/ns/jabref.mnt nsfs rw 0 0
 /dev/sdb1 /mnt/mirovia ext4 ro,relatime,norecovery 0 0
+/dev/sdc1 /mnt/Xochiquetzal ext4 rw,relatime 0 0
+/dev/loop67 /snap/vivaldi/550 squashfs ro,nodev,relatime,errors=continue,threads=single 0 0
+nsfs /run/snapd/ns/vivaldi.mnt nsfs rw 0 0
 isobar:/srv/nfs/anode /mnt/anode nfs rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37 0 0
+isobar:/srv/nfs/cathode /mnt/cathode nfs rw,relatime,vers=3,rsize=65536,wsize=65536,namlen=255,hard,fatal_neterrors=none,proto=tcp,timeo=600,retrans=2,sec=sys,mountaddr=10.11.26.37,mountvers=3,mountport=53636,mountproto=tcp,local_lock=none,addr=10.11.26.37 0 0
