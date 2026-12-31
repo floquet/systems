@@ -37,6 +37,8 @@ function display_total_elapsed_time() {
 
 #### actions go here
 
+command -v git >/dev/null 2>&1 || { echo "Error: git is not installed on ${HOSTNAME:-$(hostname -s)}" >&2; exit 1; }
+
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 REPORT_DIR="${SCRIPT_DIR}/reports"
 mkdir -p "$REPORT_DIR"
