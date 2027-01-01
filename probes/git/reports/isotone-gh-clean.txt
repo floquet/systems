@@ -1,18 +1,8 @@
 Host:      isotone
 Forge:     github (gh)
 Path:      /home/dantopa/repos-isotone/github
-Timestamp: 2026-12-30 08:23:57 MST
+Timestamp: 2026-12-30 19:57:39 MST
 Options:   aggressive=false clean_untracked=false force=false dry_run=false
 ============================================================
-Footprint: 18954 MB -> 17094 MB (Saved: 1860 MB)
+Footprint: 17094 MB -> 17094 MB (Saved: 0 MB)
 
-Reclaimed (>1 MB):
-  gh/builds                              reclaimed 3 MB (63 MB -> 60 MB)
-  gh/f                                   reclaimed 1 MB (1220 MB -> 1218 MB)
-  gh/framework                           reclaimed 81 MB (2138 MB -> 2056 MB)
-  gh/nursery-reports                     reclaimed 3 MB (1272 MB -> 1269 MB)
-  gh/nursery-slide-decks                 reclaimed 1726 MB (4169 MB -> 2443 MB)
-  gh/observatory-repository              reclaimed 1 MB (1 MB -> 0 MB)
-  gh/reference-books                     reclaimed 13 MB (262 MB -> 249 MB)
-  gh/spacklandia                         reclaimed 15 MB (20 MB -> 4 MB)
-  gh/systems                             reclaimed 11 MB (22 MB -> 11 MB)
