@@ -163,6 +163,6 @@ PY
 
 sub_step "SSH authentication"
 
-probe_ssh bitbucket.org "authenticated via ssh key"
+probe_ssh ssh.bitbucket.org "authenticated via ssh key"
 
 display_total_elapsed_time
