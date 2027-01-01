@@ -1,11 +1,8 @@
 Host:      isotone
 Forge:     gitlab (gl)
 Path:      /home/dantopa/repos-isotone/gitlab
-Timestamp: 2026-12-30 08:23:57 MST
+Timestamp: 2026-12-30 19:57:39 MST
 Options:   aggressive=false clean_untracked=false force=false dry_run=false
 ============================================================
-Footprint: 53 MB -> 48 MB (Saved: 5 MB)
+Footprint: 48 MB -> 48 MB (Saved: 0 MB)
 
-Reclaimed (>1 MB):
-  gl/code-cpp                            reclaimed 1 MB (1 MB -> 0 MB)
-  gl/code-fortran                        reclaimed 3 MB (5 MB -> 1 MB)
